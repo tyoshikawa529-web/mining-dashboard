@@ -1,0 +1,136 @@
+{
+  "as_of": "2026-11-29",
+  "changes": [
+    {
+      "page": "Canada",
+      "country": "Canada",
+      "reviewed_on": "2026-11-29",
+      "confidence": "A (issuer disclosure; forward-looking targets conditional)",
+      "id": "ca-20261102-windfall-environmental-approval",
+      "name": "Windfall Gold Project",
+      "commodity": "Gold",
+      "method": "Underground",
+      "status": "Development / pre-construction",
+      "event_date": "2026-11-02",
+      "publication_date": "2026-11-02",
+      "change_type": "environmental_approval_and_fid_schedule_catchup",
+      "previous": "August 2026 EIA pending; project capital expected near upper end of US$1.7–1.9bn (real 2025).",
+      "current": "Quebec certificate of authorization issued; remobilization planned, mining lease and secondary permits still to be obtained. FID publication expected by February 2027, not yet sanctioned. Steady-state output target approximately 300,000 oz Au/year.",
+      "values": {
+        "annual_gold_oz_target": 300000,
+        "fid_publication_target": "2027-02",
+        "prior_capex_usd_low": 1700000000,
+        "prior_capex_usd_high": 1900000000,
+        "capex_basis": "2025 real USD; August 2026 guidance, not November revision"
+      },
+      "source": "https://goldfieldswindfall.com/en/nouvelles/gold-fields-secures-quebec-environmental-approval-for-windfall/",
+      "source_urls": [
+        "https://goldfieldswindfall.com/en/nouvelles/gold-fields-secures-quebec-environmental-approval-for-windfall/",
+        "https://www.goldfields.com/reports/q2-2026/ceo-statement.php",
+        "https://www.goldfields.com/canada-operations.php"
+      ],
+      "priority": "P1",
+      "equipment_impact": "地下建機、坑内電源・換気、選鉱設備・長期保守の潜在需要。FID・調達先を要確認。"
+    },
+    {
+      "page": "Canada",
+      "country": "Canada",
+      "reviewed_on": "2026-11-29",
+      "confidence": "A (issuer disclosure; forward-looking targets conditional)",
+      "id": "ca-20261126-true-north-financing-upsize",
+      "name": "True North Gold Project",
+      "commodity": "Gold",
+      "method": "Underground",
+      "status": "Restart evaluation",
+      "event_date": "2026-11-26",
+      "publication_date": "2026-11-26",
+      "change_type": "proposed_financing_upsize_and_restart_context",
+      "previous": "November 25 proposed best-efforts offering up to CAD12m.",
+      "current": "November 26 amended offering up to CAD14.1m plus optional 15%; close targeted December 17 subject to approvals. September 16 issuer reported SCR mobilization and delivery of two Epiroc ST2G and one refurbished Sandvik LH-203 scoops; 2027 production decision planned; no production decision yet.",
+      "values": {
+        "previous_offering_cad": 12000000,
+        "revised_offering_cad": 14100000,
+        "agent_option_pct": 15,
+        "closing_target": "2026-12-17",
+        "production_decision_target_year": 2027,
+        "epiroc_st2g_delivered": 2,
+        "sandvik_lh203_refurbished_delivered": 1,
+        "equipment_disclosure_date": "2026-09-16"
+      },
+      "source": "https://www.1911gold.com/news/press-releases/1911-gold-announces-upsize-of-previously-announced-best-efforts-life-offering-to-up-to-c141-million",
+      "source_urls": [
+        "https://www.1911gold.com/news/press-releases/1911-gold-announces-upsize-of-previously-announced-best-efforts-life-offering-to-up-to-c141-million",
+        "https://1911gold.com/news/press-releases/1911-gold-announces-up-to-c12-million-best-efforts-life-offering",
+        "https://1911gold.com/news/press-releases/1911-gold-provides-update-on-key-operational-milestones-at-true-north"
+      ],
+      "priority": "P2",
+      "equipment_impact": "既存地下設備再生、All Makes保守、追加車両・破砕設備の需要。競合車両の納入実績あり。資金調達未完了。"
+    },
+    {
+      "page": "Canada",
+      "country": "Canada",
+      "reviewed_on": "2026-11-29",
+      "confidence": "A (issuer disclosure; forward-looking targets conditional)",
+      "id": "ca-20261105-horizon-turnaround-cycle",
+      "name": "Horizon Oil Sands Mine",
+      "commodity": "Oil Sands",
+      "method": "Open pit",
+      "status": "Operating",
+      "event_date": "2026-11-05",
+      "publication_date": "2026-11-05",
+      "change_type": "turnaround_interval_and_capacity_revision_catchup",
+      "previous": "Major turnaround interval two years after 2024 reliability enhancement.",
+      "current": "October 6 turnaround completed in 28 days, seven days early. Target major turnaround interval three years; Horizon average incremental SCO capacity 5,000 bbl/d, taking company-wide Oil Sands Mining and Upgrading capacity to approximately 597,000 bbl/d. Q4 2026 incremental production vs budget 23,000 bbl/d; not a new pit expansion.",
+      "values": {
+        "previous_turnaround_interval_years": 2,
+        "target_turnaround_interval_years": 3,
+        "actual_turnaround_days": 28,
+        "days_early": 7,
+        "horizon_incremental_average_sco_bpd": 5000,
+        "company_mining_upgrading_capacity_sco_bpd": 597000,
+        "q4_incremental_sco_bpd_vs_budget": 23000
+      },
+      "source": "https://www.nasdaq.com/press-release/canadian-natural-resources-limited-announces-2026-third-quarter-results-2026-11-05",
+      "source_urls": [
+        "https://www.nasdaq.com/press-release/canadian-natural-resources-limited-announces-2026-third-quarter-results-2026-11-05",
+        "https://www.cnrl.com/news-releases/canadian-natural-announces-2026-third-quarter-results/"
+      ],
+      "priority": "P1",
+      "equipment_impact": "稼働率向上に伴う日常保守・部品需要を注視。大型定修頻度低下は定修関連売上のタイミングに影響。新規大型Fleet発注ではない。"
+    }
+  ],
+  "market_changes": [],
+  "map_updates": {
+    "mines": [
+      {
+        "country": "Canada",
+        "name": "Windfall Gold Project",
+        "commodity": "Gold",
+        "method": "Underground",
+        "status": "Development / pre-construction",
+        "owner": "Gold Fields (100%)",
+        "operator": "Windfall Mining Group Inc. (project developer)",
+        "output": "Not producing; target approximately 300,000 oz Au/year at ramp-up",
+        "life": "Updated study pending",
+        "resource": "Not revised in this announcement",
+        "nextstep": "Remobilization; secondary permits and mining lease; FID publication targeted by February 2027",
+        "source": "https://goldfieldswindfall.com/en/nouvelles/gold-fields-secures-quebec-environmental-approval-for-windfall/"
+      },
+      {
+        "country": "Canada",
+        "name": "True North Gold Project",
+        "commodity": "Gold",
+        "method": "Underground",
+        "status": "Restart evaluation",
+        "owner": "1911 Gold Corporation (100%)",
+        "operator": "1911 Gold Corporation (project developer); SCR underground development contractor",
+        "output": "Commercial restart not confirmed",
+        "life": "No updated estimate in financing release",
+        "resource": "Not revised in this announcement",
+        "nextstep": "Conditional financing close targeted December 17, 2026; planned 2027 production decision",
+        "source": "https://www.1911gold.com/news/press-releases/1911-gold-announces-upsize-of-previously-announced-best-efforts-life-offering-to-up-to-c141-million"
+      }
+    ],
+    "coordinates": []
+  }
+}
