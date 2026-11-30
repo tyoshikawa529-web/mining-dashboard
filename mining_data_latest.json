@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -577,6 +577,34 @@
         "resource": "Not revised in this announcement",
         "nextstep": "Conditional financing close targeted December 17, 2026; planned 2027 production decision",
         "source": "https://www.1911gold.com/news/press-releases/1911-gold-announces-upsize-of-previously-announced-best-efforts-life-offering-to-up-to-c141-million"
+      },
+      {
+        "country": "Canada",
+        "name": "Barry Gold Project",
+        "commodity": "Gold",
+        "method": "Open pit / Underground",
+        "status": "Development / evaluation",
+        "owner": "Bonterra / UB Phoenix; Gold Fields WMG exercised 70% earn-in; 70/30 JV structure and transfers pending",
+        "operator": "Gold Fields / WMG exploration operator; future commercial mine operator not confirmed",
+        "output": "Not producing; PEA average annual payable gold 87,097 oz (2026 conceptual case)",
+        "life": "PEA describes approximately eight years of operations; no reserve-based mine life confirmed",
+        "resource": "February 2026 MRE: OP M&I 417 koz, inferred 9 koz; UG M&I 457 koz, inferred 962 koz Au",
+        "nextstep": "Finalize Phoenix JV; evaluate PEA; Gold Fields endorsement and FID not confirmed",
+        "source": "https://btrgold.com/2026/11/24/bonterra-announces-exercise-of-earn-in-right-by-gold-fieldsto-acquire-a-70-interest-in-the-phoenix-jv/"
+      },
+      {
+        "country": "Canada",
+        "name": "Gladiator Gold Project",
+        "commodity": "Gold",
+        "method": "Unconfirmed",
+        "status": "Development / evaluation",
+        "owner": "Bonterra / UB Phoenix; Gold Fields WMG exercised 70% earn-in; 70/30 JV structure and transfers pending",
+        "operator": "Gold Fields / WMG exploration operator; future commercial mine operator not confirmed",
+        "output": "Not confirmed",
+        "life": "Not confirmed",
+        "resource": "Not separately revised in November 24 announcement",
+        "nextstep": "Finalize Phoenix JV and confirm development program",
+        "source": "https://btrgold.com/2026/11/24/bonterra-announces-exercise-of-earn-in-right-by-gold-fieldsto-acquire-a-70-interest-in-the-phoenix-jv/"
       }
     ],
     "coordinates": [
@@ -2755,6 +2783,72 @@
       ],
       "priority": "P1",
       "equipment_impact": "稼働率向上に伴う日常保守・部品需要を注視。大型定修頻度低下は定修関連売上のタイミングに影響。新規大型Fleet発注ではない。"
+    },
+    {
+      "page": "Canada",
+      "country": "Canada",
+      "commodity": "Gold",
+      "reviewed_on": "2026-11-30",
+      "confidence": "A (issuer disclosure; JV formation and project approval pending)",
+      "id": "ca-20261124-phoenix-earn-in-exercised",
+      "name": "Phoenix JV (Barry / Gladiator)",
+      "method": "Open pit / Underground (Barry PEA; Gladiator method not verified)",
+      "status": "Development / evaluation",
+      "event_date": "2026-11-24",
+      "publication_date": "2026-11-24",
+      "change_type": "earn_in_right_exercised_pending_jv_formation",
+      "previous": "Gold Fields subsidiary WMG held right to earn 70% by C$30m qualifying commitment; earn-in not exercised.",
+      "current": "WMG exercised earn-in right after approximately C$29.7m qualifying expenditures and C$0.3m exercise payment. Intended JV interests Gold Fields 70%, Bonterra 30%; general partnership and property/asset transfers still being finalized. Gold Fields has not endorsed Barry PEA.",
+      "values": {
+        "earn_in_cad": 30000000,
+        "qualifying_expenditures_cad_approx": 29700000,
+        "exercise_payment_cad": 300000,
+        "target_gold_fields_interest_pct": 70,
+        "target_bonterra_interest_pct": 30
+      },
+      "source": "https://btrgold.com/2026/11/24/bonterra-announces-exercise-of-earn-in-right-by-gold-fieldsto-acquire-a-70-interest-in-the-phoenix-jv/",
+      "source_urls": [
+        "https://btrgold.com/2026/11/24/bonterra-announces-exercise-of-earn-in-right-by-gold-fieldsto-acquire-a-70-interest-in-the-phoenix-jv/",
+        "https://www.newsfile-prod.tmx.cloud/release/325699/Bonterra-Announces-Exercise-of-EarnIn-Right-by-Gold-Fields-to-Acquire-a-70-Interest-in-the-Phoenix-JV?lang=fr"
+      ],
+      "priority": "P1",
+      "equipment_impact": "Windfall周辺の開発判断・調達を大手鉱山会社の地域戦略と合わせて監視。権益移転と建設決定は未了。"
+    },
+    {
+      "page": "Canada",
+      "country": "Canada",
+      "commodity": "Gold",
+      "reviewed_on": "2026-11-30",
+      "confidence": "A (issuer disclosure; JV formation and project approval pending)",
+      "id": "ca-20261116-barry-pea-filing-catchup",
+      "name": "Barry Gold Project",
+      "method": "Open pit / Underground",
+      "status": "Development / evaluation",
+      "event_date": "2026-11-16",
+      "publication_date": "2026-11-16",
+      "change_type": "pea_filing_and_initial_mine_plan_catchup",
+      "previous": "February 2026 MRE; October 14 PEA results subsequently disclosed.",
+      "current": "November 16 NI 43-101 PEA filed, effective October 8 2026. Conceptual third-party toll milling; initial C$119m, sustaining C$354m, 8.4 Mt mill feed, 87,097 oz average annual payable gold, total 696,772 oz, open pit strip ratio 6.7:1; approximately 33 Mt waste. Inferred resources included; no FID; PEA not endorsed by Gold Fields.",
+      "values": {
+        "pea_effective_date": "2026-10-08",
+        "initial_capex_cad": 119000000,
+        "sustaining_capex_cad": 354000000,
+        "mill_feed_tonnes_approx": 8400000,
+        "annual_payable_gold_oz": 87097,
+        "life_of_mine_payable_gold_oz": 696772,
+        "open_pit_waste_tonnes_approx": 33000000,
+        "strip_ratio": 6.7,
+        "after_tax_npv5_cad": 665000000,
+        "after_tax_irr_pct_rounded": 54,
+        "gold_price_assumption_usd_oz": 3500
+      },
+      "source": "https://btrgold.com/2026/11/16/bonterra-files-preliminary-economic-assessment-for-the-barry-project/",
+      "source_urls": [
+        "https://btrgold.com/2026/11/16/bonterra-files-preliminary-economic-assessment-for-the-barry-project/",
+        "https://btrgold.com/2026/10/14/bonterra-releases-robust-preliminary-economic-assessment-for-the-barry-project-highlighted-by-after-tax-npv-of-c665-million-and-irr-of-54-at-us3500-oz-long-term-gold-price/"
+      ],
+      "priority": "P2",
+      "equipment_impact": "露天の廃石運搬・地下採掘設備、既存施設の再生・レンタル・保守に潜在需要。外部選鉱前提で新設ミル需要は限定的。"
     }
   ],
   "market_changes": [
@@ -4614,6 +4708,57 @@
       "priority": "P2",
       "equipment_impact": "価格低迷が長引けば新規鉱山の資金調達・設備投資に下押し。",
       "week_change_pct": -10.5
+    },
+    {
+      "id": "market-20261129-brent-opec-production-outlook",
+      "page": "Commodity",
+      "commodity": "Brent",
+      "date": "2026-11-29",
+      "indicator": "OPEC+ production policy outlook (2027; not price forecast)",
+      "previous": "June 7 statement reaffirmed production levels through December 31, 2026; MSC assessment to inform 2027 baselines.",
+      "current": "November 29 endorsed MSC assessment as reference; further consultations to conclude by end-March 2027; decision on subsequent production levels at June 6 2027 meeting or earlier. No new numerical 2027 quota in statement.",
+      "source": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+      "source_urls": [
+        "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+        "https://www.opec.org/pr-detail/605-7-june-2026.html"
+      ],
+      "confidence": "A (OPEC official statement)",
+      "priority": "P1",
+      "equipment_impact": "WTI/WCSを含む原油価格・オイルサンド投資計画の不確実性。供給枠決定を監視。"
+    },
+    {
+      "page": "Commodity",
+      "date": "2026-11-30",
+      "commodity": "Cobalt",
+      "source": "https://www-old.metal.com/price/New-Energy/Cobalt",
+      "confidence": "A (SMM market assessment, not exchange settlement)",
+      "priority": "P2",
+      "equipment_impact": "持続的上昇は副産物収益を支援し得るが、短期の価格だけでは設備投資を判断できない。",
+      "id": "market-20261130-cobalt-smm-china-sulfate-index",
+      "indicator": "SMM China Cobalt Sulfate Index",
+      "previous_value": 9366.71,
+      "value": 9888.34,
+      "unit": "USD/metric tonne",
+      "day_change_pct": 5.57,
+      "previous": "9,366.71 (derived from published change)",
+      "current": "9,888.34; +521.63 (+5.57%)"
+    },
+    {
+      "page": "Commodity",
+      "date": "2026-11-30",
+      "commodity": "Cobalt",
+      "source": "https://www-old.metal.com/price/New-Energy/Cobalt",
+      "confidence": "A (SMM market assessment, not exchange settlement)",
+      "priority": "P2",
+      "equipment_impact": "持続的上昇は副産物収益を支援し得るが、短期の価格だけでは設備投資を判断できない。",
+      "id": "market-20261130-cobalt-smm-china-metal",
+      "indicator": "SMM China Cobalt Metal assessment",
+      "previous_value": 45579.91,
+      "value": 46950.96,
+      "unit": "USD/metric tonne",
+      "day_change_pct": 3.01,
+      "previous": "45,579.91 (derived from published change)",
+      "current": "46,950.96; +1,371.05 (+3.01%)"
     }
   ],
   "provenance": {
