@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -605,6 +605,20 @@
         "resource": "Not separately revised in November 24 announcement",
         "nextstep": "Finalize Phoenix JV and confirm development program",
         "source": "https://btrgold.com/2026/11/24/bonterra-announces-exercise-of-earn-in-right-by-gold-fieldsto-acquire-a-70-interest-in-the-phoenix-jv/"
+      },
+      {
+        "country": "Canada",
+        "name": "AurMac Gold Project",
+        "commodity": "Gold",
+        "method": "Open pit",
+        "status": "Development / evaluation",
+        "owner": "Banyan Gold Corp. (100% of core Aurex and McQuesten properties, subject to royalties)",
+        "operator": "Banyan Gold Corp. (developer; future owner-operated concept, no commercial operator appointed)",
+        "output": "PEA: 301,000 oz Au/year years 1–3; 202,000 oz/year LOM average; 5.45 Moz payable LOM",
+        "life": "27 years processing; 23 years active mining (2026 PEA)",
+        "resource": "May 15 2026 MRE: indicated 167.3 Mt at 0.68 g/t Au (3.639 Moz); inferred 267.2 Mt at 0.58 g/t Au (4.985 Moz); not reserves",
+        "nextstep": "2027 YESAB initiation and MRE update; PFS 2028; FID not announced",
+        "source": "https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/"
       }
     ],
     "coordinates": [
@@ -663,6 +677,14 @@
         "lng": -72.4724549,
         "precision": "verified_drill_collar_NAD83_UTM18N_ALP0007_reference_not_mine_center",
         "location_note": "LIFT 2026-11-17 press release Table 2: ALP0007 collar NAD83 UTM18N (668440E,5908364N) converted to WGS84 EPSG:4326 via pyproj; point is an exploration drill collar, not definitive resource centroid or future mine entrance. https://www.li-ft.com/news/lift-announces-results-from-summer-drilling-at-the-adina-lithium-project-qubec"
+      },
+      {
+        "country": "Canada",
+        "name": "AurMac Gold Project",
+        "lat": 63.881111,
+        "lng": -135.664722,
+        "precision": "Published property centre; not individual pit or plant",
+        "location_note": "63°52′52″ N, 135°39′53″ W; matches 2026 PEA release and 2025 NI 43-101 section 5.1 (text). Property-level reference, not survey-verified equipment location. Sources: https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/ ; https://banyangold.com/site/assets/files/5377/banaur05e_ni_43-101_technical_report_2025_final.pdf"
       }
     ]
   },
@@ -2849,6 +2871,86 @@
       ],
       "priority": "P2",
       "equipment_impact": "露天の廃石運搬・地下採掘設備、既存施設の再生・レンタル・保守に潜在需要。外部選鉱前提で新設ミル需要は限定的。"
+    },
+    {
+      "id": "ca-20261130-aurmac-pea",
+      "page": "Canada",
+      "country": "Canada",
+      "name": "AurMac Gold Project",
+      "commodity": "Gold",
+      "method": "Open pit",
+      "status": "Development / evaluation",
+      "reviewed_on": "2026-12-01",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "change_type": "initial_pea_mine_plan",
+      "previous": "May 2026 MRE; no published PEA mine plan.",
+      "current": "PEA effective Nov 25 2026: C$1.68bn initial capital, 27 years processing, 23 years mining, 366 Mt mill feed and 1,172 Mt waste, 3.2:1 strip ratio, 38,000 tpd, 5.45 Moz payable gold. Owner-operated truck/shovel concept, 139t and 240t trucks, 22 and 29 m3 hydraulic shovels. Peak power 58 MW, on-site propane generation assumed. Primary fleet and power equipment financing assumed. PFS 2028, permitting initiation 2027. No FID.",
+      "values": {
+        "pea_effective_date": "2026-11-25",
+        "initial_capex_cad": 1680000000,
+        "sustaining_capex_cad": 1560000000,
+        "deferred_capex_cad": 257000000,
+        "process_plant_initial_cad": 865000000,
+        "mining_equipment_initial_cad": 64000000,
+        "mill_feed_tonnes": 366000000,
+        "waste_tonnes": 1172000000,
+        "strip_ratio": 3.2,
+        "throughput_tpd": 38000,
+        "mine_life_years": 27,
+        "active_mining_years": 23,
+        "annual_gold_oz_first_3_years": 301000,
+        "payable_gold_oz_lom": 5450000,
+        "peak_power_mw": 58,
+        "truck_payload_tonnes": [
+          139,
+          240
+        ],
+        "shovel_bucket_m3": [
+          22,
+          29
+        ],
+        "gold_price_assumption_usd_oz": 3600,
+        "after_tax_npv5_cad": 3306000000,
+        "after_tax_irr_pct": 27,
+        "inferred_share_mine_plan_tonnage_pct": 46
+      },
+      "source": "https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/",
+      "source_urls": [
+        "https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/",
+        "https://banyangold.com/news-releases/banyan-announces-closing-of-accelerated-100-earn-in-at-the-aurmac-project-yukon-canada/"
+      ],
+      "confidence": "A (issuer PEA; conceptual, not reserves or sanctioned investment)",
+      "priority": "P1",
+      "equipment_impact": "大型露天Fleet、電源設備、販売金融、Processing Plant、長期保守の潜在需要。AHS採用・OEM選定・着工は未確定。"
+    },
+    {
+      "id": "fi-20261130-sotkamo-gypsum-pond-closure",
+      "page": "Finland",
+      "country": "Finland",
+      "name": "Sotkamo Mine (Terrafame)",
+      "commodity": "Nickel",
+      "method": "Open pit",
+      "status": "Operating",
+      "reviewed_on": "2026-12-01",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "change_type": "waste_facility_closure_permit",
+      "previous": "Gypsum sludge pond 1 closure plan under regulatory review.",
+      "current": "Permit 605/2026, LVV-U/19025/2026 approves phased closure of gypsum sludge pond 1; applicant estimates 11 years of closure work. Not closure of the operating mine.",
+      "values": {
+        "closure_work_estimated_years": 11,
+        "decision_number": "605/2026",
+        "notice_end_date": "2027-01-07"
+      },
+      "source": "https://kajaani.cloudnc.fi/download/noname/%7B4d6cd696-9b71-4a4e-aad7-539a146f54e4%7D/83830",
+      "source_urls": [
+        "https://kajaani.cloudnc.fi/download/noname/%7B4d6cd696-9b71-4a4e-aad7-539a146f54e4%7D/83830",
+        "https://www.sotkamo.fi/kuulutukset/lupa-ja-valvontaviraston-ilmoitus/"
+      ],
+      "confidence": "A (regulatory decision; duration applicant estimate)",
+      "priority": "P2",
+      "equipment_impact": "覆土・排水・環境復旧工事の建機、レンタル、保守需要。採掘停止や生産量変更とは扱わない。"
     }
   ],
   "market_changes": [
