@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -619,6 +619,34 @@
         "resource": "May 15 2026 MRE: indicated 167.3 Mt at 0.68 g/t Au (3.639 Moz); inferred 267.2 Mt at 0.58 g/t Au (4.985 Moz); not reserves",
         "nextstep": "2027 YESAB initiation and MRE update; PFS 2028; FID not announced",
         "source": "https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/"
+      },
+      {
+        "country": "Alaska",
+        "name": "Donlin Gold",
+        "commodity": "Gold",
+        "method": "Proposed open pit",
+        "status": "Development",
+        "owner": "NovaGold Corporation (100% indirectly; acquisition closed 2026-12-01)",
+        "operator": "Donlin Gold LLC (project entity); operating contractor TBD",
+        "output": "Not producing; 2025 technical report >1 Moz Au/y average projected",
+        "life": "27 years processing, 24 years mining (2025 technical report)",
+        "resource": "2025-11-30: P&P 32.797 Moz Au; M&I 39.988 Moz inclusive of reserves (100% basis)",
+        "nextstep": "BFS with Fluor targeted 2027; engineering, permitting and financing; no construction decision",
+        "source": "https://www.novagold.com/novagold-completes-acquisition-of-donlin-gold-consolidating-100-ownership-of-an-asset-projected-to-be-americas-largest-single-gold-mine/"
+      },
+      {
+        "country": "Canada",
+        "name": "Crean Hill",
+        "commodity": "Nickel / Copper / PGM",
+        "method": "Underground",
+        "status": "Development / Pre-construction",
+        "owner": "Magna Mining Inc. (100% project; Vale retains mining rights below 4500 feet)",
+        "operator": "Magna Mining Inc. (developer; future operating contractor not confirmed)",
+        "output": "2026 PFS: 875,000 short tons ore/y; 35.5 million lb payable CuEq/y during commercial production",
+        "life": "12 years commercial production after 3-year ramp-up (2026 PFS)",
+        "resource": "Updated resource estimate effective 2026-04-15; numeric reserve/resource totals not recorded here",
+        "nextstep": "H1 2027 construction, late 2027 first ore sales, early 2030 commercial production targets",
+        "source": "https://magnamining.com/magna-mining-announces-filing-of-the-ni-43-101-pre-feasibility-technical-report-for-the-crean-hill-project-in-sudbury-ontario/"
       }
     ],
     "coordinates": [
@@ -685,6 +713,14 @@
         "lng": -135.664722,
         "precision": "Published property centre; not individual pit or plant",
         "location_note": "63°52′52″ N, 135°39′53″ W; matches 2026 PEA release and 2025 NI 43-101 section 5.1 (text). Property-level reference, not survey-verified equipment location. Sources: https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/ ; https://banyangold.com/site/assets/files/5377/banaur05e_ni_43-101_technical_report_2025_final.pdf"
+      },
+      {
+        "country": "Canada",
+        "name": "Crean Hill",
+        "lat": 46.42903,
+        "lng": -81.3509,
+        "precision": "verified historical shaft location (NAD83; not new portal)",
+        "location_note": "Ontario MDI41I06NW00016 and AMIS 05607 shaft point; corroborated with SGS 2024 technical report approximate property centre about 0.1 km away. https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI41I06NW00016.html ; https://www.geologyontario.mndm.gov.on.ca/mndmfiles/amis/data/records/05607.html ; https://magnamining.com/wp-content/uploads/2025/01/SGS-2024-Crean-Hill-PEA-for-Magna-Mining-24-11-01-Final-V.pdf"
       }
     ]
   },
@@ -2951,6 +2987,118 @@
       "confidence": "A (regulatory decision; duration applicant estimate)",
       "priority": "P2",
       "equipment_impact": "覆土・排水・環境復旧工事の建機、レンタル、保守需要。採掘停止や生産量変更とは扱わない。"
+    },
+    {
+      "id": "ak-20261201-donlin-ownership-close",
+      "page": "Alaska",
+      "country": "Alaska",
+      "name": "Donlin Gold",
+      "commodity": "Gold",
+      "method": "Proposed open pit",
+      "status": "Development",
+      "reviewed_on": "2026-12-02",
+      "event_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "change_type": "ownership_acquisition_closed",
+      "previous": "NOVAGOLD 60%; Paulson affiliates 40%; shareholders approved proposed acquisition, closing pending.",
+      "current": "All-share acquisition closed; US-domiciled NovaGold Corporation indirectly owns 100% of Donlin Gold LLC. BFS targeted for 2027; no construction decision.",
+      "values": {
+        "previous_owner_pct": 60,
+        "current_owner_pct": 100,
+        "acquired_pct": 40,
+        "bfs_target_year": 2027
+      },
+      "source": "https://www.novagold.com/novagold-completes-acquisition-of-donlin-gold-consolidating-100-ownership-of-an-asset-projected-to-be-americas-largest-single-gold-mine/",
+      "source_urls": [
+        "https://www.novagold.com/novagold-completes-acquisition-of-donlin-gold-consolidating-100-ownership-of-an-asset-projected-to-be-americas-largest-single-gold-mine/",
+        "https://www.novagold.com/donlin-gold/operations-infrastructure/",
+        "https://www.novagold.com/donlin-gold/reserves-resources/",
+        "https://novagold.com/novagold-paulson-select-fluor-as-donlin-golds-partner-to-lead-bankable-feasibility-study/"
+      ],
+      "confidence": "A (company closing announcement)",
+      "priority": "P1",
+      "equipment_impact": "大型露天掘りFleet、AHS提案、発電・長期保守。単一所有者への集約で顧客窓口が明確化するが、BFS・資金調達・建設判断は未了。"
+    },
+    {
+      "id": "ak-20261202-pebble-epa-veto-ruling",
+      "page": "Alaska",
+      "country": "Alaska",
+      "name": "Pebble",
+      "commodity": "Copper / Gold / Molybdenum",
+      "method": "Proposed open pit",
+      "status": "Development / permitting contested",
+      "reviewed_on": "2026-12-02",
+      "event_date": "2026-12-01",
+      "publication_date": "2026-12-02",
+      "change_type": "court_ruling_veto_remains",
+      "previous": "EPA veto challenged in federal court.",
+      "current": "Court rejected wetlands acreage part of EPA reasoning but upheld other stream and water-flow grounds; veto remains. Company considers appeal or mine-plan revision.",
+      "source": "https://www.newswire.com/newsroom/en/metals-and-mining/northern-dynasty-minerals-alaska-court-decides-pebble-veto-case-1548234",
+      "confidence": "A (company account of judgment; court opinion not independently retrieved)",
+      "priority": "P1",
+      "equipment_impact": "大型建機の商業需要時期は依然不明。許認可解除・計画再設計まで販売予測に確定案件として加えない。"
+    },
+    {
+      "id": "ca-20261201-crean-hill-pfs-filing",
+      "page": "Canada",
+      "country": "Canada",
+      "name": "Crean Hill",
+      "commodity": "Nickel / Copper / PGM",
+      "method": "Underground",
+      "status": "Development / Pre-construction",
+      "reviewed_on": "2026-12-02",
+      "event_date": "2026-12-01",
+      "publication_date": "2026-12-01",
+      "change_type": "pfs_filing_and_construction_plan_catchup",
+      "previous": "2024 PEA; Oct 2026 PFS results and board construction approval not in baseline change history.",
+      "current": "NI 43-101 PFS filed, no material changes to October release; H1 2027 construction target, first ore sales late 2027, commercial production early 2030. Underground 50-ton haul trucks above 2000 Level; later shaft hoisting; third-party milling.",
+      "values": {
+        "pfs_effective_date": "2026-09-30",
+        "initial_capex_cad_m": 127,
+        "sustaining_capex_cad_m": 261.7,
+        "net_initial_funding_cad_m": 72.4,
+        "commercial_mine_life_years": 12,
+        "annual_ore_short_tons": 875000,
+        "annual_payable_cueq_lb": 35500000,
+        "haul_truck_reported_tons": 50,
+        "truck_count": null,
+        "after_tax_npv7_cad_m": 251,
+        "after_tax_irr_pct": 43.4
+      },
+      "source": "https://magnamining.com/magna-mining-announces-filing-of-the-ni-43-101-pre-feasibility-technical-report-for-the-crean-hill-project-in-sudbury-ontario/",
+      "source_urls": [
+        "https://magnamining.com/magna-mining-announces-filing-of-the-ni-43-101-pre-feasibility-technical-report-for-the-crean-hill-project-in-sudbury-ontario/",
+        "https://magnamining.com/magna-mining-reports-results-of-crean-hill-pre-feasibility-study-with-construction-to-begin-in-2027/"
+      ],
+      "confidence": "A (issuer PFS filing; plan from October release)",
+      "priority": "P1",
+      "equipment_impact": "地下運搬・掘削・既存設備再生、排水、設備金融、外部破砕・選鉱。立坑巻上げ移行で後期のトラック増車需要は抑制。"
+    },
+    {
+      "id": "ca-20261130-nutrien-upstream-2029-plan",
+      "page": "Canada",
+      "country": "Canada",
+      "name": "Nutrien (potash and nitrogen portfolio)",
+      "commodity": "Potash",
+      "method": "Portfolio-level; not a mine-specific change",
+      "status": "Operating portfolio",
+      "reviewed_on": "2026-12-02",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "change_type": "corporate_volume_and_capex_targets",
+      "previous": "Prior quarterly outlook; no 2029 plan in change history.",
+      "current": "2029 plan targets additional 2 Mt combined upstream potash and nitrogen sales, annual company-wide CAPEX USD 2.0–2.2B, incremental free cash flow USD 1B by 2029.",
+      "values": {
+        "target_year": 2029,
+        "combined_potash_nitrogen_incremental_sales_t": 2000000,
+        "company_annual_capex_usd_b_low": 2,
+        "company_annual_capex_usd_b_high": 2.2,
+        "incremental_fcf_usd_b": 1
+      },
+      "source": "https://www.nutrien.com/news/press-releases/nutrien-to-outline-three-year-plan-to-deliver-usd1-billion-in-free-cash-flow-growth-and-higher-shareholder-returns-at-investor-day-1774",
+      "confidence": "A (corporate targets; not mine-specific)",
+      "priority": "P2",
+      "equipment_impact": "既存資産の稼働率改善、ボトルネック解消、自動化・保守。増販2MtはPotash単独でも鉱山別増産でもない。"
     }
   ],
   "market_changes": [
@@ -4861,6 +5009,48 @@
       "day_change_pct": 3.01,
       "previous": "45,579.91 (derived from published change)",
       "current": "46,950.96; +1,371.05 (+3.01%)"
+    },
+    {
+      "id": "market-20261201-thermal-coal-indonesia-hba",
+      "page": "Commodity",
+      "commodity": "Thermal coal",
+      "date": "2026-12-01",
+      "indicator": "Indonesia ESDM HBA 6322 kcal/kg GAR, 1–14 Dec 2026",
+      "previous_value": 130.81,
+      "value": 136.01,
+      "unit": "USD/t",
+      "previous": "15–30 Nov 2026: 130.81",
+      "current": "1–14 Dec: 136.01 (+3.98% vs prior period); HBA I 103.40, II 75.52, III 51.57 USD/t.",
+      "period_change_pct": 3.98,
+      "values": {
+        "hba_5300_previous": 100.11,
+        "hba_5300_current": 103.4,
+        "hba_4100_previous": 72.65,
+        "hba_4100_current": 75.52,
+        "hba_3400_previous": 50.05,
+        "hba_3400_current": 51.57
+      },
+      "source": "https://www.esdm.go.id/id/media-center/arsip-berita/awali-desember-2026-harga-batu-bara-acuan-menguat-jadi-usd-13601-per-ton",
+      "source_urls": [
+        "https://www.esdm.go.id/id/media-center/arsip-berita/awali-desember-2026-harga-batu-bara-acuan-menguat-jadi-usd-13601-per-ton",
+        "https://www.esdm.go.id/id/media-center/arsip-berita/hba-periode-kedua-november-2026-naik-415-persen-jadi-usd-13081-per-ton"
+      ],
+      "confidence": "A (government benchmark publication 2 Dec, effective 1 Dec)",
+      "priority": "P2",
+      "equipment_impact": "一般炭の参考指標上昇。原料炭価格やモンゴル・カナダ鉱山の実現価格と同一視しない。"
+    },
+    {
+      "id": "market-20261201-molybdenum-smm-basis-change",
+      "page": "Commodity",
+      "commodity": "Molybdenum",
+      "date": "2026-12-01",
+      "indicator": "SMM Tianjin 57% Mo oxide benchmark methodology (not a price change)",
+      "previous": "CIF Tianjin",
+      "current": "From 1 Dec, bonded warehouse collection basis; duty and VAT excluded. Five additional regional assessments launched.",
+      "source": "https://host.metal.com/announcements/2X437CSRI7ZYSNYUV45GCYYKHJKE4TQCBFQT56A-smm-announcementlaunch-of-five-new-molybdenum-price-assessments-and-update-to-the-tianjin-molybdenum-oxide-assessment",
+      "confidence": "A (benchmark administrator announcement 25 Nov; effective 1 Dec)",
+      "priority": "P2",
+      "equipment_impact": "時系列の比較可能性に影響。CIF旧系列と倉庫渡し新系列を分離する。鉱山投資に直接の変化なし。"
     }
   ],
   "provenance": {
