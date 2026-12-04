@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -3220,6 +3220,41 @@
       "confidence": "A (company announcement and government project description; life estimate)",
       "priority": "P2",
       "equipment_impact": "既存採石場を活用した新規採掘・選鉱。掘削運搬機械、破砕粉砕、排水、部品保守の潜在需要。機械台数未確認。"
+    },
+    {
+      "id": "ca-20261203-troilus-hitachi-wajax-fleet-loa",
+      "page": "Canada",
+      "country": "Canada",
+      "name": "Troilus Gold-Copper Project",
+      "commodity": "Gold; Copper",
+      "method": "Open pit (planned)",
+      "status": "Development / pre-construction",
+      "reviewed_on": "2026-12-04",
+      "event_date": "2026-12-03",
+      "publication_date": "2026-12-03",
+      "change_type": "mining_fleet_supplier_loa",
+      "previous": "2024 FS envisaged peak 41 trucks of 227t class; September 2026 technical report updated mine plan and schedule. No supplier LOA recorded in consolidated history; Metso processing order separately recorded.",
+      "current": "Troilus, Hitachi and Wajax executed a letter of award for planned 40 trucks of 320-tonne class and four hydraulic shovels, approximately CAD455m fleet capital and CAD1.9bn estimated life-of-mine value (equipment, parts, maintenance and services); phased deployment; trucks manufactured at Guelph, Wajax delivery, assembly, commissioning and support. Construction targeted 2027 subject to permits, finance and further agreements.",
+      "values": {
+        "truck_count_planned": 40,
+        "truck_class_tonnes": 320,
+        "hydraulic_shovels_planned": 4,
+        "fleet_capital_cad_m_approx": 455,
+        "life_of_mine_value_cad_m_approx": 1900,
+        "mine_life_years": 26,
+        "construction_target_year": 2027,
+        "community_contribution_cad_per_year": 200000
+      },
+      "source": "https://www.hitachicm.com/us/en/news/2026/troilus--hitachi-and-wajax-announce-mining-fleet-partnership-to-/",
+      "source_urls": [
+        "https://www.hitachicm.com/us/en/news/2026/troilus--hitachi-and-wajax-announce-mining-fleet-partnership-to-/",
+        "https://investors.wajax.com/2026-12-03-TROILUS%2C-HITACHI-AND-WAJAX-ANNOUNCE-MINING-FLEET-PARTNERSHIP-TO-ADVANCE-QUEBEC-GOLD-COPPER-PROJECT-TOWARD-CONSTRUCTION",
+        "https://www.globenewswire.com/news-release/2024/05/14/2881222/0/en/troilus-announces-feasibility-study-results-for-the-gold-copper-troilus-project-outlines-a-large-scale-22-year-open-pit-project-in-tier-one-jurisdiction-with-usd-884-5-million-npv-.html",
+        "https://www.troilusmining.com/news-and-media/news-releases/troilus-reports-updated-technical-report-following-completion-of-basic-engineering-delivering-after-tax-us32-billion-npv5-22-irr-and-cashflow-of-us69-billion-at-base-case-gold-price-of-us-3600oz"
+      ],
+      "confidence": "A (joint issuer/OEM/dealer announcement; LOA framework not unconditional purchase order)",
+      "priority": "P1",
+      "equipment_impact": "主力フリートの競争上の機会縮小。Wajaxが長期保守の主導権を確保する見込み。補助機械・独立系部品・再生等の余地は契約範囲次第。カナダ国内製造・人材育成を含む提案が競争上重要。"
     }
   ],
   "market_changes": [
@@ -5362,6 +5397,70 @@
       "confidence": "A (EIA republished Refinitiv data; not futures)",
       "priority": "P2",
       "equipment_impact": "短期反発。Oil Sandsの長期投資前提とは分離。"
+    },
+    {
+      "id": "market-20261203-cobalt-lme-cash-ask",
+      "page": "Commodity",
+      "commodity": "Cobalt",
+      "date": "2026-12-03",
+      "previous_date": "2026-12-02",
+      "reviewed_on": "2026-12-04",
+      "indicator": "LME official cash ask (delayed public data; page date pair 03/04 Dec)",
+      "previous_value": 46140,
+      "value": 49160,
+      "unit": "USD/t",
+      "previous": "46140",
+      "current": "49160",
+      "day_change_pct": 6.55,
+      "source": "https://www.lme.com/market-data/reports-and-data/lme-official-prices?sc_camp=93C6D1274EFC4A26BF6A9DDB8056B784",
+      "source_urls": [
+        "https://www.lme.com/market-data/reports-and-data/lme-official-prices?sc_camp=93C6D1274EFC4A26BF6A9DDB8056B784",
+        "https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices"
+      ],
+      "confidence": "A (LME published benchmark; date inferred from one-day-delayed display and previous snapshot)",
+      "priority": "P2",
+      "equipment_impact": "コバルト副産物の収益改善の可能性。流動性の低い指標のため継続性を確認。"
+    },
+    {
+      "id": "market-20261203-zinc-lme-cash-ask",
+      "page": "Commodity",
+      "commodity": "Zinc",
+      "date": "2026-12-03",
+      "previous_date": "2026-12-02",
+      "reviewed_on": "2026-12-04",
+      "indicator": "LME official cash ask (delayed public data; page date pair 03/04 Dec)",
+      "previous_value": 3711,
+      "value": 3525.5,
+      "unit": "USD/t",
+      "previous": "3711",
+      "current": "3525.5",
+      "day_change_pct": -5,
+      "source": "https://www.lme.com/market-data/reports-and-data/lme-official-prices?sc_camp=93C6D1274EFC4A26BF6A9DDB8056B784",
+      "source_urls": [
+        "https://www.lme.com/market-data/reports-and-data/lme-official-prices?sc_camp=93C6D1274EFC4A26BF6A9DDB8056B784",
+        "https://www.lme.com/Market-data/Reports-and-data/LME-Official-Prices"
+      ],
+      "confidence": "A (LME published benchmark; date inferred from one-day-delayed display and previous snapshot)",
+      "priority": "P2",
+      "equipment_impact": "現物指標の下落。3か月物終値とは別系列であり長期投資前提を直接変更しない。"
+    },
+    {
+      "id": "market-20261204-silver-kitco-bid-0702",
+      "page": "Commodity",
+      "commodity": "Silver",
+      "date": "2026-12-04",
+      "reviewed_on": "2026-12-04",
+      "indicator": "Kitco spot bid intraday 07:02 EST (not settlement)",
+      "previous_value": 45.805,
+      "value": 43.63,
+      "unit": "USD/troy oz",
+      "previous": "45.805 (derived from Kitco reported absolute change)",
+      "current": "43.63",
+      "day_change_pct": -4.75,
+      "source": "https://www.kitco.com/price/precious-metals",
+      "confidence": "A (price provider quote; prior reference derived, intraday)",
+      "priority": "P2",
+      "equipment_impact": "銀・副産物鉱山の短期収益圧力。長期経済性を直接変更しない。"
     }
   ],
   "provenance": {
