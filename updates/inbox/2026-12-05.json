@@ -1,0 +1,118 @@
+{
+  "as_of": "2026-12-05",
+  "changes": [
+    {
+      "id": "ca-20261204-troilus-first-truck-production-schedule",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Troilus Gold-Copper Project",
+      "commodity": "Gold; Copper",
+      "method": "Open pit (planned)",
+      "status": "Development / pre-construction",
+      "event_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "reviewed_on": "2026-12-05",
+      "change_type": "fleet_production_schedule_disclosed",
+      "previous": "December 3 LOA disclosed 40 planned trucks and phased delivery without a specific first production batch date.",
+      "current": "Ontario government disclosed first six trucks expected to roll off Guelph production line in early 2028, Algoma steel sourcing, 20 workers added and 130 sustained at Guelph. Production date is not site delivery/commissioning date; underlying LOA remains subject to conditions.",
+      "values": {
+        "first_batch_trucks": 6,
+        "first_batch_production_target": "early 2028",
+        "planned_trucks_total": 40,
+        "workers_added": 20,
+        "workers_sustained": 130
+      },
+      "source": "https://news.ontario.ca/en/release/1008366/ontario-welcomes-455-million-investment-to-reshore-mining-truck-manufacturing",
+      "source_urls": [
+        "https://news.ontario.ca/en/release/1008366/ontario-welcomes-455-million-investment-to-reshore-mining-truck-manufacturing",
+        "https://troilusmining.com/news-and-media/news-releases/troilus-hitachi-and-wajax-announce-mining-fleet-partnership-to-advance-qubec-gold-copper-project-toward-construction"
+      ],
+      "confidence": "A (Ontario government statement; forward-looking manufacturing target)",
+      "priority": "P1",
+      "equipment_impact": "主力ダンプの製造タイミングが具体化。2027年の造成・補助機械、2028年以降の組立・保守市場の営業時期を検討。納入・稼働時期は未確定。"
+    },
+    {
+      "id": "fi-20261204-pampalo-social-impact-survey",
+      "country": "Finland",
+      "page": "Finland",
+      "name": "Pampalo Mine",
+      "commodity": "Gold",
+      "method": "Existing underground / surface mining; expansion method not revised",
+      "status": "Operating / expansion EIA",
+      "event_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "reviewed_on": "2026-12-05",
+      "change_type": "eia_social_impact_consultation",
+      "previous": "Environmental impact assessment underway.",
+      "current": "Company announced resident survey supporting social impact assessment within EIA, open 2026-12-05 to 2027-01-10. No construction decision, new reserve estimate or mining permit approval announced.",
+      "values": {
+        "survey_start": "2026-12-05",
+        "survey_end": "2027-01-10",
+        "capex": null
+      },
+      "source": "https://endomines.com/vastaa-etelaisen-kultalinjan-kaivoshankkeen-ja-pampalon-kaivoksen-laajennuksen-asukaskyselyyn/",
+      "source_urls": [
+        "https://endomines.com/vastaa-etelaisen-kultalinjan-kaivoshankkeen-ja-pampalon-kaivoksen-laajennuksen-asukaskyselyyn/"
+      ],
+      "confidence": "A (company consultation notice; publication date corroborated by secondary index)",
+      "priority": "P2",
+      "equipment_impact": "既存鉱山拡張に伴う建機・保守需要の潜在機会。発注・増産確定ではない。"
+    },
+    {
+      "id": "fi-20261204-southern-gold-line-social-impact-survey",
+      "country": "Finland",
+      "page": "Finland",
+      "name": "Southern Karelian Gold Line",
+      "commodity": "Gold",
+      "method": "Not confirmed in this announcement",
+      "status": "Development / EIA",
+      "event_date": "2026-12-04",
+      "publication_date": "2026-12-04",
+      "reviewed_on": "2026-12-05",
+      "change_type": "eia_social_impact_consultation",
+      "previous": "Environmental impact assessment underway.",
+      "current": "Company announced resident survey supporting social impact assessment within EIA, open 2026-12-05 to 2027-01-10. No construction decision, new reserve estimate or mining permit approval announced.",
+      "values": {
+        "survey_start": "2026-12-05",
+        "survey_end": "2027-01-10",
+        "capex": null
+      },
+      "source": "https://endomines.com/vastaa-etelaisen-kultalinjan-kaivoshankkeen-ja-pampalon-kaivoksen-laajennuksen-asukaskyselyyn/",
+      "source_urls": [
+        "https://endomines.com/vastaa-etelaisen-kultalinjan-kaivoshankkeen-ja-pampalon-kaivoksen-laajennuksen-asukaskyselyyn/"
+      ],
+      "confidence": "A (company consultation notice; publication date corroborated by secondary index)",
+      "priority": "P2",
+      "equipment_impact": "新規鉱床の許認可進展を監視。機械規格・台数・発注時期は未公表。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261204-silver-kitco-bid-1700-recovery",
+      "page": "Commodity",
+      "commodity": "Silver",
+      "date": "2026-12-04",
+      "reviewed_on": "2026-12-05",
+      "indicator": "Kitco NY spot bid at 17:00 EST (late session; not official settlement)",
+      "previous_value": 43.63,
+      "value": 46.24,
+      "unit": "USD/troy oz",
+      "previous": "43.63 (same-day 07:02 EST quote in prior report)",
+      "current": "46.24 at 17:00 EST; Kitco reports +0.95% versus its prior-day reference",
+      "intraday_change_pct": 5.98,
+      "day_change_pct": 0.95,
+      "source": "https://www.kitco.com/price/precious-metals?Currency=USD&Symbol=CAD&langId=EN&multiCurrency=false&period=7862400000",
+      "source_urls": [
+        "https://www.kitco.com/price/precious-metals?Currency=USD&Symbol=CAD&langId=EN&multiCurrency=false&period=7862400000",
+        "https://www.kitco.com/price/precious-metals"
+      ],
+      "confidence": "A (price provider; same-day comparison, not day-on-day)",
+      "priority": "P2",
+      "equipment_impact": "前日報告の急落が同日中に反転。短期価格変動を長期鉱山投資前提に外挿しない。"
+    }
+  ],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
