@@ -647,6 +647,20 @@
         "resource": "Updated resource estimate effective 2026-04-15; numeric reserve/resource totals not recorded here",
         "nextstep": "H1 2027 construction, late 2027 first ore sales, early 2030 commercial production targets",
         "source": "https://magnamining.com/magna-mining-announces-filing-of-the-ni-43-101-pre-feasibility-technical-report-for-the-crean-hill-project-in-sudbury-ontario/"
+      },
+      {
+        "country": "Canada",
+        "name": "Battery Hill Manganese Project",
+        "commodity": "Manganese",
+        "method": "Open pit",
+        "status": "Development / evaluation",
+        "owner": "Manganese X Energy Corp. (100%)",
+        "operator": "Manganese X Energy Corp. (developer; company-operated mining crew and leased equipment contemplated; not operating)",
+        "output": "2026 PFS: 1.35 Mt/y mined ore feed to sorter; 128 kt/y HPMSM in years 1–38, 40 kt/y stockpile phase",
+        "life": "38 years active mining; 102 years overall including 64 years stockpile processing",
+        "resource": "P&P reserves 51.40 Mt @ 6.32% Mn, effective 2026-11-26; M&I resources 53.76 Mt @ 6.71% Mn inclusive of reserves, inferred 15.41 Mt @ 6.62%, effective 2026-10-26",
+        "nextstep": "Feasibility study, environmental assessment and permitting, customer qualification, offtake and financing; FID not announced",
+        "source": "https://www.manganesexenergycorp.com/manganese-x-energy-announces-battery-hill-pre-feasibility-study-with-us1-03-billion-after-tax-npv10-39-after-tax-irr-and-2-5-year-payback/"
       }
     ],
     "coordinates": [
@@ -3402,6 +3416,56 @@
       "confidence": "A (issuer presentations slide 19 and company release; all future milestones targets, dates approximate; historical catch-up)",
       "priority": "P1",
       "equipment_impact": "SMS Equipment・Komatsuの選定済み案件。2027年Q1の正式契約・TTN設備金融、Q3のFIDを受注確度と要員・部品準備の重要Gateとする。確定注文・売上計上時期ではない。"
+    },
+    {
+      "country": "Canada",
+      "name": "Battery Hill Manganese Project",
+      "commodity": "Manganese",
+      "method": "Open pit",
+      "status": "Development / evaluation",
+      "owner": "Manganese X Energy Corp. (100%)",
+      "operator": "Manganese X Energy Corp. (developer; company-operated mining crew and leased equipment contemplated; not operating)",
+      "output": "2026 PFS: 1.35 Mt/y mined ore feed to sorter; 128 kt/y HPMSM in years 1–38, 40 kt/y stockpile phase",
+      "life": "38 years active mining; 102 years overall including 64 years stockpile processing",
+      "resource": "P&P reserves 51.40 Mt @ 6.32% Mn, effective 2026-11-26; M&I resources 53.76 Mt @ 6.71% Mn inclusive of reserves, inferred 15.41 Mt @ 6.62%, effective 2026-10-26",
+      "nextstep": "Feasibility study, environmental assessment and permitting, customer qualification, offtake and financing; FID not announced",
+      "source": "https://www.manganesexenergycorp.com/manganese-x-energy-announces-battery-hill-pre-feasibility-study-with-us1-03-billion-after-tax-npv10-39-after-tax-irr-and-2-5-year-payback/",
+      "id": "ca-20261130-battery-hill-pfs-catchup",
+      "page": "Canada",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "reviewed_on": "2026-12-06",
+      "change_type": "pfs_initial_reserve_catchup",
+      "previous": "2022 PEA: USD350M initial CAPEX, USD486M after-tax NPV10, 25% after-tax IRR, 47-year project life, 68 kt/y HPMSM; inferred resources included; no P&P reserves established in PEA.",
+      "current": "2026 PFS: first P&P reserves 51.40 Mt @ 6.32% Mn; USD367M initial CAPEX (Q4 2026 USD), USD295M sustaining CAPEX, USD1,032M after-tax NPV10, 39% IRR, 102-year total project life but only 38 years active mining followed by 64 years stockpile processing. Conventional open pit, owner crew and leased equipment contemplated. Different study assumptions; not like-for-like. November 30 release newly captured in dashboard, not a December announcement.",
+      "values": {
+        "initial_capex_previous_usd_m": 350,
+        "initial_capex_current_usd_m": 367,
+        "sustaining_capex_usd_m": 295,
+        "after_tax_npv10_previous_usd_m": 486,
+        "after_tax_npv10_current_usd_m": 1032,
+        "after_tax_irr_previous_pct": 25,
+        "after_tax_irr_current_pct": 39,
+        "project_life_previous_years": 47,
+        "project_life_current_years": 102,
+        "active_mining_years": 38,
+        "stockpile_processing_years": 64,
+        "proven_probable_reserve_mt": 51.4,
+        "reserve_mn_grade_pct": 6.32,
+        "reserve_effective_date": "2026-11-26",
+        "mined_ore_feed_to_sorter_mt_y": 1.35,
+        "hpmsm_active_mining_kt_y": 128,
+        "hpmsm_stockpile_kt_y": 40,
+        "hpmsm_life_average_kt_y": 73,
+        "capex_basis": "Q4 2026 USD"
+      },
+      "source_urls": [
+        "https://www.manganesexenergycorp.com/manganese-x-energy-announces-battery-hill-pre-feasibility-study-with-us1-03-billion-after-tax-npv10-39-after-tax-irr-and-2-5-year-payback/",
+        "https://www.manganesexenergycorp.com/battery-hill-pfs/"
+      ],
+      "confidence": "A (issuer PFS release; engineering estimates, not FID or orders)",
+      "priority": "P1",
+      "equipment_impact": "自社操業・機械リース前提の新規露天掘り案件。Rental/Equipment Financing、保守契約、選鉱設備が候補。機械サイズ・台数は未公表。採掘フリート需要を102年とみなさない。"
     }
   ],
   "market_changes": [
