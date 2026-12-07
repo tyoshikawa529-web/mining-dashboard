@@ -1,0 +1,72 @@
+{
+  "as_of": "2026-12-07",
+  "changes": [
+    {
+      "id": "mn-20261129-shivee-ovoo-reserve-life-catchup",
+      "page": "Mongolia",
+      "country": "Mongolia",
+      "name": "Shivee-Ovoo",
+      "commodity": "Thermal coal / Lignite",
+      "method": "Open pit",
+      "status": "Operating",
+      "publication_date": "2026-11-29",
+      "event_date": "2026-11-29",
+      "reviewed_on": "2026-12-07",
+      "change_type": "reserve_and_mine_life_update_catchup",
+      "previous": "Prior estimate not directly reconciled to the new assessment; 2025 holding company report separately stated 605 Mt at the 4,290 ha Shine-Us operating area. Scope/classification comparability not established.",
+      "current": "Holding company's November 29 announcement headline reports a 35% increase and 82-year extension; its mining policy director quoted in Mining.mn reports 793.6 Mt. December 7 MICC weekly report corroborates the figure and council approval. Extension assumes current capacity; not a new production target. Technical classification, effective date, exact prior comparable quantity and absolute remaining mine life not verified. Historical catch-up.",
+      "values": {
+        "reported_new_estimate_mt": 793.6,
+        "reported_increase_pct": 35,
+        "reported_life_extension_years": 82,
+        "prior_comparable_mt": null,
+        "absolute_remaining_life_years": null,
+        "prior_separate_2025_operating_area_estimate_mt": 605
+      },
+      "source": "https://chinggiskhaanswf.mn/mn",
+      "source_urls": [
+        "https://chinggiskhaanswf.mn/mn",
+        "https://mining.mn/content/3232",
+        "https://en.micc.mn/post/18950274",
+        "https://chinggiskhaanswf.mn/en/news/266"
+      ],
+      "confidence": "A for official headline (indexed), B for exact tonnage (named executive quotation and corroboration); technical report not obtained; no classification as JORC P&P",
+      "priority": "P1",
+      "equipment_impact": "既存褐炭露天鉱山の長期稼働・更新機械、部品、再生需要にプラス。現行能力前提の延長であり、増産、追加フリート、短期CAPEXの確定ではない。"
+    },
+    {
+      "id": "ca-20261207-spanish-mountain-wlfn-engagement",
+      "page": "Canada",
+      "country": "Canada",
+      "name": "Spanish Mountain Gold Project",
+      "commodity": "Gold",
+      "method": "Open pit (proposed)",
+      "status": "Development / EA and FS",
+      "event_date": "2026-12-07",
+      "publication_date": "2026-12-07",
+      "reviewed_on": "2026-12-07",
+      "change_type": "first_nation_engagement_agreement",
+      "previous": "October 2 issuer update: ongoing engagement with Williams Lake First Nation, detailed project description targeted Q1 2027.",
+      "current": "December 7 issuer release distributed by Business Wire: early-phase engagement agreement with Williams Lake First Nation, covering information sharing, technical review, community discussions and capacity funding, and early employment/training/procurement discussions. Not consent or regulatory approval. FS fully funded; construction decision target 2028 reiterated; no new equipment order or CAPEX revision.",
+      "values": {
+        "construction_decision_target_year": 2028,
+        "detailed_project_description_prior_target": "Q1 2027",
+        "capacity_funding_amount": null
+      },
+      "source": "https://finance.yahoo.com/energy/articles/spanish-mountain-gold-announces-early-110000851.html",
+      "source_urls": [
+        "https://finance.yahoo.com/energy/articles/spanish-mountain-gold-announces-early-110000851.html",
+        "https://www.stocktitan.net/news/SPAUF/spanish-mountain-gold-announces-early-phase-engagement-agreement-lgd87cxzr43r.html",
+        "https://spanishmountaingold.com/news/2026/spanish-mountain-gold-reports-on-environmental-assessment-status-and-provides-update-on-first-nations-engagement/"
+      ],
+      "confidence": "A (issuer release distributed via Business Wire and prior issuer release; wire original URL unavailable, syndicated text available)",
+      "priority": "P2",
+      "equipment_impact": "環境評価の前進。将来の大型露天掘りフリート、造成、保守、現地調達・人材育成の商機。建設決定目標は2028年で、受注や前倒しは未確定。"
+    }
+  ],
+  "market_changes": [],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
