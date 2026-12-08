@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-12-08",
+  "changes": [
+    {
+      "id": "ak-20261204-ambler-nana-aidea-spe",
+      "page": "Alaska",
+      "country": "Alaska",
+      "name": "Arctic / Ambler Access Project",
+      "commodity": "Copper / Zinc / Silver / Gold / Lead",
+      "method": "Proposed open pit (Arctic); road infrastructure separate",
+      "status": "Development / permitting",
+      "event_date": "2026-12-04",
+      "publication_date": "2026-12-08",
+      "reviewed_on": "2026-12-08",
+      "change_type": "access_infrastructure_governance",
+      "previous": "AIDEA advancing proposed road; federal rights-of-way secured October 2025; NANA withdrew from road involvement in 2024.",
+      "current": "AIDEA and NANA boards authorized joint special purpose entity to oversee the 211-mile industrial road; AIDEA announced December 4, Trilogy confirmed December 8. Definitive agreements, further fieldwork, engineering and subsistence planning remain; no construction decision or NANA right-of-way grant. AIDEA has already invested roughly USD85M, not incremental funding. Arctic mine ownership unchanged.",
+      "values": {
+        "road_length_miles": 211,
+        "road_length_km": 339.57,
+        "aidea_historical_investment_usd_m": 85,
+        "construction_decision": null,
+        "new_capex": null
+      },
+      "source": "https://trilogymetals.com/news-and-media/news/trilogy-metals-welcomes-nana-partnership-with-aidea-on-the-ambler-access-project-in-alaska/",
+      "source_urls": [
+        "https://trilogymetals.com/news-and-media/news/trilogy-metals-welcomes-nana-partnership-with-aidea-on-the-ambler-access-project-in-alaska/",
+        "https://www.aidea.org/About/News-Publications-and-Resources/Press-Releases"
+      ],
+      "confidence": "A (issuer and state development authority announcement index; future road decision uncertain)",
+      "priority": "P1",
+      "equipment_impact": "道路造成用建機・Rental・補助設備の潜在商機、Arctic鉱山の将来大型フリート・保守需要の実現条件改善。ただし建設決定、道路工事発注、鉱山FID・機械納入時期の変更なし。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261208-cobalt-smm-china-metal",
+      "page": "Commodity",
+      "commodity": "Cobalt",
+      "date": "2026-12-08",
+      "reviewed_on": "2026-12-08",
+      "indicator": "SMM China Cobalt Metal assessment midpoint (USD converted)",
+      "previous_date": "2026-12-07",
+      "previous_value": 45885.02,
+      "value": 43212.68,
+      "unit": "USD/metric tonne",
+      "day_change_pct": -5.82,
+      "previous": "45,885.02 (derived from SMM reported daily change)",
+      "current": "43,212.68; -2,672.34 (-5.82%)",
+      "source": "https://www-old.metal.com/",
+      "source_urls": [
+        "https://www-old.metal.com/"
+      ],
+      "confidence": "A (price assessment publisher; previous derived from reported change; USD FX can affect comparison)",
+      "priority": "P2",
+      "equipment_impact": "コバルト副産物収益に短期下押し。LME指標とは別系列であり、単日変動を長期設備投資の変更とみなさない。"
+    }
+  ],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
