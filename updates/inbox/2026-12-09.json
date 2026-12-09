@@ -1,0 +1,301 @@
+{
+  "as_of": "2026-12-09",
+  "changes": [
+    {
+      "id": "ca-20261208-lac-knife-eu-crma-designation",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Lac Knife Graphite Project",
+      "commodity": "Graphite",
+      "method": "Open pit (existing proposed design)",
+      "status": "Development / FS",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "reviewed_on": "2026-12-09",
+      "change_type": "eu_crma_strategic_project_designation",
+      "previous": "Existing development project; not designated under the December 2026 CRMA decision before its adoption.",
+      "current": "European Commission decision C(2026)9950 adopted December 8 recognizes Lac Knife Graphite Project, promoted by Focus Graphite Inc., as a Strategic Project. Designation is not FID, funding award, mine permit or new fleet order. 2023 FS: 27-year open pit, 47,781 t/y graphite concentrate, C$236.5M initial CAPEX, C$19.66M initial mine equipment and facilities. All study figures are existing context, not revised by this designation.",
+      "values": {
+        "designation_date": "2026-12-08",
+        "eu_non_eu_projects_round_2": 19,
+        "canadian_projects_round_2": 8,
+        "promoter": "Focus Graphite Inc.",
+        "mine_life_years": 27,
+        "concentrate_t_y": 47781,
+        "initial_capex_cad_m": 236.5,
+        "initial_mine_equipment_facilities_cad_m": 19.66,
+        "study_year": 2023,
+        "new_capex": null,
+        "new_fleet_order": null
+      },
+      "source": "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+      "source_urls": [
+        "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+        "https://focusgraphite.com/lac-knife/"
+      ],
+      "confidence": "A (European Commission decision annex; existing project context from issuer or government)",
+      "priority": "P2",
+      "equipment_impact": "新規露天掘り建機・選鉱設備・長期部品需要。資金調達支援の可能性、発注確定ではない。"
+    },
+    {
+      "id": "ca-20261208-rose-eu-crma-designation",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Rose Lithium-Tantalum Project",
+      "commodity": "Lithium / Tantalum",
+      "method": "Open pit (existing proposed design)",
+      "status": "Development / permitting and financing",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "reviewed_on": "2026-12-09",
+      "change_type": "eu_crma_strategic_project_designation",
+      "previous": "Existing development project; not designated under the December 2026 CRMA decision before its adoption.",
+      "current": "European Commission decision C(2026)9950 adopted December 8 recognizes Rose Lithium-Tantalum Project, promoted by Critical Elements Lithium Corporation, as a Strategic Project. Designation is not FID, funding award, mine permit or new fleet order. Existing government project description: 4,500 t/d ore, 17-year mine life, 26 years including construction and reclamation. All study figures are existing context, not revised by this designation.",
+      "values": {
+        "designation_date": "2026-12-08",
+        "eu_non_eu_projects_round_2": 19,
+        "canadian_projects_round_2": 8,
+        "promoter": "Critical Elements Lithium Corporation",
+        "ore_t_d": 4500,
+        "mine_life_years": 17,
+        "total_project_years": 26,
+        "new_capex": null,
+        "new_fleet_order": null
+      },
+      "source": "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+      "source_urls": [
+        "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/80005?culture=en-CA"
+      ],
+      "confidence": "A (European Commission decision annex; existing project context from issuer or government)",
+      "priority": "P2",
+      "equipment_impact": "露天掘り・造成・Rental、選鉱・保守の潜在需要。新たな建設決定なし。"
+    },
+    {
+      "id": "ca-20261208-sisson-eu-crma-designation",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Sisson Tungsten-Molybdenum Project",
+      "commodity": "Tungsten / Molybdenum",
+      "method": "Open pit (existing proposed design)",
+      "status": "Development / FS and pre-construction",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "reviewed_on": "2026-12-09",
+      "change_type": "eu_crma_strategic_project_designation",
+      "previous": "Existing development project; not designated under the December 2026 CRMA decision before its adoption.",
+      "current": "European Commission decision C(2026)9950 adopted December 8 recognizes Sisson Tungsten-Molybdenum Project, promoted by Northcliff Resources Ltd., as a Strategic Project. Designation is not FID, funding award, mine permit or new fleet order. Existing 2026 FS: C$1,528M initial CAPEX, C$571M sustaining, 30,000 t/d, 27 years, autonomous off-highway haul trucks, electric shovels and hydraulic excavators. All study figures are existing context, not revised by this designation.",
+      "values": {
+        "designation_date": "2026-12-08",
+        "eu_non_eu_projects_round_2": 19,
+        "canadian_projects_round_2": 8,
+        "promoter": "Northcliff Resources Ltd.",
+        "study_year": 2026,
+        "initial_capex_cad_m": 1528,
+        "sustaining_capex_cad_m": 571,
+        "ore_t_d": 30000,
+        "mine_life_years": 27,
+        "construction_decision_target_year": 2027,
+        "new_capex": null,
+        "new_fleet_order": null
+      },
+      "source": "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+      "source_urls": [
+        "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+        "https://www.northcliffresources.com/2026feasibilityupdate"
+      ],
+      "confidence": "A (European Commission decision annex; existing project context from issuer or government)",
+      "priority": "P1",
+      "equipment_impact": "AHSを想定する大型案件。資金調達・Offtake進展を監視。新規OEM選定・受注は未発表。"
+    },
+    {
+      "id": "ca-20261208-matawinie-eu-crma-designation",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Matawinie Graphite Mine",
+      "commodity": "Graphite",
+      "method": "Open pit (existing proposed design)",
+      "status": "Construction",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "reviewed_on": "2026-12-09",
+      "change_type": "eu_crma_strategic_project_designation",
+      "previous": "Existing development project; not designated under the December 2026 CRMA decision before its adoption.",
+      "current": "European Commission decision C(2026)9950 adopted December 8 recognizes Matawinie Graphite Mine, promoted by Nouveau Monde Graphite Inc., as a Strategic Project. Designation is not FID, funding award, mine permit or new fleet order. Existing construction project; planned approximately 106,000 t/y graphite concentrate; Canadian national-interest designation in November 2025. All study figures are existing context, not revised by this designation.",
+      "values": {
+        "designation_date": "2026-12-08",
+        "eu_non_eu_projects_round_2": 19,
+        "canadian_projects_round_2": 8,
+        "promoter": "Nouveau Monde Graphite Inc.",
+        "concentrate_t_y": 106000,
+        "existing_canadian_designation": "2025-11",
+        "new_capex": null,
+        "new_fleet_order": null
+      },
+      "source": "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+      "source_urls": [
+        "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+        "https://www.businesswire.com/news/home/20261209205002/en/NMGs-Matawinie-Mine-Recognized-as-a-Strategic-Project-by-the-European-Commission"
+      ],
+      "confidence": "A (European Commission decision annex; existing project context from issuer or government)",
+      "priority": "P2",
+      "equipment_impact": "建設・立上げ・長期保守。指定は新規Fleet発注や生産能力の改訂を意味しない。"
+    },
+    {
+      "id": "ca-20261208-wicheeda-eu-crma-designation",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Wicheeda Rare Earth Elements Project",
+      "commodity": "Rare Earth Elements",
+      "method": "Open pit (existing proposed design)",
+      "status": "Development / PFS",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "reviewed_on": "2026-12-09",
+      "change_type": "eu_crma_strategic_project_designation",
+      "previous": "Existing development project; not designated under the December 2026 CRMA decision before its adoption.",
+      "current": "European Commission decision C(2026)9950 adopted December 8 recognizes Wicheeda Rare Earth Elements Project, promoted by Defense Metals Corp., as a Strategic Project. Designation is not FID, funding award, mine permit or new fleet order. Existing 2025 PFS for open pit rare earth mining; project development and technical studies ongoing. All study figures are existing context, not revised by this designation.",
+      "values": {
+        "designation_date": "2026-12-08",
+        "eu_non_eu_projects_round_2": 19,
+        "canadian_projects_round_2": 8,
+        "promoter": "Defense Metals Corp.",
+        "study_year": 2025,
+        "new_capex": null,
+        "new_fleet_order": null
+      },
+      "source": "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+      "source_urls": [
+        "https://single-market-economy.ec.europa.eu/document/download/13647ab8-e99f-4283-984e-0cfa0ba48f21_en?filename=C_2026_9950_1_EN_annexe_acte_autonome_part1_v1.pdf&prefLang=uk",
+        "https://www.prnewswire.com/news-releases/defense-metals-provides-update-on-wicheeda-project-development-302700530.html"
+      ],
+      "confidence": "A (European Commission decision annex; existing project context from issuer or government)",
+      "priority": "P2",
+      "equipment_impact": "露天掘り建機・選鉱・加工設備の中期機会。FID・機械台数未確定。"
+    },
+    {
+      "id": "ak-20261209-arctic-definitive-fs-schedule",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "Arctic Project",
+      "commodity": "Copper / Zinc / Lead / Gold / Silver",
+      "method": "Open pit (proposed)",
+      "status": "Development / permitting and engineering",
+      "event_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "reviewed_on": "2026-12-09",
+      "change_type": "definitive_feasibility_schedule",
+      "previous": "2023 FS; FAST-41 review and Ambler road governance developments already tracked. No definitive Ambler Metals FS timetable in previous dashboard history.",
+      "current": "Trilogy December 9 issuer release sets Q1 2027 start and mid-2028 completion target for Ambler Metals definitive FS; independent mid-study review late 2027 and review after completion to support JV FID. Mining engineering is one of four work packages. Federal draft EIS target October 8 2027, final EIS August 11 2028, ROD September 15 2028 per existing government schedule; these are not new schedule revisions. New drill assays are not a resource/reserve update. No construction decision, CAPEX revision or fleet order.",
+      "values": {
+        "definitive_fs_start": "Q1 2027",
+        "definitive_fs_completion": "mid-2028",
+        "midpoint_review": "late 2027",
+        "draft_eis_target": "2027-10-08",
+        "final_eis_target": "2028-08-11",
+        "rod_target": "2028-09-15",
+        "fid_date": null,
+        "new_capex": null,
+        "new_fleet_order": null
+      },
+      "source": "https://www.newswire.ca/news-releases/trilogy-metals-reports-high-grade-copper-zinc-silver-gold-lead-drill-results-at-the-arctic-project-in-alaska-833367100.html",
+      "source_urls": [
+        "https://www.newswire.ca/news-releases/trilogy-metals-reports-high-grade-copper-zinc-silver-gold-lead-drill-results-at-the-arctic-project-in-alaska-833367100.html",
+        "https://www.permits.performance.gov/proj/arctic-project/environmental-impact-statement-eis"
+      ],
+      "confidence": "A (issuer release and US federal permitting dashboard; all future dates targets)",
+      "priority": "P1",
+      "equipment_impact": "2027年のMining設計ワークパッケージがFleet仕様・AHS・保守設計への早期提案機会。2028年半ばFS完了後の投資判断を見込むが、建設・発注時期は未確定。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261208-brent-eia-2027-forecast",
+      "page": "Commodity",
+      "commodity": "Brent",
+      "date": "2026-12-08",
+      "previous_date": "2026-11-10",
+      "reviewed_on": "2026-12-09",
+      "indicator": "EIA Brent spot annual average 2027 (NOT futures settlement or current spot)",
+      "previous_value": 85.78,
+      "value": 85,
+      "unit": "USD/bbl",
+      "previous": "2026-11-10 STEO: 85.78",
+      "current": "2026-12-08 STEO: 85 (-0.9% vs previous forecast)",
+      "forecast_change_pct": -0.9,
+      "forecast_year": 2027,
+      "values": {
+        "previous_2026_annual_average": 97.44,
+        "current_2026_annual_average": 96.44,
+        "previous_2027_quarterly_averages": [
+          94.9,
+          89,
+          83.03,
+          76.94
+        ],
+        "current_2027_quarterly_averages": [
+          91.95,
+          88.66,
+          83.03,
+          76.94
+        ],
+        "forecast_input_cutoff": "2026-12-03"
+      },
+      "source": "https://www.eia.gov/outlooks/steo/pdf/compare.pdf",
+      "source_urls": [
+        "https://www.eia.gov/outlooks/steo/pdf/compare.pdf",
+        "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+        "https://www.eia.gov/pressroom/releases/press595.php"
+      ],
+      "confidence": "A (EIA official forecast comparison table p.2, not a market settlement)",
+      "priority": "P2",
+      "equipment_impact": "2027年のOil Sands収益前提は前回予測より低下。価格差・企業別ヘッジ・CAPEXは別途確認。設備投資削減を直接意味しない。"
+    },
+    {
+      "id": "market-20261208-wti-eia-2027-forecast",
+      "page": "Commodity",
+      "commodity": "WTI",
+      "date": "2026-12-08",
+      "previous_date": "2026-11-10",
+      "reviewed_on": "2026-12-09",
+      "indicator": "EIA WTI spot annual average 2027 (NOT futures settlement or current spot)",
+      "previous_value": 80.54,
+      "value": 78.85,
+      "unit": "USD/bbl",
+      "previous": "2026-11-10 STEO: 80.54",
+      "current": "2026-12-08 STEO: 78.85 (-2.1% vs previous forecast)",
+      "forecast_change_pct": -2.1,
+      "forecast_year": 2027,
+      "values": {
+        "previous_2026_annual_average": 88.29,
+        "current_2026_annual_average": 87,
+        "previous_2027_quarterly_averages": [
+          88.9,
+          84,
+          78.03,
+          71.94
+        ],
+        "current_2027_quarterly_averages": [
+          85.32,
+          82.66,
+          77.03,
+          70.94
+        ],
+        "forecast_input_cutoff": "2026-12-03"
+      },
+      "source": "https://www.eia.gov/outlooks/steo/pdf/compare.pdf",
+      "source_urls": [
+        "https://www.eia.gov/outlooks/steo/pdf/compare.pdf",
+        "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+        "https://www.eia.gov/pressroom/releases/press595.php"
+      ],
+      "confidence": "A (EIA official forecast comparison table p.2, not a market settlement)",
+      "priority": "P2",
+      "equipment_impact": "2027年のOil Sands収益前提は前回予測より低下。価格差・企業別ヘッジ・CAPEXは別途確認。設備投資削減を直接意味しない。"
+    }
+  ],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
