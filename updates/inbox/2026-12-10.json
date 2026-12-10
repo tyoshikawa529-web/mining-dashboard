@@ -1,0 +1,144 @@
+{
+  "as_of": "2026-12-10",
+  "changes": [
+    {
+      "id": "ca-20261203-marathon-full-closure-assurance",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Marathon Copper-Palladium Project",
+      "commodity": "Copper / Palladium",
+      "method": "Open pit",
+      "status": "Construction",
+      "event_date": "2026-12-03",
+      "publication_date": "2026-12-08",
+      "reviewed_on": "2026-12-10",
+      "change_type": "full_closure_financial_assurance",
+      "previous": "C$6.5M bond for early works in October 2026.",
+      "current": "Full C$69.08M closure-plan financial assurance posted; remaining C$62.58M posted Dec 3 as surety bonds. Issuer announced Dec 8 that closure assurance requirements for construction across whole site are satisfied. Not a new project CAPEX or fleet award.",
+      "values": {
+        "previous_cad_m": 6.5,
+        "total_cad_m": 69.08,
+        "increment_cad_m": 62.58,
+        "year": 2026
+      },
+      "source": "https://genmining.com/news/2026/generation-mining-posts-full-closure-financial-ass-23498/",
+      "source_urls": [
+        "https://genmining.com/news/2026/generation-mining-posts-full-closure-financial-ass-23498/"
+      ],
+      "confidence": "A (issuer or government primary release; future plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "全面建設に向けた条件の解消。造成・補助機・Rental・既存発注済CATフリートの立上げ後保守。新規発注確定ではない。"
+    },
+    {
+      "id": "ca-20261209-crawford-swiss-steel-federal-recognition",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Crawford",
+      "commodity": "Nickel / Cobalt",
+      "method": "Open pit",
+      "status": "Development / financing",
+      "event_date": "2026-12-09",
+      "publication_date": "2026-12-09",
+      "reviewed_on": "2026-12-10",
+      "change_type": "federal_recognition_downstream_partnership",
+      "previous": "Oct 23 2026 proposed partnership framework signed; no federal recognition under this round previously recorded.",
+      "current": "Federal recognition Dec 9 of existing Canada Nickel / Swiss Steel Group proposed partnership; up to 1M t/y semi-finished low-carbon steel from 2030 via NetZero Metals using Crawford nickel-chrome magnetite concentrate. Not a binding new mine offtake, equity investment, FID or fleet contract.",
+      "values": {
+        "framework_signed": "2026-10-23",
+        "planned_steel_t_y": 1000000,
+        "target_start_year": 2030,
+        "new_fleet_order": null
+      },
+      "source": "https://www.newswire.ca/news-releases/canada-nickel-welcomes-federal-recognition-of-proposed-swiss-steel-group-partnership-880904017.html",
+      "source_urls": [
+        "https://www.newswire.ca/news-releases/canada-nickel-welcomes-federal-recognition-of-proposed-swiss-steel-group-partnership-880904017.html",
+        "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-over-100-deals-under-the-critical-mi.html",
+        "https://swisssteel-group.com/en/media/swiss-steel-group-and-canada-nickel-company-announce-intention-to-establish-an-exclusive-long-term-low-co2-steel-partnership"
+      ],
+      "confidence": "A (issuer or government primary release; future plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "副産物の販売経路の潜在的改善。2027Q1の正式Fleet契約・設備金融の変更なし。"
+    },
+    {
+      "id": "ca-20261202-begin-lamarche-kfw-eca-interest",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Bégin-Lamarche Phosphate Project",
+      "commodity": "Phosphate",
+      "method": "Open pit (proposed)",
+      "status": "Development / financing exploration",
+      "event_date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "reviewed_on": "2026-12-10",
+      "change_type": "conditional_debt_arranger_interest_catchup",
+      "previous": "Nov 18 dashboard recorded UKEF conditional C$220M interest; Sept 16 SERV support letter ~US$212.5M for eligible Swiss exports (existing context).",
+      "current": "KfW IPEX-Bank Dec 2 letter of support indicates interest in arranging up to US$570M debt jointly with other lenders and acting as European ECA lead/arranger. This is within ECA-covered facilities, not additive to UKEF/SERV figures or a binding commitment. Recaptured in Dec 9 federal backgrounder. Subject to DFS, diligence, approvals and definitive documentation.",
+      "values": {
+        "potential_debt_usd_m": 570,
+        "existing_ukef_cad_m": 220,
+        "existing_serv_usd_m": 212.5,
+        "year": 2026,
+        "committed_new_financing": null
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/1490078/000175392626002301/g086051_ex99-1.htm",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1490078/000175392626002301/g086051_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1490078/000175392626001786/g085953_ex99-1.htm",
+        "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-over-100-deals-under-the-critical-mi.html"
+      ],
+      "confidence": "A (issuer or government primary release; future plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "輸出信用と調達先の関係が重要。欧州製設備・サービス調達の可能性。建機受注・FIDは未確定。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261208-brent-eia-republished-spot-close",
+      "page": "Commodity",
+      "commodity": "Brent",
+      "date": "2026-12-08",
+      "previous_date": "2026-12-07",
+      "reviewed_on": "2026-12-10",
+      "indicator": "Refinitiv wholesale spot close republished by EIA Dec 9 (not ICE futures)",
+      "previous_value": null,
+      "value": 101.36,
+      "unit": "USD/bbl",
+      "previous": "Exact previous close not obtained; EIA reports +6.5%",
+      "current": "101.36",
+      "day_change_pct": 6.5,
+      "source": "https://www.eia.gov/todayinenergy/prices.php?trk=public_post_comment-text",
+      "source_urls": [
+        "https://www.eia.gov/todayinenergy/prices.php?trk=public_post_comment-text"
+      ],
+      "confidence": "A (EIA published Refinitiv snapshot; exact prior close not independently obtained)",
+      "priority": "P2",
+      "equipment_impact": "原油現物の短期上昇。WTI/WCSや長期価格・設備投資変更とは別。"
+    },
+    {
+      "id": "market-20261209-silver-kitco-late-us-spot",
+      "page": "Commodity",
+      "commodity": "Silver",
+      "date": "2026-12-09",
+      "reviewed_on": "2026-12-10",
+      "indicator": "Kitco spot late US session (not settlement)",
+      "previous_value": 44.963,
+      "value": 46.85,
+      "unit": "USD/troy oz",
+      "previous": "44.963 (derived from Kitco +1.887)",
+      "current": "46.850 (+4.20%); subsequent Dec 10 06:19 EST spot bid 45.65 (-2.62% per Kitco)",
+      "day_change_pct": 4.2,
+      "source": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
+      "source_urls": [
+        "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
+        "https://www.kitco.com/price/precious-metals?Currency=USD"
+      ],
+      "confidence": "A (price provider news and quote; prior value derived)",
+      "priority": "P2",
+      "equipment_impact": "貴金属の短期変動。翌朝反落、長期投資判断には外挿しない。"
+    }
+  ],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
