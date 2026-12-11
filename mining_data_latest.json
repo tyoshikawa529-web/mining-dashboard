@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -3853,6 +3853,119 @@
       "confidence": "A (issuer or government primary release; future plans conditional)",
       "priority": "P1",
       "equipment_impact": "輸出信用と調達先の関係が重要。欧州製設備・サービス調達の可能性。建機受注・FIDは未確定。"
+    },
+    {
+      "country": "Canada",
+      "page": "Canada",
+      "event_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "reviewed_on": "2026-12-11",
+      "confidence": "A (issuer primary release; development plans conditional)",
+      "id": "ca-20261210-nechalacho-basal-pea",
+      "name": "Nechalacho Basal Project",
+      "commodity": "Rare Earth Elements / Zirconium",
+      "method": "Underground",
+      "status": "Development / PEA",
+      "change_type": "revised_development_pea",
+      "previous": "2013 FS historical concept; issuer explicitly says it is no longer representative following ownership, resource, mine plan and processing changes.",
+      "current": "2026 PEA: mechanized longhole open stoping with cemented paste backfill; 30 production years, 3 pre-production years, 2,000 t/d nominal, 740,000 t/y nameplate, 21.79 Mt modeled mill feed. Gross initial C$2,254M, sustaining C$1,873M, after-tax NPV8 C$2,369M, IRR 19.2%. NWT mine/concentrator and proposed Saskatchewan hydrometallurgical plant. PEA contains inferred resources; no FID or equipment award.",
+      "values": {
+        "study_year": 2026,
+        "initial_capex_cad_m": 2254,
+        "sustaining_capex_cad_m": 1873,
+        "after_tax_npv8_cad_m": 2369,
+        "after_tax_irr_pct": 19.2,
+        "production_years": 30,
+        "preproduction_years": 3,
+        "nominal_tpd": 2000,
+        "nameplate_tpy": 740000,
+        "lom_mill_feed_mt": 21.79,
+        "m_and_i_mt": 58.6,
+        "inferred_mt": 130.6,
+        "resource_effective_date": "2026-07-14",
+        "new_fleet_order": null
+      },
+      "source": "https://avalonadvancedmaterials.com/avalon-announces-nechalacho-pea-results-c2-37-billion-after-tax-npv-and-19-2-after-tax-irr-across-a-diversified-portfolio-of-magnet-rare-earths-yttrium-and-zirconium/",
+      "source_urls": [
+        "https://avalonadvancedmaterials.com/avalon-announces-nechalacho-pea-results-c2-37-billion-after-tax-npv-and-19-2-after-tax-irr-across-a-diversified-portfolio-of-magnet-rare-earths-yttrium-and-zirconium/"
+      ],
+      "priority": "P1",
+      "equipment_impact": "地下LHD・UGトラック・穿孔機、坑内電源、ペースト充填設備、選鉱・保守の潜在需要。加工設備を含む総CAPEXであり建機投資額ではない。"
+    },
+    {
+      "country": "Canada",
+      "page": "Canada",
+      "event_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "reviewed_on": "2026-12-11",
+      "confidence": "A (issuer primary release; development plans conditional)",
+      "id": "ca-20261210-lamaque-annual-reserve-update",
+      "name": "Lamaque Complex",
+      "commodity": "Gold",
+      "method": "Underground",
+      "status": "Operating",
+      "change_type": "annual_reserve_resource_update",
+      "previous": "September 30 2025 P&P gold reserves 1,591 koz; M&I gold resources 2,677 koz; inferred 2,000 koz.",
+      "current": "September 30 2026 P&P 1,718 koz (+8%); M&I 2,867 koz; inferred 1,750 koz. Reserve-based mine life 8 years; 8.189 Mt at 6.53 g/t Au. No new fleet award or mine life extension duration confirmed.",
+      "values": {
+        "effective_date": "2026-09-30",
+        "prior_pp_gold_koz": 1591,
+        "pp_gold_koz": 1718,
+        "pp_change_koz": 127,
+        "pp_change_pct": 7.98,
+        "prior_mi_gold_koz": 2677,
+        "mi_gold_koz": 2867,
+        "prior_inferred_gold_koz": 2000,
+        "inferred_gold_koz": 1750,
+        "pp_ore_mt": 8.189,
+        "pp_grade_au_gpt": 6.53,
+        "mine_life_years": 8
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/918608/000110465926136296/tm2631679d1_ex99-1.htm",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/918608/000110465926136296/tm2631679d1_ex99-1.htm",
+        "https://www.eldoradogold.com/investors/news-releases/eldorado-gold-releases-updated-mineral-reserve-and-mineral-resource-5"
+      ],
+      "priority": "P2",
+      "equipment_impact": "既存地下鉱山の機械更新・部品・整備需要の継続を支持。増産・追加フリートや寿命延長年数の確定ではない。"
+    },
+    {
+      "country": "Canada",
+      "page": "Canada",
+      "event_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "reviewed_on": "2026-12-11",
+      "confidence": "A (issuer primary release; development plans conditional)",
+      "id": "ca-20261210-mcilvenna-tesla-bridge-inaugural-resource",
+      "name": "McIlvenna Bay Complex",
+      "commodity": "Copper / Zinc / Gold / Silver / Lead",
+      "method": "Underground (existing mine)",
+      "status": "Operating / satellite resource evaluation",
+      "change_type": "inaugural_satellite_inferred_resources",
+      "previous": "Tesla and Bridge discovered in 2022 and 2023; no inaugural mineral resource estimate previously declared.",
+      "current": "Inaugural Inferred resources as of September 30 2026: Tesla 37.604 Mt, Bridge 4.848 Mt, combined 42.452 Mt (about 42.5 Mt). Existing McIlvenna Bay P&P ore 29.722 Mt, reserve-based mine life 18 years. Satellite zones not included in confirmed reserves or revised mine plan; further studies required.",
+      "values": {
+        "effective_date": "2026-09-30",
+        "tesla_inferred_mt": 37.604,
+        "tesla_cu_pct": 0.7,
+        "tesla_zn_pct": 5.65,
+        "bridge_inferred_mt": 4.848,
+        "bridge_cu_pct": 1.16,
+        "bridge_zn_pct": 3.49,
+        "combined_inferred_mt": 42.452,
+        "combined_contained_cu_kt": 320,
+        "combined_contained_zn_kt": 2294,
+        "existing_pp_ore_mt": 29.722,
+        "existing_mine_life_years": 18
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/918608/000110465926136296/tm2631679d1_ex99-2.htm",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/918608/000110465926136296/tm2631679d1_ex99-2.htm",
+        "https://www.sec.gov/Archives/edgar/data/918608/000110465926136296/tm2631679d1_ex99-1.htm",
+        "https://www.eldoradogold.com/investors/news-releases/eldorado-gold-announces-inaugural-inferred-mineral-resources-tesla-and"
+      ],
+      "priority": "P1",
+      "equipment_impact": "既存地下鉱山インフラ共用による将来拡張、LHD・UGトラック・穿孔機・電動機械と長期保守の潜在需要。資源量は埋蔵量ではなく追加発注・寿命延長未確定。"
     }
   ],
   "market_changes": [
@@ -6232,6 +6345,101 @@
       "confidence": "A (price provider news and quote; prior value derived)",
       "priority": "P2",
       "equipment_impact": "貴金属の短期変動。翌朝反落、長期投資判断には外挿しない。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-11",
+      "priority": "P2",
+      "id": "market-20261211-iea-2027-oil-balance",
+      "commodity": "Brent / WTI / WCS",
+      "date": "2026-12-11",
+      "previous_date": "2026-11-13",
+      "indicator": "IEA 2027 global oil supply-demand balance (volume forecast, NOT price)",
+      "previous_value": 3.8,
+      "value": 2.5,
+      "unit": "million bbl/day",
+      "previous": "November rounded supply 108.1, demand 104.3; implied surplus 3.8.",
+      "current": "December rounded supply 106.9, demand 104.4; implied surplus 2.5. IEA describes supply revision as -1.3 using unrounded series; rounded published levels differ by -1.2. Diesel market tightness may persist in 2027.",
+      "forecast_year": 2027,
+      "forecast_change_pct": -34.21,
+      "values": {
+        "prior_supply_mbd": 108.1,
+        "current_supply_mbd": 106.9,
+        "prior_demand_mbd": 104.3,
+        "current_demand_mbd": 104.4,
+        "reported_supply_revision_mbd": -1.3
+      },
+      "source": "https://www.iea.org/reports/oil-market-report-december-2026",
+      "source_urls": [
+        "https://www.iea.org/reports/oil-market-report-december-2026",
+        "https://www.iea.org/reports/oil-market-report-november-2026"
+      ],
+      "confidence": "A (IEA primary reports; implied surplus from rounded totals, not price)",
+      "equipment_impact": "供給超過縮小は原油価格の下支え要因だが余剰は残る。Diesel高止まりは鉱山OPEX・電動化の論点。CAPEX変更なし。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-11",
+      "priority": "P2",
+      "id": "market-20261209-brent-eia-spot-reversal",
+      "commodity": "Brent",
+      "date": "2026-12-09",
+      "previous_date": "2026-12-08",
+      "indicator": "Refinitiv wholesale spot close republished by EIA December 10",
+      "previous_value": 101.36,
+      "value": 95.7,
+      "unit": "USD/bbl",
+      "previous": "101.36",
+      "current": "95.70 (-5.6% per EIA)",
+      "day_change_pct": -5.6,
+      "source": "https://www.eia.gov/TodayinEnergy/prices.php",
+      "source_urls": [
+        "https://www.eia.gov/TodayinEnergy/prices.php"
+      ],
+      "confidence": "A (EIA republished Refinitiv snapshot)",
+      "equipment_impact": "前日急騰から反落。長期Oil Sands投資前提とは別。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-11",
+      "priority": "P2",
+      "id": "market-20261210-gold-kitco-late-us",
+      "commodity": "Gold",
+      "date": "2026-12-10",
+      "indicator": "Kitco spot late US session (not official settlement)",
+      "previous_value": 3831.7,
+      "value": 3681.7,
+      "unit": "USD/troy oz",
+      "previous": "3831.70 derived from reported absolute change",
+      "current": "3681.70 (-150.00, -3.91%)",
+      "day_change_pct": -3.91,
+      "source": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff",
+      "source_urls": [
+        "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
+      ],
+      "confidence": "A (Kitco provider report, editorially verified; prior reference derived)",
+      "equipment_impact": "金鉱山短期収益に下押し。長期価格・設備投資変更の根拠とはしない。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-11",
+      "priority": "P2",
+      "id": "market-20261210-silver-kitco-late-us",
+      "commodity": "Silver",
+      "date": "2026-12-10",
+      "indicator": "Kitco spot late US session (not official settlement)",
+      "previous_value": 46.88,
+      "value": 43.14,
+      "unit": "USD/troy oz",
+      "previous": "46.88 derived from reported absolute change",
+      "current": "43.14 (-3.74, -7.98%)",
+      "day_change_pct": -7.98,
+      "source": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff",
+      "source_urls": [
+        "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff"
+      ],
+      "confidence": "A (Kitco provider report, editorially verified; prior reference derived)",
+      "equipment_impact": "銀・副産物収益に短期下押し。長期設備投資を直接変更しない。"
     }
   ],
   "provenance": {
