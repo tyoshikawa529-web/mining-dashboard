@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -3966,6 +3966,129 @@
       ],
       "priority": "P1",
       "equipment_impact": "既存地下鉱山インフラ共用による将来拡張、LHD・UGトラック・穿孔機・電動機械と長期保守の潜在需要。資源量は埋蔵量ではなく追加発注・寿命延長未確定。"
+    },
+    {
+      "country": "Canada",
+      "page": "Canada",
+      "reviewed_on": "2026-12-12",
+      "confidence": "A (issuer/government primary source; future plans conditional)",
+      "id": "ca-20261126-dumont-revised-mine-plan-catchup",
+      "name": "Dumont Nickel Project",
+      "commodity": "Nickel / Cobalt",
+      "method": "Open pit (proposed)",
+      "status": "Development / financing",
+      "event_date": "2026-11-24",
+      "publication_date": "2026-11-26",
+      "change_type": "revised_mine_plan_and_production_horizon",
+      "previous": "Issuer prior production horizon 31 years.",
+      "current": "Issuer press release dated Nov 26 (news index says Nov 25) reports revised mine plan with more evenly distributed extraction, production horizon 49 years, plant closer to pit, projected 78% GHG reduction and 12% reduction in impacted wet/water areas (~300 ha). New FS completed, offtake signed (counterparty unspecified), FID pending. Current project page states ~50-year life, 25,000 t Ni/y at full capacity and C$1.2B Phase 1 construction program; 1.023 Bt reserves at 0.27% Ni. Not a new December revision. No binding Coal India investment verified.",
+      "values": {
+        "prior_production_years": 31,
+        "revised_production_years": 49,
+        "phase1_construction_cad_m": 1200,
+        "full_capacity_nickel_t_y": 25000,
+        "pp_reserves_mt": 1023,
+        "reserve_ni_grade_pct": 0.27,
+        "projected_ghg_reduction_pct": 78,
+        "projected_wet_water_area_reduction_pct": 12,
+        "avoided_area_ha_approx": 300,
+        "study_year": 2026
+      },
+      "source": "https://dumontnickel.com/wp-content/uploads/2026/11/Communique-Dumont_Nickel_Comite_de_suivi_VF-Novembre-2026.pdf",
+      "source_urls": [
+        "https://dumontnickel.com/wp-content/uploads/2026/11/Communique-Dumont_Nickel_Comite_de_suivi_VF-Novembre-2026.pdf",
+        "https://dumontnickel.com/en/the-dumont-project/"
+      ],
+      "priority": "P1",
+      "equipment_impact": "長期Aftermarket需要期間の延長。一方、採掘平準化と選鉱設備の近接化は年間運搬量・距離・必要Fleetの減少要因となり得る。旧FSの台数の流用不可。"
+    },
+    {
+      "country": "Canada",
+      "page": "Canada",
+      "reviewed_on": "2026-12-12",
+      "confidence": "A (issuer/government primary source; future plans conditional)",
+      "id": "ca-20261210-dumont-nivolt-pilot-funding",
+      "name": "Dumont Nickel Project",
+      "commodity": "Nickel / Cobalt",
+      "method": "Open pit (proposed)",
+      "status": "Development / financing; downstream pilot",
+      "event_date": "2026-12-09",
+      "publication_date": "2026-12-10",
+      "change_type": "downstream_pilot_funding",
+      "previous": "NiVolt refining technology demonstrated on Dumont concentrate; additional pilot and engineering funding not recorded.",
+      "current": "NRCan conditional approval up to C$9M and NRC C$755,700 funding for NiVolt pilot testing and engineering of battery material refining. Dumont identifies possible Phase 2 Quebec downstream activity. Not mine construction finance or a refinery FID; separate from Coal India MOU.",
+      "values": {
+        "nrcan_conditional_cad": 9000000,
+        "nrc_announced_cad": 755700,
+        "combined_max_cad": 9755700
+      },
+      "source": "https://dumontnickel.com/wp-content/uploads/2026/12/Communique-Dumont_NiVolt_10dec2026_VF.pdf",
+      "source_urls": [
+        "https://dumontnickel.com/wp-content/uploads/2026/12/Communique-Dumont_NiVolt_10dec2026_VF.pdf",
+        "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-over-100-deals-under-the-critical-mi.html"
+      ],
+      "priority": "P2",
+      "equipment_impact": "湿式製錬・ポンプ・産業設備保守の中長期機会。鉱山Fleet受注や初期CAPEXの変更ではない。"
+    },
+    {
+      "country": "Canada",
+      "page": "Canada",
+      "reviewed_on": "2026-12-12",
+      "confidence": "A (issuer/government primary source; future plans conditional)",
+      "id": "ca-20261208-minto-convertible-debt-closed",
+      "name": "Minto Copper-Gold-Silver Project",
+      "commodity": "Copper; Gold; Silver",
+      "method": "Open pit; Underground (restart study)",
+      "status": "Care and maintenance / Restart planning",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "change_type": "convertible_debt_financing_closed",
+      "previous": "Nov 23 binding term sheet US$30M, closing conditional.",
+      "current": "US$30M (~C$42.6M) unsecured convertible debentures closed Dec 8 with Queen’s Road Capital; 11% annual coupon, maturity Dec 8 2031. Funding supports feasibility-level design and execution planning toward restart decision later in 2027. Not restart FID.",
+      "values": {
+        "principal_usd": 30000000,
+        "principal_cad_approx": 42600000,
+        "annual_interest_pct": 11,
+        "maturity_date": "2031-12-08",
+        "restart_decision_target_year": 2027
+      },
+      "source": "https://selkirkcopper.com/selkirk-copper-closes-us30-million-financing-with-queens-road-capital/",
+      "source_urls": [
+        "https://selkirkcopper.com/selkirk-copper-closes-us30-million-financing-with-queens-road-capital/",
+        "https://selkirkcopper.com/",
+        "https://www.stockwatch.com/News/Item/U-327719-U%21SKRKF-20261208/U/SKRKF"
+      ],
+      "priority": "P1",
+      "equipment_impact": "再稼働前の既存設備点検・修理・再生、坑内機械や露天掘り機械の調達提案。正式発注は未確認。"
+    },
+    {
+      "country": "Canada",
+      "page": "Canada",
+      "reviewed_on": "2026-12-12",
+      "confidence": "A (issuer/government primary source; future plans conditional)",
+      "id": "ca-20261211-north-island-consultation-closed",
+      "name": "North Island Mine Project",
+      "commodity": "Copper / Gold",
+      "method": "Open pit (proposed four pits)",
+      "status": "Impact assessment planning",
+      "event_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "change_type": "environmental_assessment_consultation_closed",
+      "previous": "Joint public comment period on IPD and substitution request open since Nov 10.",
+      "current": "IAAC confirms comment and funding application periods closed, agencies reviewing submissions for joint Summary of Issues and Engagement. Proposed maximum processing capacity 100,000 t/d, 37-year mine life unchanged. No assessment approval or construction FID.",
+      "values": {
+        "maximum_throughput_tpd": 100000,
+        "proposed_mine_life_years": 37,
+        "proposed_open_pits": 4,
+        "pfs_target": "2027-Q1 (Nov 3 guidance)"
+      },
+      "source": "https://iaac-aeic.gc.ca/050/evaluations/proj/90861?culture=en-ca",
+      "source_urls": [
+        "https://iaac-aeic.gc.ca/050/evaluations/proj/90861?culture=en-ca",
+        "https://northisle.ca/news/northisle-commences-environmental-assessment-process-for-the-north-island-project/"
+      ],
+      "priority": "P2",
+      "equipment_impact": "大型露天掘り建機の長期営業候補。予定通りの手続進捗のみで受注確度を大幅に引き上げない。"
     }
   ],
   "market_changes": [
@@ -6440,6 +6563,75 @@
       ],
       "confidence": "A (Kitco provider report, editorially verified; prior reference derived)",
       "equipment_impact": "銀・副産物収益に短期下押し。長期設備投資を直接変更しない。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-12",
+      "priority": "P2",
+      "id": "market-20261210-brent-eia-spot-fall",
+      "commodity": "Brent",
+      "date": "2026-12-10",
+      "previous_date": "2026-12-09",
+      "indicator": "Refinitiv wholesale spot close republished by EIA",
+      "previous_value": 95.7,
+      "value": 90.83,
+      "unit": "USD/bbl",
+      "previous": "95.70",
+      "current": "90.83 (-5.1% EIA)",
+      "day_change_pct": -5.1,
+      "source": "https://www.eia.gov/todayinenergy/prices.php?trk=public_post_comment-text",
+      "source_urls": [
+        "https://www.eia.gov/todayinenergy/prices.php?trk=public_post_comment-text",
+        "https://www.eia.gov/TodayinEnergy/prices.php"
+      ],
+      "confidence": "A (EIA republished Refinitiv)",
+      "equipment_impact": "Oil Sands短期収益に下押し。先物とは別指標。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-12",
+      "priority": "P2",
+      "id": "market-20261211-brent-ice-feb27-last",
+      "commodity": "Brent",
+      "date": "2026-12-11",
+      "previous_date": "2026-12-10",
+      "indicator": "ICE Brent Feb 2027 futures last at 21:27 GMT (not settlement)",
+      "previous_value": 90.18,
+      "value": 84.55,
+      "unit": "USD/bbl",
+      "previous": "90.18 implied from ICE rounded change",
+      "current": "84.55, -6.243%; Reuters reported settlement 84.77 (-6.0%) separately",
+      "day_change_pct": -6.243,
+      "source": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=5430847",
+      "source_urls": [
+        "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=5430847",
+        "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+      ],
+      "confidence": "A (exchange quote; reference derived, not settlement)",
+      "equipment_impact": "原油先物急落。長期投資見通しは別途確認。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-12",
+      "priority": "P2",
+      "id": "market-20261211-wti-ice-jan27-last",
+      "commodity": "WTI",
+      "date": "2026-12-11",
+      "previous_date": "2026-12-10",
+      "indicator": "ICE WTI Jan 2027 futures last at 17:37 GMT (not settlement)",
+      "previous_value": 81.91,
+      "value": 77.08,
+      "unit": "USD/bbl",
+      "previous": "81.91 implied from ICE rounded change",
+      "current": "77.08, -5.897%; Reuters reported settlement 77.20 (-5.75%) separately",
+      "day_change_pct": -5.897,
+      "source": "https://www.ice.com/products/213/WTI-Crude-Futures/data?marketId=5637959",
+      "source_urls": [
+        "https://www.ice.com/products/213/WTI-Crude-Futures/data?marketId=5637959",
+        "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/"
+      ],
+      "confidence": "A (exchange quote; reference derived, not settlement)",
+      "equipment_impact": "WCS価格下押し。機械更新・再生需要の相対的重要性が高まる可能性。"
     }
   ],
   "provenance": {
