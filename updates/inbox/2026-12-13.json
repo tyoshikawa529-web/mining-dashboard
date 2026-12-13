@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-12-13",
+  "changes": [
+    {
+      "id": "ca-20261210-goldboro-updated-feasibility",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Goldboro Gold Project",
+      "commodity": "Gold",
+      "method": "Open pit (planned)",
+      "status": "Development / Early works (FID pending)",
+      "event_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "reviewed_on": "2026-12-13",
+      "change_type": "updated_feasibility_and_fleet_plan",
+      "previous": "2021 FS (published Dec 16 2021): 10.9 years, C$271.0M initial capex, 15.8 Mt probable reserves at 2.26 g/t (1.1502 Moz), 4,000 t/d, strip ratio 8.0, gold price US$1,600/oz. November 2026 dashboard recorded revised FS pending and possible late-2026 FID.",
+      "current": "Dec 10 2026 updated FS: 16.5-year processing life; active open-pit extraction planned through 2040 with stockpile processing through 2045. 23.9 Mt P&P at 1.32 g/t (~1.0 Moz), 4,000 t/d, strip ratio 4.92. Initial C$679.7M gross / C$675.9M net of pre-production revenue; C$270.9M sustaining plus C$100.9M closure/salvage. Contract mining in first preproduction year, then owner fleet with two 12 m3 excavators, one 12 m3 loader, 90 t haul trucks (count unannounced); equipment leasing modeled. Detailed engineering 41% complete and board authorized certain long-lead procurement, not FID. Construction Q1 2027 and first gold Q1 2029 conditional on FID and financing. Underground resources not in current mine plan.",
+      "values": {
+        "prior_study_year": 2021,
+        "study_year": 2026,
+        "prior_mine_life_years": 10.9,
+        "mine_life_years": 16.5,
+        "prior_initial_capex_cad_m": 271,
+        "initial_capex_gross_cad_m": 679.7,
+        "initial_capex_net_cad_m": 675.9,
+        "sustaining_capex_cad_m": 270.9,
+        "closure_and_salvage_cad_m": 100.9,
+        "initial_mining_capital_cad_m": 15.6,
+        "sustaining_mining_capital_cad_m": 111.4,
+        "prior_reserve_ore_mt": 15.8,
+        "pp_reserve_ore_mt": 23.9,
+        "pp_grade_gpt": 1.32,
+        "prior_strip_ratio": 8,
+        "strip_ratio": 4.92,
+        "throughput_tpd": 4000,
+        "tonnes_mined_excluding_prestrip_mt": 126,
+        "annual_gold_koz_lom": 57.5,
+        "annual_gold_koz_first12": 71.6,
+        "excavator_count": 2,
+        "excavator_bucket_m3": 12,
+        "loader_count": 1,
+        "loader_bucket_m3": 12,
+        "truck_payload_t": 90,
+        "truck_count": null,
+        "engineering_complete_pct": 41,
+        "construction_target": "2027-Q1",
+        "first_gold_target": "2029-Q1",
+        "active_pit_end_year": 2040,
+        "stockpile_processing_end_year": 2045,
+        "gold_price_assumption_usd_oz": 3500,
+        "prior_gold_price_assumption_usd_oz": 1600,
+        "reserve_effective_date": "2026-11-26",
+        "resource_effective_date": "2026-11-10"
+      },
+      "source": "https://nexgold.com/nexgold-announces-positive-feasibility-study-results-and-updated-mineral-resource-estimate-for-the-goldboro-gold-project/",
+      "source_urls": [
+        "https://nexgold.com/nexgold-announces-positive-feasibility-study-results-and-updated-mineral-resource-estimate-for-the-goldboro-gold-project/",
+        "https://www.newsfilecorp.com/release/328093/",
+        "https://minedocs.com/22/Anaconda-PR-12162021.pdf"
+      ],
+      "confidence": "A (issuer primary release; prior issuer release archived as PDF text, visual page unavailable; future plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "90t級Truck・12m3級積込機の具体的商談候補。初年度Contractorから自社Fleetへ移行し、リースも想定。初期Mining Capital C$15.6Mと維持C$111.4Mは機械売上と同義ではない。2040年以降の貯鉱処理期間を主力採掘Fleet需要に算入しない。"
+    }
+  ],
+  "market_changes": [],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
