@@ -1,0 +1,150 @@
+{
+  "as_of": "2026-12-14",
+  "changes": [
+    {
+      "reviewed_on": "2026-12-14",
+      "confidence": "A (primary issuer statement; future plans conditional)",
+      "id": "ca-20261210-cote-2027-lom",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Côté Gold",
+      "commodity": "Gold",
+      "method": "Open pit",
+      "status": "Operating / expansion planning",
+      "event_date": "2026-12-10",
+      "publication_date": "2026-12-10",
+      "change_type": "updated_reserves_lom_fleet_and_maintenance",
+      "previous": "2025 year-end P&P reserves 7.0 Moz; nominal plant throughput 36,000 t/d; existing autonomous truck fleet 23 units; contractor maintenance.",
+      "current": "2026 technical report effective October 31: P&P 13.6 Moz (501.1 Mt at 0.84 g/t), 2027–2061 LOM 35 years including final three years of stockpile reclaim. Throughput target 40,000 t/d. Gosselin mining planned from 2037; approximate peak mine capacity 70 Mt/y. CAT 793F autonomous fleet expansion from 23 to 37 over LOM; two CAT 6060 electric hydraulic shovels, four CAT 994/995 loaders. Truck/shovel maintenance transitions from contractor to owner by 2031. LOM sustaining US$4.5B and non-sustaining US$3.3B (all project costs). Future expansion conditional on permits and execution.",
+      "values": {
+        "reserve_effective_date": "2026-10-31",
+        "prior_reserve_date": "2025-12-31",
+        "prior_pp_gold_moz": 7,
+        "pp_gold_moz": 13.6,
+        "reported_increase_pct": 93,
+        "pp_ore_mt": 501.1,
+        "pp_grade_gpt": 0.84,
+        "mine_life_years": 35,
+        "lom_start": 2027,
+        "lom_end": 2061,
+        "stockpile_only_final_years": 3,
+        "prior_throughput_tpd": 36000,
+        "planned_throughput_tpd": 40000,
+        "gosselin_mining_start": 2037,
+        "peak_mining_capacity_mt_y_approx": 70,
+        "prior_cat793f_ahs_count": 23,
+        "planned_cat793f_ahs_count": 37,
+        "cat6060_electric_shovel_count": 2,
+        "cat994_995_loader_count": 4,
+        "owner_maintenance_target_year": 2031,
+        "sustaining_capex_usd_b": 4.5,
+        "non_sustaining_capex_usd_b": 3.3,
+        "annual_gold_koz_first15": 416,
+        "annual_gold_koz_lom": 356,
+        "iamgold_interest_pct": 70,
+        "smm_interest_pct": 30
+      },
+      "source": "https://www.iamgold.com/English/investors/news-releases/news-releases-details/2026/IAMGOLD-Announces-Results-of-Ct-Gold-Technical-Report-Mineral-Reserves-up-93-to-13-6-Moz-Mine-Life-Extended-to-35-Years/default.aspx",
+      "source_urls": [
+        "https://www.iamgold.com/English/investors/news-releases/news-releases-details/2026/IAMGOLD-Announces-Results-of-Ct-Gold-Technical-Report-Mineral-Reserves-up-93-to-13-6-Moz-Mine-Life-Extended-to-35-Years/default.aspx"
+      ],
+      "priority": "P1",
+      "equipment_impact": "CAT AHS車両14台の純増計画と長期更新需要。2031年までの自社整備移行は外部整備請負には逆風、部品・再生・技術支援の商機。発注確定ではない。"
+    },
+    {
+      "reviewed_on": "2026-12-14",
+      "confidence": "A (primary issuer statement; future plans conditional)",
+      "id": "ca-20261214-dumont-coal-india-mou-confirmed",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Dumont Nickel Project",
+      "commodity": "Nickel / Cobalt",
+      "method": "Open pit (proposed)",
+      "status": "Development / financing",
+      "event_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "change_type": "strategic_investor_mou_target_confirmed",
+      "previous": "Dec 9 Coal India MOU did not identify mine; Dec 11 interview reporting suggested Dumont, not yet confirmed by formal release.",
+      "current": "Kinterra formally identifies Dumont as the subject of its non-binding MOU with Coal India for potential equity investment, long-term nickel concentrate offtake and downstream processing collaboration. No binding investment, ownership change, amount, offtake quantity or FID confirmed. Crawford is not the named project in this MOU.",
+      "values": {
+        "binding": false,
+        "investment_amount": null,
+        "equity_pct": null,
+        "offtake_t_y": null
+      },
+      "source": "https://www.prnewswire.com/apac/news-releases/kinterra-capital-signs-mou-with-coal-india-to-develop-integrated-nickel-supply-chain-302966285.html",
+      "source_urls": [
+        "https://www.prnewswire.com/apac/news-releases/kinterra-capital-signs-mou-with-coal-india-to-develop-integrated-nickel-supply-chain-302966285.html",
+        "https://www.newswire.ca/news-releases/kinterra-capital-signs-mou-with-coal-india-to-develop-integrated-nickel-supply-chain-810877216.html"
+      ],
+      "priority": "P1",
+      "equipment_impact": "Dumont新規大型Fleet営業を重点化。資金調達の潜在的進展であり、発注・所有権変更ではない。"
+    },
+    {
+      "reviewed_on": "2026-12-14",
+      "confidence": "A (primary issuer statement; future plans conditional)",
+      "id": "ca-20261214-ioc-2027-sales-guidance",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Iron Ore Company of Canada (IOC)",
+      "commodity": "Iron ore",
+      "method": "Open pit",
+      "status": "Operating",
+      "event_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "change_type": "new_annual_sales_guidance",
+      "previous": "Rio Tinto 2026 forecast IOC iron ore sales 15–18 Mt (100% basis).",
+      "current": "2027 IOC sales guidance approximately 15 Mt (100% basis). Sales guidance, not actual production or a cut to 2026 guidance.",
+      "values": {
+        "prior_forecast_year": 2026,
+        "prior_forecast_low_mt": 15,
+        "prior_forecast_high_mt": 18,
+        "new_forecast_year": 2027,
+        "new_sales_forecast_mt_approx": 15
+      },
+      "source": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+      "source_urls": [
+        "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth"
+      ],
+      "priority": "P2",
+      "equipment_impact": "数量増加によるFleet拡大を前提にしない。既存機械稼働と保守を重視。"
+    },
+    {
+      "reviewed_on": "2026-12-14",
+      "confidence": "A (primary issuer statement; future plans conditional)",
+      "id": "mn-20261214-oyu-tolgoi-ramp-up-update",
+      "country": "Mongolia",
+      "page": "Mongolia",
+      "name": "Oyu Tolgoi",
+      "commodity": "Copper / Gold",
+      "method": "Open pit / Underground",
+      "status": "Operating / underground ramp-up",
+      "event_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "change_type": "ramp_up_production_update",
+      "previous": "2026 underground ramp-up underway; mine-specific 2027 figures reported in media not verified in original company material.",
+      "current": "Rio Tinto confirms November YTD copper production at Oyu Tolgoi increased more than 20% YoY, with 2026 expected at upper end of guidance. Consolidated group copper guidance 2026 800–870 kt (upper end) and 2027 890–980 kt, with estimated +8% growth led by Oyu Tolgoi underground ramp-up. Group figures are not mine-specific guidance.",
+      "values": {
+        "ytd_period": "2026-01 to 2026-11",
+        "mine_ytd_copper_growth_pct_lower_bound_exclusive": 20,
+        "group_2026_copper_low_kt": 800,
+        "group_2026_copper_high_kt": 870,
+        "group_2027_copper_low_kt": 890,
+        "group_2027_copper_high_kt": 980,
+        "group_estimated_yoy_growth_pct": 8,
+        "mine_2027_copper_kt": null
+      },
+      "source": "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth",
+      "source_urls": [
+        "https://www.riotinto.com/en/news/releases/2026/rio-tinto-strengthens-performance-exceeds-commitments-and-accelerates-growth"
+      ],
+      "priority": "P1",
+      "equipment_impact": "地下鉱山稼働・保守需要の拡大を支持するが、品位と採掘量・機種台数の確認が必要。"
+    }
+  ],
+  "market_changes": [],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
