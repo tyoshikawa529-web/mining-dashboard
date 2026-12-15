@@ -1,0 +1,206 @@
+{
+  "as_of": "2026-12-15",
+  "changes": [
+    {
+      "reviewed_on": "2026-12-15",
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "id": "ak-20261215-manh-choh-2027-guidance",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "Manh Choh",
+      "commodity": "Gold / Silver",
+      "method": "Open pit",
+      "status": "Operating",
+      "event_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "change_type": "annual_production_guidance_revision",
+      "previous": "March 2026 guidance for Contango 30% share: 75–80 koz gold, US$1,200–1,300/oz cash costs in 2027. Q3 call had flagged resequencing.",
+      "current": "2027 Contango share 65–70 koz Au, US$1,450–1,550 cash costs and US$1,650–1,750 AISC per oz. JV 100%: 6.6 million tons mined, 1.9 million ore tons, ~950,000 tons processed, 233 koz Au produced. Extra North Pit ore shifts production into 2028. Q4 2026 campaign completed Dec 14, estimated 13 koz AuEq attributable (not final).",
+      "values": {
+        "forecast_year": 2027,
+        "prior_attributable_gold_low_oz": 75000,
+        "prior_attributable_gold_high_oz": 80000,
+        "attributable_gold_low_oz": 65000,
+        "attributable_gold_high_oz": 70000,
+        "prior_cash_cost_low_usd_oz": 1200,
+        "prior_cash_cost_high_usd_oz": 1300,
+        "cash_cost_low_usd_oz": 1450,
+        "cash_cost_high_usd_oz": 1550,
+        "aisc_low_usd_oz": 1650,
+        "aisc_high_usd_oz": 1750,
+        "jv_total_mined_million_tons": 6.6,
+        "jv_ore_mined_million_tons": 1.9,
+        "jv_processed_tons_approx": 950000,
+        "jv_gold_production_oz": 233000,
+        "contango_interest_pct": 30,
+        "kinross_interest_pct": 70,
+        "q4_2026_attributable_aueq_oz_estimate": 13000
+      },
+      "source": "https://wireapp.newsfilecorp.com/release/328731/Contango-Provides-Corporate-Update-and-2027-Production-Guidance",
+      "source_urls": [
+        "https://wireapp.newsfilecorp.com/release/328731/Contango-Provides-Corporate-Update-and-2027-Production-Guidance",
+        "https://contangoore.com/contango-ore-announces-2025-year-end-financials-and-provides-2026-and-2027-production-guidance/",
+        "https://contangoore.com/contango-announces-results-for-the-quarter-ended-september-30-2026/"
+      ],
+      "priority": "P1",
+      "equipment_impact": "2027年の金生産下方修正と採掘工程の2028年への繰延べ。金生産と採掘量は別。Q1は剥土比が高く、既存機械の稼働・保守・運搬を重視。新規発注未確認。"
+    },
+    {
+      "reviewed_on": "2026-12-15",
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "id": "ak-20261215-new-amalga-definitive-credit",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "New Amalga Gold Project",
+      "commodity": "Gold / Silver",
+      "method": "Underground (proposed)",
+      "status": "PEA / permitting",
+      "event_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "change_type": "definitive_construction_credit_agreement",
+      "previous": "June 25 financing proposal; definitive commercial offtake announced October 1; no definitive construction credit agreement in existing record.",
+      "current": "GPG Alaska Resources signed definitive credit and guarantee agreement with Ocean Partners UK for up to US$25M late-stage construction, working capital and overruns. Draws conditional; not full funding or FID. NEPA initiation Q1 2027, all approvals Q3 2029, initial production 2031 reiterated.",
+      "values": {
+        "credit_limit_usd_m": 25,
+        "pea_initial_capex_usd_m": 254.8,
+        "pea_effective_date": "2026-02-11",
+        "pea_production_life_years": 7,
+        "pea_mining_rate_tpd": 1150,
+        "nepa_target": "2027-Q1",
+        "all_authorizations_target": "2029-Q3",
+        "initial_production_target": 2031
+      },
+      "source": "https://grandeportage.com/news/grande-portage-signs-definitive-credit-agreement-with-ocean-partners-uk-limited-for-us-25-million-construction-loan-and-overrun/",
+      "source_urls": [
+        "https://grandeportage.com/news/grande-portage-signs-definitive-credit-agreement-with-ocean-partners-uk-limited-for-us-25-million-construction-loan-and-overrun/",
+        "https://grandeportage.com/news/grande-portage-resources-announces-results-of-preliminary-economic-assessment-pea-study-for-the-new-amalga-gold-project-in-se/"
+      ],
+      "priority": "P1",
+      "equipment_impact": "地下LHD、Truck、穿孔機、坑道開発、選別・運搬設備の中期商談候補。融資は条件付きで全建設資金ではない。"
+    },
+    {
+      "reviewed_on": "2026-12-15",
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "id": "ak-20260701-lucky-shot-underlying-lease-acquisition",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "Lucky Shot",
+      "commodity": "Gold",
+      "method": "Underground (proposed / historic mine)",
+      "status": "Exploration / development",
+      "event_date": "2026-07-01",
+      "publication_date": "2026-11-13",
+      "change_type": "underlying_mining_claims_and_royalty_acquisition",
+      "previous": "Contango held the project through its acquired leasehold; Alaska Hardrock held underlying claims and a 2% NSR.",
+      "current": "July 1 closing of purchase of underlying mining claims, property, equipment and 2% NSR for US$16.074M; Contango reports 100% project ownership. Reconfirmed Dec 15. Other royalties not assumed extinguished. Earlier H1 2027 FS target had already shifted to late 2027 in Nov Q3 update; Dec 15 specifies drilling March 2027, MRE toward end Q2, FS Q4. No reserves, FID or production restart confirmed.",
+      "values": {
+        "transaction_usd_m": 16.074,
+        "acquired_nsr_pct": 2,
+        "closing_date": "2026-07-01",
+        "reconfirmed_date": "2026-12-15",
+        "project_ownership_pct": 100,
+        "mre_effective_date": "2023-05-26",
+        "indicated_ore_t": 226000,
+        "indicated_gold_oz": 105000,
+        "indicated_grade_gpt": 14.5,
+        "inferred_ore_t": 82000,
+        "inferred_gold_oz": 25000,
+        "inferred_grade_gpt": 9.5,
+        "drilling_completion_target": "2027-03",
+        "mre_target": "2027-Q2",
+        "fs_target": "2027-Q4"
+      },
+      "source": "https://contangoore.com/contango-announces-results-for-the-quarter-ended-september-30-2026/",
+      "source_urls": [
+        "https://contangoore.com/contango-announces-results-for-the-quarter-ended-september-30-2026/",
+        "https://contangoore.com/contango-enhances-economics-with-high-grade-drill-results-and-strategic-acquisition-of-the-lucky-shot-lease-and-royalty/",
+        "https://wireapp.newsfilecorp.com/release/328731/Contango-Provides-Corporate-Update-and-2027-Production-Guidance",
+        "https://www.sec.gov/Archives/edgar/data/1502377/000119312526107141/ctgo-20251231.htm"
+      ],
+      "priority": "P1",
+      "equipment_impact": "旧地下鉱山の再開発候補を追加。坑道・穿孔・中古/再生機械などの需要を監視。資源量は埋蔵量ではなく、新規Fleet調達は未定。"
+    },
+    {
+      "reviewed_on": "2026-12-15",
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "id": "ca-20261215-kitsault-valley-mre-timing",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Kitsault Valley Project",
+      "commodity": "Silver / Gold",
+      "method": "Mine development plan under study",
+      "status": "Exploration / development",
+      "event_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "change_type": "resource_update_schedule_refinement",
+      "previous": "Nov 13 update: revised MRE H1 2027; initial assessment late 2027.",
+      "current": "Dec 15: revised MRE targeted by end Q1 2027 incorporating ~56,000 m 2026 drilling, Initial Assessment Q4 2027. No new resource estimate, mining method selection, FID or construction.",
+      "values": {
+        "drilling_2026_m_approx": 56000,
+        "prior_mre_target": "2027-H1",
+        "new_mre_target": "2027-Q1",
+        "initial_assessment_target": "2027-Q4"
+      },
+      "source": "https://wireapp.newsfilecorp.com/release/328731/Contango-Provides-Corporate-Update-and-2027-Production-Guidance",
+      "source_urls": [
+        "https://wireapp.newsfilecorp.com/release/328731/Contango-Provides-Corporate-Update-and-2027-Production-Guidance",
+        "https://contangoore.com/contango-announces-results-for-the-quarter-ended-september-30-2026/"
+      ],
+      "priority": "P2",
+      "equipment_impact": "旧鉱山を含む鉱区の開発方式・処理計画の具体化を監視。現段階でFleetや商業採掘量は未確定。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261215-cobalt-smm-china-metal",
+      "page": "Commodity",
+      "commodity": "Cobalt",
+      "date": "2026-12-15",
+      "previous_date": "2026-12-14",
+      "reviewed_on": "2026-12-15",
+      "indicator": "SMM China Cobalt Metal assessment midpoint (legacy USD converted series)",
+      "previous_value": 43114.22,
+      "value": 41048.03,
+      "unit": "USD/metric tonne",
+      "day_change_pct": -4.79236,
+      "previous": "43,114.22 (published daily change added back; prior report also matches)",
+      "current": "41,048.03; -2,066.19 (-4.79%)",
+      "source": "https://www-old.metal.com/",
+      "source_urls": [
+        "https://www-old.metal.com/",
+        "https://www-new.metal.com/"
+      ],
+      "confidence": "A (price assessment publisher; USD FX may affect comparison; new website different conversion)",
+      "priority": "P2",
+      "equipment_impact": "副産物収益の短期下押し。LMEと別系列であり、単日変動で設備投資計画は変更しない。"
+    }
+  ],
+  "map_updates": {
+    "mines": [
+      {
+        "country": "Alaska",
+        "name": "Lucky Shot",
+        "commodity": "Gold",
+        "method": "Proposed underground",
+        "status": "Exploration / development",
+        "owner": "Contango Silver & Gold Inc. (100% project; underlying claims acquired July 1, 2026)",
+        "operator": "Contango Lucky Shot Alaska, LLC",
+        "output": "Not operating; historic production until 1942",
+        "life": "Not determined",
+        "resource": "May 26, 2023 S-K 1300: Indicated 226 kt at 14.5 g/t Au (105 koz); Inferred 82 kt at 9.5 g/t (25 koz); no reserves",
+        "nextstep": "Underground drilling target March 2027; MRE end Q2; FS Q4 2027; no FID",
+        "source": "https://wireapp.newsfilecorp.com/release/328731/Contango-Provides-Corporate-Update-and-2027-Production-Guidance"
+      }
+    ],
+    "coordinates": [
+      {
+        "country": "Alaska",
+        "name": "Lucky Shot",
+        "lat": 61.776,
+        "lng": -149.411,
+        "precision": "approx",
+        "location_note": "Company 2025 Form 10-K project reference coordinate, NAD83, rounded to 0.001 degree; corroborated at project scale by USGS ARDF AN002 historic portal (61.779 N, 149.4078 W; about 0.37 km away). Not a surveyed future portal. SEC: https://www.sec.gov/Archives/edgar/data/1502377/000119312526107141/ctgo-20251231.htm ; USGS: https://pubs.usgs.gov/of/2008/1225/ofr20081225.pdf#page=2"
+      }
+    ]
+  }
+}
