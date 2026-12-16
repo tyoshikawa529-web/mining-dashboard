@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -675,6 +675,20 @@
         "resource": "May 26, 2023 S-K 1300: Indicated 226 kt at 14.5 g/t Au (105 koz); Inferred 82 kt at 9.5 g/t (25 koz); no reserves",
         "nextstep": "Underground drilling target March 2027; MRE end Q2; FS Q4 2027; no FID",
         "source": "https://wireapp.newsfilecorp.com/release/328731/Contango-Provides-Corporate-Update-and-2027-Production-Guidance"
+      },
+      {
+        "country": "Alaska",
+        "name": "Nolan Creek",
+        "commodity": "Gold; Antimony",
+        "method": "Underground",
+        "status": "Development / Exploration",
+        "owner": "United States Antimony Corporation (100% via Great Land Minerals LLC)",
+        "operator": "USAC / Great Land Minerals LLC",
+        "output": "Bulk sample shipment ~999 tons at 23% Sb; no annual commercial output confirmed",
+        "life": "Not determined",
+        "resource": "Workman's Bench lode M&I 53,616 short tons at 26.27% Sb, 0.372 oz Au/short ton (amended September 16, 2026); inferred 32,459 short tons across Workman's and Pringle benches; no reserves",
+        "nextstep": "BLM full operating permit application pending; company anticipates early spring 2027. Exact current portal coordinates not verified.",
+        "source": "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-ex96d1.htm"
       }
     ],
     "coordinates": [
@@ -4460,6 +4474,111 @@
       ],
       "priority": "P2",
       "equipment_impact": "旧鉱山を含む鉱区の開発方式・処理計画の具体化を監視。現段階でFleetや商業採掘量は未確定。"
+    },
+    {
+      "reviewed_on": "2026-12-16",
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "priority": "P1",
+      "id": "ca-20261210-cariboo-partial-construction-pause",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Cariboo Gold Project",
+      "commodity": "Gold",
+      "method": "Underground",
+      "status": "Construction",
+      "event_date": "2026-12-10",
+      "publication_date": "2026-12-15",
+      "change_type": "partial_construction_pause",
+      "previous": "October 27 construction update: MSC earthworks and Valley portals progressing; first gold Q1 2029 and commercial production H2 2029 targeted.",
+      "current": "Dec 10 provincial compliance order; Dec 15 issuer disclosed temporary pause on limited Mine Services Complex construction including Valley Portal/water treatment plant. Other works including underground development continue; permits remain valid according to issuer. ~4.0 km development completed; target 360 m/month by year-end maintained. No quantified delay or revised CAPEX.",
+      "values": {
+        "development_completed_km_approx": 4,
+        "year_end_2026_advance_target_m_per_month": 360,
+        "prior_first_gold_target": "2029-Q1",
+        "prior_commercial_production_target": "2029-H2",
+        "prior_cost_incurred_cad_m": 355,
+        "prior_cost_to_complete_cad_m": 907,
+        "prior_cost_basis": "2026-09-30"
+      },
+      "source": "https://www.osiskogold.ca/news/news-releases/osisko-gold-provides-update-on-the-cariboo-gold-project",
+      "source_urls": [
+        "https://www.osiskogold.ca/news/news-releases/osisko-gold-provides-update-on-the-cariboo-gold-project",
+        "https://osiskogold.ca/news/news-releases/osisko-gold-provides-construction-progress-update-on-the-cariboo-gold-project"
+      ],
+      "equipment_impact": "地上造成・水処理設備工事の短期遅延リスク。地下機械の稼働・保守は継続。全工事停止ではない。"
+    },
+    {
+      "reviewed_on": "2026-12-16",
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "priority": "P1",
+      "id": "ca-20261216-premier-red-mountain-development-procurement",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Premier / Red Mountain Gold Projects",
+      "commodity": "Gold",
+      "method": "Underground",
+      "status": "Development / construction",
+      "event_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "change_type": "access_road_milestone_and_equipment_procurement",
+      "previous": "Red Mountain access road construction faced up to one-year delay risk; combined feasibility study and additional equipment procurement pending.",
+      "current": "2026 road milestone achieved: 13 km to Bromley Humps; alpine section planned 2027. Additional underground mining equipment bids received, orders targeted before year-end 2026; no orders confirmed. Updated MRE January 2027, combined FS Q2 2027; Premier mill 2,500 t/day potential commissioning Q4 2027, ramp-up 2028. Target 150,000 oz/year aspirational.",
+      "values": {
+        "road_completed_km": 13,
+        "road_rock_t_approx": 70000,
+        "planned_ore_haul_km_approx": 50,
+        "mill_capacity_tpd": 2500,
+        "mre_target": "2027-01",
+        "fs_target": "2027-Q2",
+        "mill_commissioning_target": "2027-Q4",
+        "equipment_order_target": "2026-12",
+        "aspirational_gold_oz_per_year": 150000
+      },
+      "source": "https://www.newsfilecorp.com/release/328891/Cambria-Gold-Mines-Announces-Development-and-Construction-Update-Red-Mountain-Access-Road-Reaches-Bromley-Humps",
+      "source_urls": [
+        "https://www.newsfilecorp.com/release/328891/Cambria-Gold-Mines-Announces-Development-and-Construction-Update-Red-Mountain-Access-Road-Reaches-Bromley-Humps"
+      ],
+      "equipment_impact": "追加地下機械の入札済み・年末発注目標が直接的な商機。移動式破砕、ポンプ、ファン、現地保守、Contractor支援。OEM・台数未確認。"
+    },
+    {
+      "reviewed_on": "2026-12-16",
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "priority": "P1",
+      "id": "ak-20261216-nolan-creek-bulk-ore-shipping",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "Nolan Creek",
+      "commodity": "Gold; Antimony",
+      "method": "Underground",
+      "status": "Bulk sampling / permitting",
+      "event_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "change_type": "bulk_sample_ore_shipment_and_previously_unrecorded_ownership",
+      "previous": "Prior acquisition of 36 federal claims on Jan 30 2026 for US$1.3M and mining commencement in October under bulk permit; not in existing dashboard. Full operating permit not yet obtained.",
+      "current": "USAC begins transport of ~999 tons of ore at 23% Sb to Radersburg, Montana; two 40-ton truckloads departed as of release. Full BLM operating permit application pending; company targets early spring 2027. 100% via Great Land Minerals LLC. Not commercial production or annual capacity.",
+      "values": {
+        "bulk_ore_tons_approx": 999,
+        "ore_antimony_grade_pct": 23,
+        "departed_truckloads": 2,
+        "tons_per_departed_truckload": 40,
+        "claims_acquired": 36,
+        "claim_acquisition_date": "2026-01-30",
+        "acquisition_usd_m": 1.3,
+        "ownership_pct": 100,
+        "full_permit_target": "2027 early spring",
+        "mi_lode_short_tons": 53616,
+        "mi_sb_grade_pct": 26.27,
+        "mi_gold_oz_per_short_ton": 0.372,
+        "mi_resource_amended": "2026-09-16",
+        "inferred_lode_short_tons": 32459
+      },
+      "source": "https://investor.wedbush.com/wedbush/article/accwirecq-2026-12-16-united-states-antimony-announces-historic-milestone-event",
+      "source_urls": [
+        "https://investor.wedbush.com/wedbush/article/accwirecq-2026-12-16-united-states-antimony-announces-historic-milestone-event",
+        "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/uamy-ex96d1.htm",
+        "https://www.sec.gov/Archives/edgar/data/101538/000110465926118600/tm2628217d1_ex99-2.htm"
+      ],
+      "equipment_impact": "小規模地下機械・運搬・現地保守の可能性。商業採掘許可、年間生産、Fleet規模未確定。"
     }
   ],
   "market_changes": [
@@ -7026,6 +7145,29 @@
       "confidence": "A (price assessment publisher; USD FX may affect comparison; new website different conversion)",
       "priority": "P2",
       "equipment_impact": "副産物収益の短期下押し。LMEと別系列であり、単日変動で設備投資計画は変更しない。"
+    },
+    {
+      "id": "market-20261216-cobalt-smm-china-metal",
+      "page": "Commodity",
+      "commodity": "Cobalt",
+      "date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "reviewed_on": "2026-12-16",
+      "indicator": "SMM China Cobalt Metal assessment midpoint (legacy USD converted series, VAT excluded)",
+      "previous_value": 41048.03,
+      "value": 39688.27,
+      "unit": "USD/metric tonne",
+      "day_change_pct": -3.312607206728313,
+      "previous": "41,048.03",
+      "current": "39,688.27; -1,359.76 (-3.31%); two-day change from 43,114.22 is -7.95%",
+      "source": "https://www-old.metal.com/price/New-Energy/Cobalt",
+      "source_urls": [
+        "https://www-old.metal.com/price/New-Energy/Cobalt",
+        "https://www-old.metal.com/Cobalt/201102250375"
+      ],
+      "confidence": "A (assessment publisher; separate VAT and FX series)",
+      "priority": "P2",
+      "equipment_impact": "Nickel/Cobalt副産物収益に短期下押し。単日の価格変化でCAPEX変更は想定しない。"
     }
   ],
   "provenance": {
