@@ -1,0 +1,153 @@
+{
+  "as_of": "2026-12-17",
+  "changes": [
+    {
+      "id": "ca-20261216-fenn-gib-procurement",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Fenn-Gib Gold Project",
+      "commodity": "Gold",
+      "method": "Open pit (planned)",
+      "status": "Development / Engineering",
+      "event_date": "2026-12-16",
+      "publication_date": "2026-12-16",
+      "reviewed_on": "2026-12-17",
+      "change_type": "plant_oem_epcm_electrical_procurement",
+      "previous": "2026 PFS; plant OEM, EPCM and electrical procurement selections pending.",
+      "current": "Metso preferred process plant OEM; Ausenco EPCM consultant; 115 kV transformer and key substation equipment evaluation completed, orders targeted end-2026 / early 2027. Construction decision/start targeted 2028; first production 2030; no FID or mobile fleet order confirmed.",
+      "values": {
+        "initial_capex_cad_m": 450,
+        "sustaining_capex_cad_m_approx": 61,
+        "mine_life_years": 14.3,
+        "mill_tpd": 4800,
+        "peak_total_mined_t_per_year": 16000000,
+        "probable_reserve_t": 25100000,
+        "reserve_grade_gpt": 1.29,
+        "indicated_resource_t": 181300000,
+        "resource_grade_gpt": 0.74,
+        "transformer_kv": 115,
+        "construction_power_mw": 3,
+        "operating_power_mw": 16,
+        "pfs_effective_date": "2025-12-19",
+        "construction_target_year": 2028,
+        "first_production_target_year": 2030
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/1823255/000106299326006567/exhibit99-1.htm",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1823255/000106299326006567/exhibit99-1.htm",
+        "https://www.newswire.ca/news-releases/mayfair-delivers-robust-pre-feasibility-study-for-the-fenn-gib-gold-project-866147705.html"
+      ],
+      "confidence": "A (issuer; plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "選鉱OEMとEPCMの選定は具体的進展。移動式採掘Fleetは未選定・未確認。造成、電源、保守、部品、Truck Shop関連の営業機会。"
+    },
+    {
+      "id": "ak-20261211-gold-run-pass-permit-renewal",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "Gold Run Pass Mine",
+      "commodity": "Thermal coal",
+      "method": "Open pit",
+      "status": "Reclamation",
+      "event_date": "2026-12-11",
+      "publication_date": "2026-12-16",
+      "reviewed_on": "2026-12-17",
+      "change_type": "permit_renewal_reclamation_bond",
+      "previous": "Existing permits set to expire October 25 2026; reclamation bond USD 880195.",
+      "current": "DNR approved five-year renewal of permits 02-83-796 and S-0602-A; required reclamation bond USD 968207; last coal removal winter 2019, reclamation continues, 43% of disturbed area has at least Phase I bond release. No additional mine areas or mining plan changes. Haul road continues operating. Not a restart.",
+      "values": {
+        "renewal_years": 5,
+        "prior_bond_usd": 880195,
+        "new_bond_usd": 968207,
+        "permit_area_acres": 519,
+        "disturbed_area_phase1_release_pct_approx": 43,
+        "last_coal_removal_year": 2019,
+        "hearing_request_deadline": "2027-01-18"
+      },
+      "source": "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=165741",
+      "source_urls": [
+        "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=165741",
+        "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=226138"
+      ],
+      "confidence": "A (state final decision)",
+      "priority": "P2",
+      "equipment_impact": "再稼働ではない。原状回復・道路維持用の小規模機械、レンタル、部品供給が中心。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261217-cobalt-smm-china-metal",
+      "page": "Commodity",
+      "commodity": "Cobalt",
+      "date": "2026-12-17",
+      "previous_date": "2026-12-16",
+      "reviewed_on": "2026-12-17",
+      "indicator": "SMM China Cobalt Metal assessment midpoint (legacy USD converted series, VAT excluded)",
+      "previous_value": 39688.27,
+      "value": 40949.99,
+      "unit": "USD/metric tonne",
+      "day_change_pct": 3.1791,
+      "previous": "39,688.27 (Dec 16 reported value)",
+      "current": "40,949.99; +3.18% calculated from consecutive reported midpoints; SMM category daily change +1,261.73 (rounding), local CNY series +3.33%",
+      "source": "https://www-old.metal.com/price/New-Energy/Cobalt",
+      "source_urls": [
+        "https://www-old.metal.com/price/New-Energy/Cobalt",
+        "https://www-old.metal.com/Cobalt/201102250375"
+      ],
+      "confidence": "A (assessment publisher; USD conversion)",
+      "priority": "P2",
+      "equipment_impact": "連日の下落から反発。副産物収益の変動を監視。CAPEX変更は未確認。"
+    },
+    {
+      "id": "market-20261216-brent-ice-feb27-last",
+      "page": "Commodity",
+      "commodity": "Brent",
+      "date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "reviewed_on": "2026-12-17",
+      "indicator": "ICE Brent Feb 2027 futures last at 20:51 GMT (not settlement)",
+      "previous_value": 83.17,
+      "value": 86.6,
+      "unit": "USD/bbl",
+      "day_change_pct": 4.124,
+      "previous": "83.17 implied from exchange percentage change; also reported previous settlement",
+      "current": "86.60; +4.124% ICE last quote; Reuters settlement separately 86.18",
+      "source": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018439&span=1m",
+      "source_urls": [
+        "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018439&span=1m",
+        "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/"
+      ],
+      "confidence": "A (exchange quote; prior reference derived; not settlement)",
+      "priority": "P2",
+      "equipment_impact": "Oil Sandsの短期収益下支え。長期価格・設備投資の改訂とは区別。"
+    }
+  ],
+  "map_updates": {
+    "mines": [
+      {
+        "country": "Canada",
+        "name": "Fenn-Gib Gold Project",
+        "commodity": "Gold",
+        "method": "Open pit (planned)",
+        "status": "Development",
+        "owner": "Mayfair Gold Corp. (100%)",
+        "operator": "Mayfair Gold Corp. (developer; no commercial operations)",
+        "output": "2026 PFS: planned 4,800 t/day ore; 64.1 koz Au/year LOM average",
+        "life": "14.3 years (2026 PFS)",
+        "resource": "Indicated 181.3 Mt at 0.74 g/t Au (4.3 Moz); probable reserve 25.1 Mt at 1.29 g/t Au (1.0 Moz)",
+        "nextstep": "Metso preferred plant OEM, Ausenco EPCM; electrical orders targeted end-2026 / early 2027; construction 2028, first production 2030 targets; permits and construction decision pending",
+        "source": "https://www.sec.gov/Archives/edgar/data/1823255/000106299326006567/exhibit99-1.htm"
+      }
+    ],
+    "coordinates": [
+      {
+        "country": "Canada",
+        "name": "Fenn-Gib Gold Project",
+        "lat": 48.51667,
+        "lng": -80.2,
+        "precision": "verified property centre (approx; not future pit or portal)",
+        "location_note": "Ontario MDI42A08SE00121 access description and Mayfair SEC technical report both identify NAD83 UTM zone 17N E559078 N5374037 property centre; converted to WGS84. Ontario MDI's separate drill hole point is not used. https://www.geologyontario.mndm.gov.on.ca/mndmfiles/MDI/data/records/MDI42A08SE00121.html ; https://www.sec.gov/Archives/edgar/data/1823255/000119312526016557/d83619dex991.htm"
+      }
+    ]
+  }
+}
