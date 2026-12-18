@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -4673,6 +4673,101 @@
       "confidence": "A (state final decision)",
       "priority": "P2",
       "equipment_impact": "再稼働ではない。原状回復・道路維持用の小規模機械、レンタル、部品供給が中心。"
+    },
+    {
+      "id": "ca-20261217-scottie-permitting",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Scottie Gold Mine Project (Blueberry Contact Zone)",
+      "commodity": "Gold",
+      "method": "Open pit then underground (2025 PEA)",
+      "status": "Development / permitting",
+      "event_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "reviewed_on": "2026-12-18",
+      "change_type": "formal_preapplication_permitting",
+      "previous": "Planning; existing M-139 permit, updated MRE and FS targeted H1 2027.",
+      "current": "Pre-application submitted to BC Major Mines Office; amendment to M-139 and new environmental permits. Company targets joint application Q3 2027 and decision Q2 2028. No construction approval or FID. 2025 PEA includes shallow open pit followed by underground mining.",
+      "values": {
+        "application_target": "2027-Q3",
+        "permit_decision_target": "2028-Q2",
+        "mre_fs_target": "2027-H1",
+        "pea_effective_date": "2025-10-28",
+        "initial_capex_cad_m": 128.6,
+        "sustaining_capex_cad_m": 76.7,
+        "mine_life_years": 7,
+        "annual_gold_oz": 65400,
+        "throughput_tpd": 900,
+        "inferred_resource_t": 3600000,
+        "inferred_grade_gpt": 6.1
+      },
+      "source": "https://www.scottieresources.com/news/168646",
+      "source_urls": [
+        "https://www.scottieresources.com/news/168646",
+        "https://www.scottieresources.com/news/3814",
+        "https://scottieresources.com/news/2025/scottie-resources-delivers-8-43-g-t-gold-over-11-40-m-strengthening-p-zone-mineralization-at-scottie-gold-mine-project/"
+      ],
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "露天掘り初期土工、地下LHD・Truck、鉱石選別、レンタル・保守の機会。Premierとの委託処理は未契約。"
+    },
+    {
+      "id": "fi-20261217-ramepuro-closure",
+      "country": "Finland",
+      "page": "Finland",
+      "name": "Rämepuro",
+      "commodity": "Gold",
+      "method": "Open pit",
+      "status": "Closure planning",
+      "event_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "reviewed_on": "2026-12-18",
+      "change_type": "board_closure_decision",
+      "previous": "Care and maintenance since February 2016; extraction began 2014.",
+      "current": "Board decided to close the mine. Closure plan targeted spring 2027, then regulatory processes; execution dates and budget unknown. No current production loss.",
+      "values": {
+        "start_year": 2014,
+        "suspension_month": "2016-02",
+        "closure_plan_target": "2027 spring",
+        "closure_capex_eur": null
+      },
+      "source": "https://endomines.com/en/endomines-to-close-ramepuro-mine-aims-to-set-an-example-for-mine-site-restoration/",
+      "source_urls": [
+        "https://endomines.com/en/endomines-to-close-ramepuro-mine-aims-to-set-an-example-for-mine-site-restoration/"
+      ],
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "新規採掘Fleet需要は期待しにくい。整地、湿地造成、水処理、ポンプ、環境監視・レンタル等の限定的な閉山需要。"
+    },
+    {
+      "id": "fi-20261218-kolmisoppi-main-permit-public-notice",
+      "country": "Finland",
+      "page": "Finland",
+      "name": "Kolmisoppi",
+      "commodity": "Nickel; Zinc; Cobalt; Copper",
+      "method": "Open pit (planned)",
+      "status": "Development / permitting",
+      "event_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "reviewed_on": "2026-12-18",
+      "change_type": "main_environmental_water_permit_public_notice",
+      "previous": "Main environmental and water permit application filed 30 April 2026; land mining already targeted 2028.",
+      "current": "Finnish supervisory authority issued public notice of main permit application covering existing operations and Kolmisoppi. Land mining target 2028, water area phase approximately 2035. Company-wide maintenance and development investment programme approx EUR 800m in coming years conditional on timely development. No permit grant or new CAPEX commitment.",
+      "values": {
+        "application_date": "2026-04-30",
+        "land_mining_target_year": 2028,
+        "water_area_target_year_approx": 2035,
+        "company_wide_investment_program_eur_m_approx": 800,
+        "original_mining_target_year": 2026
+      },
+      "source": "https://www.terrafame.fi/ajankohtaista/mediatiedotteet/terrafamen-paalupahakemus-kuulutettu-kolmisoppi-keskeinen-tuotannon-jatkuvuudelle-ja-tuleville-investoinneille.html",
+      "source_urls": [
+        "https://www.terrafame.fi/ajankohtaista/mediatiedotteet/terrafamen-paalupahakemus-kuulutettu-kolmisoppi-keskeinen-tuotannon-jatkuvuudelle-ja-tuleville-investoinneille.html",
+        "https://www.terrafame.com/newsroom/media-releases/terrafame-has-submitted-permit-application-covering-its-entire-operations-and-the-kolmisoppi-project-the-company-anticipates-swift-processing.html?p461=2"
+      ],
+      "confidence": "A (issuer primary release; future plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "2028年の新Pit立ち上げに向け剥土・運搬・造成・排水・既存Fleet更新需要。800m EURは全社投資で建機投資額ではない。"
     }
   ],
   "market_changes": [
@@ -7308,6 +7403,141 @@
       "confidence": "A (exchange quote; prior reference derived; not settlement)",
       "priority": "P2",
       "equipment_impact": "Oil Sandsの短期収益下支え。長期価格・設備投資の改訂とは区別。"
+    },
+    {
+      "id": "market-20261218-cobalt-smm-china-metal",
+      "page": "Commodity",
+      "commodity": "Cobalt",
+      "date": "2026-12-18",
+      "previous_date": "2026-12-17",
+      "reviewed_on": "2026-12-18",
+      "indicator": "SMM China Cobalt Metal assessment midpoint (legacy USD converted series, VAT excluded)",
+      "previous_value": 40949.99,
+      "value": 42751.17,
+      "unit": "USD/metric tonne",
+      "day_change_pct": 4.4,
+      "previous": "40949.99",
+      "current": "42751.17",
+      "source": "https://www-old.metal.com/price/New-Energy/Cobalt",
+      "source_urls": [
+        "https://www-old.metal.com/price/New-Energy/Cobalt"
+      ],
+      "confidence": "A (original benchmark publisher)",
+      "priority": "P2",
+      "equipment_impact": "副産物収益の回復材料。LMEのほぼ横ばいとは別市場。"
+    },
+    {
+      "id": "market-20261217-zinc-lme-cash-ask",
+      "page": "Commodity",
+      "commodity": "Zinc",
+      "date": "2026-12-17",
+      "previous_date": "2026-12-16",
+      "reviewed_on": "2026-12-18",
+      "indicator": "LME official cash ask (delayed table)",
+      "previous_value": 3431,
+      "value": 3545,
+      "unit": "USD/metric tonne",
+      "day_change_pct": 3.32,
+      "previous": "3431",
+      "current": "3545",
+      "source": "https://www.lme.com/market-data/reports-and-data/lme-official-prices?sc_camp=93C6D1274EFC4A26BF6A9DDB8056B784",
+      "source_urls": [
+        "https://www.lme.com/market-data/reports-and-data/lme-official-prices?sc_camp=93C6D1274EFC4A26BF6A9DDB8056B784",
+        "https://www.lme.com/en/market-data/reports-and-data/lme-official-prices"
+      ],
+      "confidence": "A (original benchmark publisher)",
+      "priority": "P2",
+      "equipment_impact": "既存亜鉛鉱山の短期収益の下支え。設備計画の改訂なし。"
+    },
+    {
+      "id": "market-20261217-brent-ice-feb27-last",
+      "page": "Commodity",
+      "commodity": "Brent",
+      "date": "2026-12-17",
+      "previous_date": "2026-12-16",
+      "reviewed_on": "2026-12-18",
+      "indicator": "ICE Brent Feb 2027 futures last at 18:09 GMT (not settlement)",
+      "previous_value": 86.18,
+      "value": 89.21,
+      "unit": "USD/bbl",
+      "day_change_pct": 3.516,
+      "previous": "Previous settlement 86.18",
+      "current": "ICE last 89.21; Reuters settlement 89.66",
+      "source": "https://www.ice.com/products/219/brent-crude-futures/data?marketid=5166942",
+      "source_urls": [
+        "https://www.ice.com/products/219/brent-crude-futures/data?marketid=5166942",
+        "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+      ],
+      "confidence": "A (ICE last quote; comparison to previous settlement, not previous intraday last)",
+      "priority": "P2",
+      "equipment_impact": "Oil Sandsの短期収益を下支え。"
+    },
+    {
+      "id": "market-20261217-wti-ice-jan27-last",
+      "page": "Commodity",
+      "commodity": "WTI",
+      "date": "2026-12-17",
+      "previous_date": "2026-12-16",
+      "reviewed_on": "2026-12-18",
+      "indicator": "ICE WTI Jan 2027 futures last at 16:10 GMT (not settlement)",
+      "previous_value": 78.34,
+      "value": 81.37,
+      "unit": "USD/bbl",
+      "day_change_pct": 3.868,
+      "previous": "Previous settlement 78.34",
+      "current": "ICE last 81.37; Reuters settlement 81.51",
+      "source": "https://www.ice.com/products/213/wti-crude-futures/data?marketid=5281012",
+      "source_urls": [
+        "https://www.ice.com/products/213/wti-crude-futures/data?marketid=5281012",
+        "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/"
+      ],
+      "confidence": "A (ICE last quote; comparison to previous settlement)",
+      "priority": "P2",
+      "equipment_impact": "Oil Sandsの短期収益を下支え。"
+    },
+    {
+      "id": "market-20261217-coal-iea-2026-demand-forecast",
+      "page": "Commodity",
+      "commodity": "Thermal coal; Coking coal",
+      "date": "2026-12-17",
+      "previous_date": "2026-09-10",
+      "reviewed_on": "2026-12-18",
+      "indicator": "IEA global coal demand 2026 forecast (all coal; not price)",
+      "previous_value": 8940,
+      "value": 8899,
+      "unit": "Mt",
+      "previous": "September mid-year: 8.94 Bt, +1.2% YoY",
+      "current": "December: 8834 Mt 2025 preliminary +65 Mt in 2026 = 8899 Mt (approx 8.9 Bt); 2031 forecast 8640 Mt",
+      "forecast_year": 2026,
+      "forecast_change_pct": -0.46,
+      "values": {
+        "thermal_coal_lignite_demand_change_2026_mt": 86,
+        "met_coal_demand_change_2026_mt": -21,
+        "met_coal_demand_2026_mt": 1140,
+        "global_coal_demand_2031_mt": 8640,
+        "mongolia_met_coal_exports_mt": {
+          "2025": 61,
+          "2026": 79,
+          "2028": 77,
+          "2031": 71
+        },
+        "canada_met_coal_exports_mt": {
+          "2025": 31,
+          "2026": 28,
+          "2028": 27,
+          "2031": 25
+        }
+      },
+      "source": "https://www.iea.org/reports/coal-2026/demand",
+      "source_urls": [
+        "https://www.iea.org/reports/coal-2026/demand",
+        "https://www.iea.org/reports/coal-2026/executive-summary",
+        "https://www.iea.org/news/global-coal-demand-set-to-increase-this-year-amid-middle-east-conflict",
+        "https://www.iea.org/files/fd0c5cf6-7a82-4b43-b915-036a68c9e03c/Coal2026.pdf#page=137"
+      ],
+      "confidence": "A (IEA official forecasts; 8899 derived from rounded reported figures; conditional)",
+      "priority": "P1",
+      "equipment_impact": "モンゴル原料炭輸出は2026年大幅増、以降減少予測。カナダは減少予測。新車増販の外挿を避け、既存Fleet稼働・部品・再生を重視。"
     }
   ],
   "provenance": {
