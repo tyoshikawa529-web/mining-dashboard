@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -4768,6 +4768,69 @@
       "confidence": "A (issuer primary release; future plans conditional)",
       "priority": "P1",
       "equipment_impact": "2028年の新Pit立ち上げに向け剥土・運搬・造成・排水・既存Fleet更新需要。800m EURは全社投資で建機投資額ではない。"
+    },
+    {
+      "id": "ca-20260601-timmins-bell-creek-shaft-phase1",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Bell Creek / Timmins Camp Project",
+      "commodity": "Gold",
+      "method": "Underground",
+      "status": "Operating / expansion",
+      "event_date": "2026-06-01",
+      "publication_date": "2026-06-01",
+      "reviewed_on": "2026-12-19",
+      "change_type": "approved_phase1_shaft_extension_backfill",
+      "previous": "Existing Bell Creek and Timmins West underground mines; Bell Creek shaft depth 1,080 m. District growth concept.",
+      "current": "Previously unrecorded June 1 board-approved US$146M phase 1 (Bell Creek shaft extension, Vogel and Samson access drifts). December investor presentation confirms design/engineering complete and H1 2029 commissioning target; potential mining into 2040s, PEA H1 2027. Not a December CAPEX increase.",
+      "values": {
+        "phase1_capex_usd_m": 146,
+        "old_shaft_depth_m": 1080,
+        "target_shaft_depth_m": 1705,
+        "shaft_extension_m": 625,
+        "vogel_drift_m": 814,
+        "samson_drift_m": 1300,
+        "mill_design_tpd": 5600,
+        "mill_current_tpd_approx": 4400,
+        "commissioning_target": "2029-H1",
+        "pea_target": "2027-H1"
+      },
+      "source": "https://panamericansilver.com/news/pan-american-silver-provides-exploration-update-for-its-timmins-operations-advances-plans-for-potential-production-growth-and-mine-life-extension/",
+      "source_urls": [
+        "https://panamericansilver.com/news/pan-american-silver-provides-exploration-update-for-its-timmins-operations-advances-plans-for-potential-production-growth-and-mine-life-extension/",
+        "https://panamericansilver.com/wp-content/uploads/2026/11/PAAS-Investor-Presentation_December_2026.pdf#page=24"
+      ],
+      "confidence": "A (issuer release and December presentation; historical backfill; projections conditional)",
+      "priority": "P1",
+      "equipment_impact": "坑道・立坑工事、穿孔、LHD、サービス機械、保守・再生の機会。立坑延伸は地下トラック運搬距離と必要台数を削減する方向。2040年代までの操業は構想で確定Mine Lifeではない。"
+    },
+    {
+      "id": "ak-20261217-new-amalga-drill-permit-filing",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "New Amalga Gold Project",
+      "commodity": "Gold; Silver",
+      "method": "Underground (planned)",
+      "status": "Development / permitting",
+      "event_date": "2026-12-17",
+      "publication_date": "2026-12-17",
+      "reviewed_on": "2026-12-19",
+      "change_type": "2027_exploration_operations_plan_filed",
+      "previous": "2027 fieldwork planned; prior December 15 credit agreement and mine permitting timetable.",
+      "current": "2027 exploration Plan of Operations submitted to US Forest Service for up to 10,670 m of diamond drilling from up to 16 pads; approval pending. Resource classification, hydrogeology and portal/decline geotechnical work support PFS. Company says proposed cancellation of separate state ferry terminal at Cascade Point does not change planned ore barge dock or mine permitting timetable.",
+      "values": {
+        "drilling_m_max": 10670,
+        "drill_pads_max": 16,
+        "program_year": 2027,
+        "mine_plan_submission_target": "early 2027"
+      },
+      "source": "https://grandeportage.com/news/grande-portage-advances-2027-exploration-plans-with-filing-of-us-forest-service-operations-plan-and-drill-permit-application/",
+      "source_urls": [
+        "https://grandeportage.com/news/grande-portage-advances-2027-exploration-plans-with-filing-of-us-forest-service-operations-plan-and-drill-permit-application/"
+      ],
+      "confidence": "A (issuer release; exploration permit application, not approval or construction authorization)",
+      "priority": "P2",
+      "equipment_impact": "短期は試錐・造成・現地調査用レンタル。将来の坑道開発、地下建機、鉱石運搬のリスク低減に寄与し得るが発注未定。"
     }
   ],
   "market_changes": [
@@ -7538,6 +7601,28 @@
       "confidence": "A (IEA official forecasts; 8899 derived from rounded reported figures; conditional)",
       "priority": "P1",
       "equipment_impact": "モンゴル原料炭輸出は2026年大幅増、以降減少予測。カナダは減少予測。新車増販の外挿を避け、既存Fleet稼働・部品・再生を重視。"
+    },
+    {
+      "id": "market-20261218-molybdenum-smm-rotterdam-57-weekly",
+      "page": "Commodity",
+      "commodity": "Molybdenum",
+      "date": "2026-12-18",
+      "previous_date": "2026-12-11",
+      "reviewed_on": "2026-12-19",
+      "indicator": "SMM Rotterdam in-warehouse 57% molybdenum oxide Friday assessment",
+      "previous_value": 36.93,
+      "value": 38.1,
+      "unit": "USD/lb Mo",
+      "period_change_pct": 3.168,
+      "previous": "36.93 (derived from SMM reported weekly increase of 1.17)",
+      "current": "38.10 on Friday; weekly average +2.3% (different statistic)",
+      "source": "https://news.metal.com/newscontent/LLSRGDFJKOCI62GKNFOJP5XJJYEYUQEHR4QCQIY-europe-breaks-previous-high-busan-catches-up-with-china-fob-molybdenum-oxide-export-window-opens-smm-molybdenum-weekly-review",
+      "source_urls": [
+        "https://news.metal.com/newscontent/LLSRGDFJKOCI62GKNFOJP5XJJYEYUQEHR4QCQIY-europe-breaks-previous-high-busan-catches-up-with-china-fob-molybdenum-oxide-export-window-opens-smm-molybdenum-weekly-review"
+      ],
+      "confidence": "A (SMM own assessment; previous Friday inferred from absolute reported change)",
+      "priority": "P2",
+      "equipment_impact": "Mo主産物・副産物鉱山の収益下支えの可能性。短期の欧州現物評価であり、鉱山売価やCAPEX改訂ではない。"
     }
   ],
   "provenance": {
