@@ -1,0 +1,155 @@
+{
+  "as_of": "2026-12-20",
+  "changes": [
+    {
+      "id": "ca-20261214-wicheeda-downstream-scope",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Wicheeda Rare Earth Elements Project",
+      "commodity": "Rare Earth Elements",
+      "method": "Open pit (proposed)",
+      "status": "Development / engineering",
+      "event_date": "2026-12-14",
+      "publication_date": "2026-12-14",
+      "reviewed_on": "2026-12-20",
+      "change_type": "processing_scope_and_location_selection",
+      "previous": "2025 PFS: enhanced mixed rare earth carbonate (MREC), separation of lanthanum and cerium; December 8 EU designation already recorded.",
+      "current": "Additional solvent extraction to produce magnet-grade NdPr oxide and mixed SEG+; Alberta Industrial Heartland selected for proposed hydrometallurgy and separation facility, with potential to process other Canadian projects' feed subject to studies, capacity and agreements. Mine remains in BC; new CAPEX, mine plan, FID and fleet orders not announced.",
+      "values": {
+        "study_year": 2025,
+        "previous_product": "enhanced MREC",
+        "planned_products": [
+          "magnet-grade NdPr oxide",
+          "mixed SEG+"
+        ],
+        "processing_region": "Alberta Industrial Heartland",
+        "revised_capex": null,
+        "revised_mine_life": null
+      },
+      "source": "https://www.newswire.ca/news-releases/defense-metals-announces-3-strategic-decisions-to-advance-the-wicheeda-rare-earth-project-863615735.html",
+      "source_urls": [
+        "https://www.newswire.ca/news-releases/defense-metals-announces-3-strategic-decisions-to-advance-the-wicheeda-rare-earth-project-863615735.html",
+        "https://www.defensemetals.com/wicheeda-property"
+      ],
+      "confidence": "A (issuer announcement; commercial hub conditional)",
+      "priority": "P1",
+      "equipment_impact": "BC露天掘りFleetに加えAlbertaのポンプ、撹拌・プロセス設備、電気・制御、産業保守、仮設電源の中長期機会。採掘量・発注規模の増加は未確認。"
+    },
+    {
+      "id": "ca-20261215-nigadoo-heath-steele-tailings-study-funding",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Nigadoo / Heath Steele legacy mines",
+      "commodity": "Zinc; Copper; Cobalt; Indium; Germanium; Gallium; Precious metals",
+      "method": "Legacy mine waste / tailings reprocessing (proposed)",
+      "status": "Closed mines / reprocessing studies",
+      "event_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "reviewed_on": "2026-12-20",
+      "change_type": "tailings_recovery_study_funding",
+      "previous": "Closed legacy sites; evaluation of mine waste recovery; no previously registered funding amount.",
+      "current": "Federal government announced up to CAD10.5M to Regeneration Enterprises for testing, pilot work, PFS/FS and engineering at the two sites. CAD3M ACOA pending contract signature; up to CAD7.5M NRCan. No mine reopening or ownership transfer announced.",
+      "values": {
+        "funding_total_max_cad": 10500000,
+        "acoa_cad_pending_contract": 3000000,
+        "nrcan_max_cad": 7500000,
+        "year": 2026
+      },
+      "source": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-critical-minerals-recovery-from-historic-mine-sites-in-new-brunswick.html",
+      "source_urls": [
+        "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-critical-minerals-recovery-from-historic-mine-sites-in-new-brunswick.html"
+      ],
+      "confidence": "A (government announcement; conditional funding)",
+      "priority": "P2",
+      "equipment_impact": "試験段階の掘削・運搬・ポンプ・水処理・選鉱・レンタル機会。商業化時には廃さい再処理と原状回復のサービス需要。新規採掘Fleetの確定需要ではない。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261130-heraeus-2027-precious-metals-annual-forecast",
+      "page": "Commodity",
+      "commodity": "Gold; Silver; Platinum; Palladium",
+      "date": "2026-11-30",
+      "previous_date": "2025-12-08",
+      "reviewed_on": "2026-12-20",
+      "indicator": "Heraeus annual precious metals forecast trading ranges, USD/troy oz (different forecast years)",
+      "previous": "2026 forecast: Au 3750–5000; Ag 43–62; Pt 1300–1800; Pd 950–1500.",
+      "current": "2027 forecast: Au 3250–5000; Ag 35–75; Pt 1150–1900; Pd 750–1400 (detailed forecast and summary table; headline instead states 700 lower bound). Pt and Pd expected to move into small surpluses; Pt excludes investment. Not a revision for the same forecast year.",
+      "unit": "USD/troy oz",
+      "forecast_year": 2027,
+      "values": {
+        "previous_forecast_year": 2026,
+        "previous_ranges": {
+          "Gold": [
+            3750,
+            5000
+          ],
+          "Silver": [
+            43,
+            62
+          ],
+          "Platinum": [
+            1300,
+            1800
+          ],
+          "Palladium": [
+            950,
+            1500
+          ]
+        },
+        "current_ranges": {
+          "Gold": [
+            3250,
+            5000
+          ],
+          "Silver": [
+            35,
+            75
+          ],
+          "Platinum": [
+            1150,
+            1900
+          ],
+          "Palladium": [
+            750,
+            1400
+          ]
+        },
+        "palladium_headline_low_conflict": 700
+      },
+      "source": "https://www.heraeus-precious-metals.com/en/company/press-and-news/heraeus-precious-metals-precious-metals-forecast-2027/",
+      "source_urls": [
+        "https://www.heraeus-precious-metals.com/en/company/press-and-news/heraeus-precious-metals-precious-metals-forecast-2027/",
+        "https://www.heraeus-precious-metals.com/en/company/press-and-news/heraeus-precious-metals-forecast-2026/"
+      ],
+      "confidence": "A (issuer forecast; palladium headline discrepancy disclosed; different target years)",
+      "priority": "P2",
+      "equipment_impact": "金・銀鉱山の投資採算のレンジ検証。Pt/Pdは需要減少と供給余剰リスク、Ni-Cu-PGE副産物収益に注意。鉱山CAPEX改訂は未確認。"
+    },
+    {
+      "id": "market-20261217-chromite-smm-tianjin-42-44",
+      "page": "Commodity",
+      "commodity": "Chromite",
+      "date": "2026-12-17",
+      "reviewed_on": "2026-12-20",
+      "indicator": "SMM Tianjin Port South African 42–44% Cr2O3 concentrate assessment (not 40–42% grade)",
+      "previous_value": 6.55,
+      "value": 6.8,
+      "unit": "USD/tonne-unit",
+      "day_change_pct": 3.8168,
+      "previous": "6.55 derived from reported increase of 0.25; previous assessment exact date not shown",
+      "current": "6.80 on Dec 17; selected grade only, not transaction price",
+      "source": "https://news.metal.com/newscontent/3SYFTKMAKZ3WPAULMPOA2GYODB4YFLZE6I4SCZI-smm-chromium-flash-chinese-chrome-ore-price-assessments-rise-across-selected-south-african-and-zimbabwean-grades",
+      "source_urls": [
+        "https://news.metal.com/newscontent/3SYFTKMAKZ3WPAULMPOA2GYODB4YFLZE6I4SCZI-smm-chromium-flash-chinese-chrome-ore-price-assessments-rise-across-selected-south-african-and-zimbabwean-grades"
+      ],
+      "confidence": "A (SMM own assessment; previous value derived)",
+      "priority": "P2",
+      "equipment_impact": "クロム鉱山・フェロクロム採算の参考。フィンランドKemiの実現価格やCAPEXと直接連動せず、別品位の既存系列を上書きしない。"
+    }
+  ],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
