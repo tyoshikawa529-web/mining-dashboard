@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -703,6 +703,34 @@
         "resource": "Indicated 181.3 Mt at 0.74 g/t Au (4.3 Moz); probable reserve 25.1 Mt at 1.29 g/t Au (1.0 Moz)",
         "nextstep": "Metso preferred plant OEM, Ausenco EPCM; electrical orders targeted end-2026 / early 2027; construction 2028, first production 2030 targets; permits and construction decision pending",
         "source": "https://www.sec.gov/Archives/edgar/data/1823255/000106299326006567/exhibit99-1.htm"
+      },
+      {
+        "country": "Canada",
+        "name": "Queensway Gold Project",
+        "commodity": "Gold",
+        "method": "Open pit (planned); later underground",
+        "status": "Development",
+        "owner": "New Found Gold Corp. (100%)",
+        "operator": "New Found Gold Corp. (developer; initial contractor mining planned, contractor unconfirmed)",
+        "output": "Phase 1 700 t/day; October 2026 PEA LOM average 116 koz Au/year",
+        "life": "Phase 1 EA approx 7 years; full PEA 15 years",
+        "resource": "2026-07-06 M&I OP 26.816 Mt at 2.13 g/t Au + UG indicated 0.509 Mt at 4.89 g/t; inferred OP 11.044 Mt at 1.17 g/t + UG 1.427 Mt at 4.17 g/t; no reserves",
+        "nextstep": "Phase 1 conditional EA release 2026-12-18; remaining permits and leases, first feed Q4 2027 target",
+        "source": "https://www.sec.gov/Archives/edgar/data/1840616/000106299326006622/exhibit99-1.htm"
+      },
+      {
+        "country": "Mongolia",
+        "name": "Borteeg (Tavan Tolgoi)",
+        "commodity": "Coking coal / Thermal coal",
+        "method": "Open pit coal",
+        "status": "Development / initial mining",
+        "owner": "Erdenes Tavantolgoi JSC (mining licences retained)",
+        "operator": "ETT project; investor/contract mining operator unconfirmed",
+        "output": "15 Mt/year coal at full capacity; actual current output unverified",
+        "life": "Not confirmed",
+        "resource": "424.2 Mt reported reserves; 95% 1/3 coking coal, 5% thermal coal",
+        "nextstep": "Verify mining ramp-up, selected investor/contractor, fleet procurement and actual output",
+        "source": "https://ett.mn/news/6920"
       }
     ],
     "coordinates": [
@@ -4893,6 +4921,105 @@
       "confidence": "A (government announcement; conditional funding)",
       "priority": "P2",
       "equipment_impact": "試験段階の掘削・運搬・ポンプ・水処理・選鉱・レンタル機会。商業化時には廃さい再処理と原状回復のサービス需要。新規採掘Fleetの確定需要ではない。"
+    },
+    {
+      "id": "ca-20261218-queensway-phase1-ea-release",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Queensway Gold Project",
+      "commodity": "Gold",
+      "method": "Open pit; later underground (planned)",
+      "status": "Development / permitting",
+      "event_date": "2026-12-18",
+      "publication_date": "2026-12-21",
+      "reviewed_on": "2026-12-21",
+      "change_type": "phase1_conditional_ea_release",
+      "previous": "EPR submitted 2026-11-03, provincial environmental review pending.",
+      "current": "Minister released Phase 1 from further EA subject to conditions on 18 December; issuer announced 21 December. Four pits Keats, Iceberg, Dome and Jackpot; 700 t/day to Pine Cove target Q4 2027 unchanged. Other permits and leases pending; later phases require separate EA. October 2026 PEA envisages contractor-to-owner mining, with larger trucks/loaders and underground expansion.",
+      "values": {
+        "phase1_ore_tpd": 700,
+        "phase1_ea_operating_years_approx": 7,
+        "first_feed_target": "2027-Q4",
+        "pea_effective_date": "2026-10-19",
+        "initial_capex_cad_m": 149.8,
+        "growth_capex_cad_m": 832.1,
+        "sustaining_capex_cad_m": 970.8,
+        "life_years_pea": 15,
+        "annual_gold_oz_pea": 116000,
+        "peak_gold_oz_2032": 190000,
+        "phase2_onsite_tpd": 4900,
+        "phase3_onsite_tpd": 7000
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/1840616/000106299326006622/exhibit99-1.htm",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1840616/000106299326006622/exhibit99-1.htm",
+        "https://www.gov.nl.ca/eccc/projects/project-2408/",
+        "https://www.sec.gov/Archives/edgar/data/1840616/000110465926134558/tm2631163d1_ex99-1.htm",
+        "https://www.sec.gov/Archives/edgar/data/1840616/000184061626000009/newfoundgoldcorp-exx992mda.htm"
+      ],
+      "confidence": "A (government decision and SEC issuer disclosure; PEA projections conditional)",
+      "priority": "P1",
+      "equipment_impact": "2027年のContractor向け造成・採掘・運搬・Rental、次期自社操業用の大型Truck/Loader、UG機械、部品・保守拠点。後続許認可・契約・FIDは未確定。"
+    },
+    {
+      "id": "ca-20261218-scully-tailings-monitoring-condition",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Scully Mine",
+      "commodity": "Iron ore",
+      "method": "Open pit",
+      "status": "Existing mine / tailings expansion",
+      "event_date": "2026-12-18",
+      "publication_date": "2026-12-18",
+      "reviewed_on": "2026-12-21",
+      "change_type": "tailings_expansion_monitoring_condition_met",
+      "previous": "Tailings expansion released April 2022 with conditions; environmental monitoring plan requirement outstanding.",
+      "current": "NL minister confirmed Environmental Effects Monitoring Plan submission condition met; existing proposal expands tailings area up to 1,411 ha and would enable 22 additional years of mining. No new mine life revision or construction authorization inferred.",
+      "values": {
+        "proposed_tailings_expansion_ha_max": 1411,
+        "existing_proposal_additional_operating_years": 22,
+        "original_ea_release": "2022-04-04"
+      },
+      "source": "https://www.gov.nl.ca/eccc/files/env_assesment_Bulletin-2026-12-18.pdf",
+      "source_urls": [
+        "https://www.gov.nl.ca/eccc/files/env_assesment_Bulletin-2026-12-18.pdf",
+        "https://www.gov.nl.ca/eccc/projects/project-2158/"
+      ],
+      "confidence": "A (government bulletin; existing plan conditional)",
+      "priority": "P2",
+      "equipment_impact": "尾鉱堆積場造成・堤体・排水・ポンプ・土工機械、長期保守の継続可能性。今回の条件充足のみでは発注・投資額は確定しない。"
+    },
+    {
+      "id": "mn-20260622-borteeg-mining-start-backfill",
+      "country": "Mongolia",
+      "page": "Mongolia",
+      "name": "Borteeg (Tavan Tolgoi)",
+      "commodity": "Coking coal / Thermal coal",
+      "method": "Open pit",
+      "status": "Development / initial mining",
+      "event_date": "2026-06-22",
+      "publication_date": "2026-06-22",
+      "reviewed_on": "2026-12-21",
+      "change_type": "mining_and_stripping_start_historical_backfill",
+      "previous": "February 2026 investor invitation for development of Borteeg; no previously registered block-specific record.",
+      "current": "ETT announced official opening and commencement of mining and stripping on 22 June. Reported open-pit reserves 424.2 million tonnes, 95% 1/3 coking coal and 5% thermal coal; full capacity mining 15 Mt/year. Investor tender requires minimum 15 Mtpa complex, USD500M minimum upfront payment; mining licences remain with ETT. IEA Coal 2026 separately cites a proposed 21.5 Mtpa complex; not treated as revised mine output. Current actual output, selected investor and fleet supplier not verified.",
+      "values": {
+        "reported_reserves_mt": 424.2,
+        "coking_coal_pct": 95,
+        "thermal_coal_pct": 5,
+        "full_capacity_mining_mtpa": 15,
+        "minimum_upfront_investor_payment_usd_m": 500,
+        "iea_proposed_complex_mtpa": 21.5
+      },
+      "source": "https://ett.mn/news/6920",
+      "source_urls": [
+        "https://ett.mn/news/6920",
+        "https://ett.mn/news/6741",
+        "https://www.iea.org/reports/coal-2026/investments-in-coal-projects-and-emissions-abatement"
+      ],
+      "confidence": "A (ETT primary announcement; IEA separate complex estimate; historical backfill)",
+      "priority": "P1",
+      "equipment_impact": "大規模露天掘りの剥土・運搬Fleet、AHS、部品・Rebuildの需要候補。実際の採掘量、請負先、OEMを要確認。"
     }
   ],
   "market_changes": [
@@ -7767,6 +7894,28 @@
       "confidence": "A (SMM own assessment; previous value derived)",
       "priority": "P2",
       "equipment_impact": "クロム鉱山・フェロクロム採算の参考。フィンランドKemiの実現価格やCAPEXと直接連動せず、別品位の既存系列を上書きしない。"
+    },
+    {
+      "id": "market-20261218-molybdenum-smm-busan-convergence",
+      "page": "Commodity",
+      "commodity": "Molybdenum",
+      "date": "2026-12-18",
+      "previous_date": "2026-12-10",
+      "reviewed_on": "2026-12-21",
+      "indicator": "SMM Busan in-warehouse 57% molybdenum oxide average",
+      "previous_value": 35.55,
+      "value": 37.4,
+      "unit": "USD/lb Mo",
+      "period_change_pct": 5.20394,
+      "previous": "Busan 35.55; China FOB 37.20; spread 1.65",
+      "current": "Busan and China FOB both 37.40 on Dec 18, opening economic export window according to SMM; report published Dec 21. Different market from recorded Rotterdam price.",
+      "source": "https://news.metal.com/newscontent/ASID5XUDGQLQTEQ33PDSHUJIF7DQSUNYDVEJJOY-the-sleeping-giant-has-awakened-the-2-price-spread-has-been-completely-erased-the-export-window-has-reopened-chinese-goods-are-back-at-the-table-and-the-pricing-power-of-global-molybdenum-prices-is-about-to-change-smm-analysis",
+      "source_urls": [
+        "https://news.metal.com/newscontent/ASID5XUDGQLQTEQ33PDSHUJIF7DQSUNYDVEJJOY-the-sleeping-giant-has-awakened-the-2-price-spread-has-been-completely-erased-the-export-window-has-reopened-chinese-goods-are-back-at-the-table-and-the-pricing-power-of-global-molybdenum-prices-is-about-to-change-smm-analysis"
+      ],
+      "confidence": "A (price assessor's own assessment; export response uncertain)",
+      "priority": "P2",
+      "equipment_impact": "Mo鉱山収益の下支え材料だが、中国輸出増加による上値抑制の可能性。鉱山投資変更は未確認。"
     }
   ],
   "provenance": {
