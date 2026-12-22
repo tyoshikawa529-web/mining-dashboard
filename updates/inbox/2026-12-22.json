@@ -1,0 +1,372 @@
+{
+  "as_of": "2026-12-22",
+  "changes": [
+    {
+      "id": "ca-20261222-stock-mine-opening",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Stock Mine (Fox Complex)",
+      "commodity": "Gold",
+      "method": "Underground",
+      "status": "Opened / ramp-up",
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "reviewed_on": "2026-12-22",
+      "change_type": "mine_opening_and_growth_plan",
+      "previous": "Development on schedule; commercial production planned H1 2027.",
+      "current": "Official opening; delivered on budget and schedule for approximately US$85M; commercial production H1 2027 target unchanged. Fox Complex output (not Stock alone) expected to increase from 20–23 koz GEO in 2026 to 30–35 in 2027, 40–50 in 2028, and 75–85 in 2029 following planned Grey Fox start; complex life expected to at least 2041.",
+      "values": {
+        "stock_investment_usd_m": 85,
+        "commercial_production_target": "2027-H1",
+        "fox_2026_geo_koz": [
+          20,
+          23
+        ],
+        "fox_2027_geo_koz": [
+          30,
+          35
+        ],
+        "fox_2028_geo_koz": [
+          40,
+          50
+        ],
+        "fox_2029_geo_koz": [
+          75,
+          85
+        ],
+        "fox_operating_life_target_year": 2041,
+        "stock_aisc_usd_per_geo": [
+          2150,
+          2350
+        ]
+      },
+      "source": "https://www.globenewswire.com/news-release/2026/12/22/3425805/37420/en/mcewen-begins-a-new-chapter-at-the-fox-complex-in-timmins-stock-mine-officially-opens-sets-the-stage-to-triple-gold-production-lower-operating-costs-extend-mine-life-to-2041.html",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/22/3425805/37420/en/mcewen-begins-a-new-chapter-at-the-fox-complex-in-timmins-stock-mine-officially-opens-sets-the-stage-to-triple-gold-production-lower-operating-costs-extend-mine-life-to-2041.html",
+        "https://www.mcewenmining.com/operations/black-fox-complex/default.aspx"
+      ],
+      "confidence": "A (issuer primary; forecasts and plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "地下LHD・Truck・部品・Rebuild需要。Stockはミル隣接のためFroome比で地上運搬需要減少の可能性。"
+    },
+    {
+      "id": "ca-20261222-golden-rose-acquisition-close",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Golden Rose Mine",
+      "commodity": "Gold",
+      "method": "Underground (historical)",
+      "status": "Past-producing / exploration",
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "reviewed_on": "2026-12-22",
+      "change_type": "ownership_transfer_completed",
+      "previous": "Conquest sale agreement pending; Atha held a 10% carried interest.",
+      "current": "Inventus completes acquisition of 100% Belfast–Teck Mag package including historic Golden Rose; 8M shares issued and 2% NSR on claims not already subject to royalty. 1985 historical estimate is NOT a current mineral resource/reserve. Minimum 3,000 m winter 2027 drilling planned.",
+      "values": {
+        "interest_acquired_pct": 100,
+        "shares_issued": 8000000,
+        "nsr_pct": 2,
+        "royalty_buyback_pct": 0.5,
+        "buyback_cad_m": 1,
+        "historical_estimate_year": 1985,
+        "historical_estimate_mt": 2.25,
+        "historical_grade_gpt": 8.3,
+        "historical_gold_oz": 600900,
+        "drill_target_m_min": 3000
+      },
+      "source": "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html",
+        "https://conquestresources.com/2026/12/16/conquest-provides-clarifying-disclosure-regarding-the-disposition-of-belfast-teck-mag-property/",
+        "https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI41I16NW00015.html",
+        "https://www.inventusmining.com/golden-rose"
+      ],
+      "confidence": "A (issuer primary; forecasts and plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "短期は探鉱・既存インフラ評価、将来の地下開発・Rental・再生機械は資源確認後。"
+    },
+    {
+      "id": "ca-20261222-pardo-bulk-haul-completed",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Pardo Gold Project",
+      "commodity": "Gold",
+      "method": "Surface bulk sampling",
+      "status": "Advanced exploration",
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "reviewed_on": "2026-12-22",
+      "change_type": "bulk_sample_transport_complete",
+      "previous": "Nov 25: provincial processing approval; remaining haulage of Trench 1 North sample.",
+      "current": "Approximately 10,000 t sample delivered to Stock Mill; processing underway, results and maiden MRE targeted Jan 2027. Remaining 20,000 t winter bulk sampling subject to decision; not commercial mining approval.",
+      "values": {
+        "sample_delivered_t_approx": 10000,
+        "remaining_sample_t_approx": 20000,
+        "maiden_mre_target": "2027-01"
+      },
+      "source": "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html"
+      ],
+      "confidence": "A (issuer primary; forecasts and plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "小型土工・運搬・選別機械の需要候補。商業生産承認ではない。"
+    },
+    {
+      "id": "ca-20261221-green-bay-early-works",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Green Bay Ming Mine",
+      "commodity": "Copper / Gold",
+      "method": "Underground",
+      "status": "Redevelopment / early works",
+      "event_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "reviewed_on": "2026-12-22",
+      "change_type": "early_works_start_and_power_procurement",
+      "previous": "Restart studies, permitting and engineering before FID.",
+      "current": "Issuer release timestamp Dec 21 ET / dateline Dec 22 Australia: early works commenced; camp +44 rooms to existing 40; 25 kV construction power upgrade +8 MVA; transformers, switchgear and cables ordered; local contractors; six underground drills. FS Q1 2027, FID pending. 1.8 Mtpa restart scenario under study; Aug 2026 project-wide MRE unchanged.",
+      "values": {
+        "camp_existing_rooms": 40,
+        "camp_new_rooms": 44,
+        "power_voltage_kv": 25,
+        "additional_power_mva": 8,
+        "cash_and_liquid_investments_aud_m_2026_09_30": 349.7,
+        "underground_drills": 6,
+        "fs_target": "2027-Q1",
+        "restart_scenario_mtpa": 1.8,
+        "project_mi_mt": 60.2,
+        "project_inferred_mt": 23.5
+      },
+      "source": "https://www.globenewswire.com/news-release/2026/12/21/3425696/0/en/infrastructure-works-underway-as-part-of-plan-to-reduce-production-re-start-timeline.html",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/21/3425696/0/en/infrastructure-works-underway-as-part-of-plan-to-reduce-production-re-start-timeline.html",
+        "https://announcements.asx.com.au/asxpdf/20261124/pdf/076z3cq2hrt8s2.pdf"
+      ],
+      "confidence": "A (issuer primary; forecasts and plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "短期の道路造成・仮設電源・排水・Rental、地下電力設備保守・UG機械は再稼働判断後。電気部品の一部は発注済み。"
+    },
+    {
+      "id": "ca-20261221-hemlo-refinancing",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Hemlo Gold Mine",
+      "commodity": "Gold",
+      "method": "Underground / historical open pit",
+      "status": "Operating",
+      "event_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "reviewed_on": "2026-12-22",
+      "change_type": "credit_facility_refinancing",
+      "previous": "US$100M revolving and US$150M non-revolving term facility.",
+      "current": "US$250M revolving facility replaces both; maturity Dec 18 2030 (two-year extension), US$50M uncommitted accordion, US$135M drawn at closing; no mine CAPEX allocation announced.",
+      "values": {
+        "previous_revolver_usd_m": 100,
+        "previous_term_usd_m": 150,
+        "new_revolver_usd_m": 250,
+        "drawn_usd_m_approx": 135,
+        "uncommitted_accordion_usd_m": 50,
+        "maturity": "2030-12-18",
+        "margin_reduction_bps": 25
+      },
+      "source": "https://www.hemlomining.com/news/hemlo-mining-completes-us250-million-credit-facility-refinancing",
+      "source_urls": [
+        "https://www.hemlomining.com/news/hemlo-mining-completes-us250-million-credit-facility-refinancing"
+      ],
+      "confidence": "A (issuer primary; forecasts and plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "資金配分の柔軟性向上。総コミット額は据え置き、機械発注や鉱山CAPEX増額ではない。"
+    },
+    {
+      "id": "ca-20261221-albany-drilling-financing-close",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Albany Graphite Project",
+      "commodity": "Graphite",
+      "method": "Proposed mine; method not reverified",
+      "status": "Development / PFS",
+      "event_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "reviewed_on": "2026-12-22",
+      "change_type": "financing_close_and_drilling_acceleration",
+      "previous": "Winter 2028 drilling originally planned; C$7M initial offering.",
+      "current": "C$8.128701M flow-through financing closed; winter 2027 drilling alongside PFS; estimated savings up to C$2M from combined season. Final exchange acceptance pending.",
+      "values": {
+        "financing_cad_m": 8.128701,
+        "initial_offering_cad_m": 7,
+        "previous_drilling_winter_year": 2028,
+        "new_drilling_winter_year": 2027,
+        "estimated_savings_cad_m_max": 2
+      },
+      "source": "https://wireapp.newsfilecorp.com/release/329665/Zentek-Closes-Upsized-C8.1-Million-FlowThrough-Financing-to-Bring-Albany-Graphite-Drilling-Forward-by-One-Year",
+      "source_urls": [
+        "https://wireapp.newsfilecorp.com/release/329665/Zentek-Closes-Upsized-C8.1-Million-FlowThrough-Financing-to-Bring-Albany-Graphite-Drilling-Forward-by-One-Year",
+        "https://zentek.com/news/2026-11-26-zentek-engages-micon-international-to-lead-pre-feasibility-study-for-the-albany-graphite-project"
+      ],
+      "confidence": "A (issuer primary; forecasts and plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "短期は試錐・冬季Rental。PFSで将来Fleet規模確認。"
+    },
+    {
+      "id": "ca-20261221-case-lake-permitting",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Case Lake Project",
+      "commodity": "Cesium / Lithium / Tantalum",
+      "method": "Dry mining planned; detailed method not reverified",
+      "status": "Development / permitting",
+      "event_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "reviewed_on": "2026-12-22",
+      "change_type": "permitting_submissions_and_production_target",
+      "previous": "Environmental baseline and permitting underway.",
+      "current": "Environmental baseline and consultation/geochemistry/hydrogeology submissions advanced; air/noise, water taking and closure plan submissions targeted early Q1 2027; Phase I production before mid-2027 target reiterated. Permits not yet granted.",
+      "values": {
+        "phase1_production_target": "2027-H1",
+        "remaining_submission_target": "2027-Q1"
+      },
+      "source": "https://www.newswire.ca/news-releases/power-metals-hits-major-milestones-as-final-permitting-nears-completion-for-the-case-lake-project-828778486.html",
+      "source_urls": [
+        "https://www.newswire.ca/news-releases/power-metals-hits-major-milestones-as-final-permitting-nears-completion-for-the-case-lake-project-828778486.html"
+      ],
+      "confidence": "A (issuer primary; forecasts and plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "小規模採掘・選別・造成・Rentalの潜在需要。許可・機種・数量未確定。"
+    },
+    {
+      "id": "ca-20261215-imperial-kearl-guidance-backfill",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Kearl (Imperial Oil)",
+      "commodity": "Bitumen",
+      "method": "Oil sands mining",
+      "status": "Operating",
+      "event_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "reviewed_on": "2026-12-22",
+      "change_type": "annual_production_guidance",
+      "previous": "2026 Kearl gross target reduced to 280 kbbl/d on Oct 30.",
+      "current": "2027 gross Kearl guidance 285–295 kbbl/d, 2028 target 300; Imperial corporate capital/exploration C$2.0–2.2B, upstream no planned 2027 turnarounds; Cold Lake 163–170 kbbl/d, Imperial share Syncrude 78–84 kbbl/d. Historical backfill; not new Dec 22 announcement.",
+      "values": {
+        "kearl_2026_target_gross_kbpd": 280,
+        "kearl_2027_guidance_gross_kbpd": [
+          285,
+          295
+        ],
+        "kearl_2028_target_gross_kbpd": 300,
+        "imperial_corporate_capex_cad_m": [
+          2000,
+          2200
+        ],
+        "cold_lake_2027_kbpd": [
+          163,
+          170
+        ],
+        "syncrude_imperial_share_2027_kbpd": [
+          78,
+          84
+        ]
+      },
+      "source": "https://news.imperialoil.ca/news-releases/news-releases/2026/Imperial-provides-2027-corporate-guidance-outlook/default.aspx",
+      "source_urls": [
+        "https://news.imperialoil.ca/news-releases/news-releases/2026/Imperial-provides-2027-corporate-guidance-outlook/default.aspx",
+        "https://news.imperialoil.ca/news-releases/news-releases/2026/Imperial-announces-third-quarter-2026-financial-and-operating-results/default.aspx"
+      ],
+      "confidence": "A (issuer primary; forecasts and plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "高稼働・信頼性改善、既存大型Fleetの部品・Rebuild・稼働支援。全社CAPEXは鉱山単独額ではない。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261221-coking-coal-smm-linfen-low-sulphur",
+      "page": "Commodity",
+      "commodity": "Coking coal",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-18",
+      "reviewed_on": "2026-12-22",
+      "indicator": "SMM Linfen low-sulphur coking coal quote",
+      "previous_value": 2180,
+      "value": 2260,
+      "unit": "CNY/metric tonne",
+      "day_change_pct": 3.669724770642202,
+      "previous": "2180 on Friday",
+      "current": "2260 on Monday; seasonal shipment and supply constraints; quote not futures settlement",
+      "source": "https://news.metal.com/newscontent/DNDBWLCS3CGNDACF7XXM6O77JQSNLL7GXL4UZEQ-smm-coking-coal-and-coke-daily-briefing-20261221",
+      "source_urls": [
+        "https://news.metal.com/newscontent/DNDBWLCS3CGNDACF7XXM6O77JQSNLL7GXL4UZEQ-smm-coking-coal-and-coke-daily-briefing-20261221",
+        "https://news.metal.com/newscontent/72PMYVWOJXVCN6FJBRUULISZQZNHJO3B5YXENZA-smm-coking-coal-and-coke-daily-brief-20261218"
+      ],
+      "confidence": "A (SMM own reported quote)",
+      "priority": "P2",
+      "equipment_impact": "モンゴル・カナダ原料炭の採算の参考。ただし中国国内指標であり輸出実現価格ではない。"
+    },
+    {
+      "id": "market-20261222-chromite-smm-tianjin-42-44-period",
+      "page": "Commodity",
+      "commodity": "Chromite",
+      "date": "2026-12-22",
+      "previous_date": "2026-12-17",
+      "reviewed_on": "2026-12-22",
+      "indicator": "SMM South Africa 42–44% Cr2O3 concentrate, Tianjin in-warehouse",
+      "previous_value": 6.8,
+      "value": 7.01,
+      "unit": "USD/tonne-unit",
+      "period_change_pct": 3.088235294117636,
+      "previous": "6.80 on Dec 17 (already registered)",
+      "current": "7.01 on Dec 22, unchanged from latest preceding assessment; cumulative increase since Dec 17, not daily change",
+      "source": "https://www-old.metal.com/price/Minor-Metals/Chromium",
+      "source_urls": [
+        "https://www-old.metal.com/price/Minor-Metals/Chromium",
+        "https://news.metal.com/newscontent/3SYFTKMAKZ3WPAULMPOA2GYODB4YFLZE6I4SCZI-smm-chromium-flash-chinese-chrome-ore-price-assessments-rise-across-selected-south-african-and-zimbabwean-grades"
+      ],
+      "confidence": "A (SMM own assessments)",
+      "priority": "P2",
+      "equipment_impact": "Kemi等の採算の参考。品位別の指標であり実現価格ではない。"
+    }
+  ],
+  "map_updates": {
+    "mines": [
+      {
+        "country": "Canada",
+        "name": "Stock Mine (Fox Complex)",
+        "commodity": "Gold",
+        "method": "Underground",
+        "status": "Opened / ramp-up",
+        "owner": "McEwen Inc. (100%)",
+        "operator": "McEwen Inc.",
+        "output": "Commercial production expected H1 2027; Fox Complex 2029 target 75–85 koz GEO/year (not Stock alone)",
+        "life": "Stock estimated 8.5 years on company mine planning; Fox Complex target to at least 2041",
+        "resource": "Current Stock-only MRE not reverified",
+        "nextstep": "Ramp-up; commercial production H1 2027; Grey Fox target 2029",
+        "source": "https://www.globenewswire.com/news-release/2026/12/22/3425805/37420/en/mcewen-begins-a-new-chapter-at-the-fox-complex-in-timmins-stock-mine-officially-opens-sets-the-stage-to-triple-gold-production-lower-operating-costs-extend-mine-life-to-2041.html"
+      },
+      {
+        "country": "Canada",
+        "name": "Golden Rose Mine",
+        "commodity": "Gold",
+        "method": "Underground (historical)",
+        "status": "Past-producing / exploration",
+        "owner": "Inventus Mining Corp. (100% property interest)",
+        "operator": "No current commercial operator; Inventus exploration",
+        "output": "No current commercial production",
+        "life": "Not established",
+        "resource": "1985 historical estimate 2.25 Mt at 8.30 g/t Au, 600.9 koz; not current mineral resource/reserve",
+        "nextstep": "Winter 2027 minimum 3,000 m drill program",
+        "source": "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html"
+      }
+    ],
+    "coordinates": [
+      {
+        "country": "Canada",
+        "name": "Golden Rose Mine",
+        "lat": 46.928108333333334,
+        "lng": -80.32096666666666,
+        "precision": "Government MDI historic shaft (NAD83, approximate)",
+        "location_note": "Ontario MDI41I16NW00015 shaft, converted DMS to decimal degrees, corroborated by Inventus historical site description; not a proposed portal or survey of active workings. https://www.geologyontario.mndm.gov.on.ca/mndmfiles/mdi/data/records/MDI41I16NW00015.html ; https://www.inventusmining.com/golden-rose"
+      }
+    ]
+  }
+}
