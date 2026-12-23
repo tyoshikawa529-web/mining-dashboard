@@ -8419,6 +8419,29 @@
       "confidence": "A (exchange last quote, not settlement)",
       "priority": "P2",
       "equipment_impact": "Oil Sandsの短期採算改善材料。長期投資判断とは区別。"
+    },
+    {
+      "id": "market-20261221-iron-ore-smm-brazil-65-fob",
+      "page": "Commodity",
+      "commodity": "Iron ore",
+      "date": "2026-12-21",
+      "previous_date": "2026-12-14",
+      "publication_date": "2026-12-23",
+      "reviewed_on": "2026-12-23",
+      "indicator": "SMM Brazilian 65% iron ore FOB, weekly assessment",
+      "previous_value": 68.52,
+      "value": 65.64,
+      "unit": "USD/t",
+      "period_change_pct": -4.2,
+      "previous": "68.52 implied by published weekly decline of USD2.88/t",
+      "current": "65.64 FOB, lowest since at least October 2021; China CIF 100.30 (-2.05), freight 35.08 (+1.06). Separate series, not DCE or Canadian realized price.",
+      "source": "https://news.metal.com/newscontent/AKDFPZWZN4KJXCRTHD3ESP53EWCDPN74WLYET2A-brazil-iron-ore-price-hits-five-year-low-as-china-price-drops",
+      "source_urls": [
+        "https://news.metal.com/newscontent/AKDFPZWZN4KJXCRTHD3ESP53EWCDPN74WLYET2A-brazil-iron-ore-price-hits-five-year-low-as-china-price-drops"
+      ],
+      "confidence": "A (SMM own assessment; previous price derived from reported absolute change)",
+      "priority": "P2",
+      "equipment_impact": "高品位鉄鉱石の価格・海上運賃環境の参考。カナダ鉄鉱山の実現価格・投資計画の変更は未確認。"
     }
   ],
   "provenance": {
