@@ -1,0 +1,155 @@
+{
+  "as_of": "2026-12-23",
+  "changes": [
+    {
+      "id": "ca-20261223-ksm-substantial-start-reconfirmed",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "KSM Project",
+      "commodity": "Copper / Gold / Silver / Molybdenum",
+      "method": "Open Pit (2022 PFS)",
+      "status": "Development / permitting",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "reviewed_on": "2026-12-23",
+      "change_type": "substantially_started_reconfirmed",
+      "previous": "2024 determination quashed; EAO reconsideration; environmental certificate remained unaffected pending decision.",
+      "current": "EAO again determined substantially started; provincial environmental assessment certificate no longer subject to expiry for life of project. Construction investment exceeded $700M by July 29 2026 (issuer reports, not new CAPEX). JV discussions continue; FID not announced.",
+      "values": {
+        "construction_investment_m_gt": 700,
+        "investment_currency": "not expressly specified in release",
+        "investment_as_of": "2026-07-29",
+        "certificate_deadline": "2026-07-29"
+      },
+      "source": "https://www.seabridgegold.com/press-release/seabridge-gold-s-ksm-project-determined-to-be-substantially-started",
+      "source_urls": [
+        "https://www.seabridgegold.com/press-release/seabridge-gold-s-ksm-project-determined-to-be-substantially-started",
+        "https://www.sec.gov/Archives/edgar/data/1231346/000106299326006203/exhibit99-1.htm"
+      ],
+      "confidence": "A (primary issuer or regulator; forward plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "大型露天掘りFleet・AHS・電力設備の長期営業機会。JV・FS・FID・調達を監視。"
+    },
+    {
+      "id": "mn-20261221-ovoot-tolgoi-reserves-lom-update",
+      "country": "Mongolia",
+      "page": "Mongolia",
+      "name": "Ovoot Tolgoi Coal Mine",
+      "commodity": "Coking Coal / Thermal Coal",
+      "method": "Open Pit",
+      "status": "Operating",
+      "event_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "change_type": "reserve_resource_and_mine_plan_revision",
+      "previous": "2023-12-31 P&P reserves 82.26 Mt; M&I resources 322.60 Mt; previous mine life 14 years.",
+      "current": "NI 43-101 effective 2026-08-18: P&P 122.88 Mt (+49.4%), M&I 370.04 Mt (+14.7%, inclusive of reserves), inferred 41.30 Mt; first B-Field reserve 14.08 Mt; revised scheduled coal mining ~22 Mtpa, remaining life ~6.4 years, mining ends 2032 in plan. Actual production and capex not disclosed in release.",
+      "values": {
+        "prior_effective_date": "2023-12-31",
+        "new_effective_date": "2026-08-18",
+        "prior_reserve_mt": 82.26,
+        "reserve_mt": 122.88,
+        "proven_mt": 91.97,
+        "probable_mt": 30.91,
+        "prior_mi_mt": 322.6,
+        "mi_mt": 370.04,
+        "inferred_mt": 41.3,
+        "sunrise_reserve_mt": 54.27,
+        "sunset_reserve_mt": 54.53,
+        "b_field_reserve_mt": 14.08,
+        "b_field_mi_mt": 79.09,
+        "prior_b_field_mi_mt": 14.29,
+        "planned_coal_mining_mtpa": 22,
+        "prior_life_years": 14,
+        "remaining_life_years": 6.4,
+        "planned_end_year": 2032
+      },
+      "source": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/southgobi-announces-filing-of-updated-ni-43-101-technical-report-for-ovoot-tolgoi-1562406",
+      "source_urls": [
+        "https://www.accessnewswire.com/newsroom/en/metals-and-mining/southgobi-announces-filing-of-updated-ni-43-101-technical-report-for-ovoot-tolgoi-1562406"
+      ],
+      "confidence": "A (primary issuer or regulator; forward plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "増産に伴う短中期Fleet・部品・Rebuild需要、ただし2032年以降の残存価値・契約期間に注意。"
+    },
+    {
+      "id": "ak-20261211-ambler-mining-lease-notice",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "Arctic Project",
+      "commodity": "Copper / Zinc / Lead / Gold / Silver",
+      "method": "Open Pit (planned)",
+      "status": "Development / permitting",
+      "event_date": "2026-12-11",
+      "publication_date": "2026-12-11",
+      "reviewed_on": "2026-12-23",
+      "change_type": "mining_lease_intent_notice",
+      "previous": "Existing state mining claims; lease consolidation pending.",
+      "current": "DNR notice ADL 423013 intends to consolidate claims into approximately 1,937-acre upland mining lease; earliest issuance 30 days after Dec 11 absent conflicts (Jan 10 2027). No actual lease issuance or operating permit verified. Backfill.",
+      "values": {
+        "lease_acres_approx": 1937,
+        "earliest_issue_date": "2027-01-10"
+      },
+      "source": "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=226187",
+      "source_urls": [
+        "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=226187",
+        "https://dnr.alaska.gov/mlw/mining/large-mines/arctic/"
+      ],
+      "confidence": "A (primary issuer or regulator; forward plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "許認可リスク低減の一段階。建設・Fleet発注決定ではない。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261222-brent-ice-feb27-last",
+      "page": "Commodity",
+      "commodity": "Brent",
+      "date": "2026-12-22",
+      "previous_date": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "indicator": "ICE Brent Feb 2027 last at 14:13 GMT",
+      "previous_value": 90.61,
+      "value": 93.4,
+      "unit": "USD/bbl",
+      "day_change_pct": 3.079,
+      "previous": "Previous exchange reference / settlement",
+      "current": "ICE 93.40 +3.079%; Reuters settlement 93.90 separately.",
+      "source": "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018423",
+      "source_urls": [
+        "https://www.ice.com/products/219/Brent-Crude-Futures/data?marketId=6018423",
+        "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+      ],
+      "confidence": "A (exchange last quote, not settlement)",
+      "priority": "P2",
+      "equipment_impact": "Oil Sandsの短期採算改善材料。長期投資判断とは区別。"
+    },
+    {
+      "id": "market-20261222-wti-cme-feb27-last",
+      "page": "Commodity",
+      "commodity": "WTI",
+      "date": "2026-12-22",
+      "previous_date": "2026-12-21",
+      "reviewed_on": "2026-12-23",
+      "indicator": "CME CLG7 Feb 2027 last at 14:24:55 CT",
+      "previous_value": 81.67,
+      "value": 84.41,
+      "unit": "USD/bbl",
+      "day_change_pct": 3.35,
+      "previous": "Previous exchange reference / settlement",
+      "current": "CME 84.41 +2.74 (+3.35%); previous reference 81.67 implied; Reuters settlement 84.34 separately.",
+      "source": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/quotes?redirect=%2Fwti&videoId=6384806360112",
+      "source_urls": [
+        "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/quotes?redirect=%2Fwti&videoId=6384806360112",
+        "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+      ],
+      "confidence": "A (exchange last quote, not settlement)",
+      "priority": "P2",
+      "equipment_impact": "Oil Sandsの短期採算改善材料。長期投資判断とは区別。"
+    }
+  ],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
