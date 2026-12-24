@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -759,6 +759,20 @@
         "resource": "1985 historical estimate 2.25 Mt at 8.30 g/t Au, 600.9 koz; not current mineral resource/reserve",
         "nextstep": "Winter 2027 minimum 3,000 m drill program",
         "source": "https://www.globenewswire.com/news-release/2026/12/22/3425843/0/en/inventus-completes-acquisition-of-the-historic-high-grade-golden-rose-mine-and-provides-pardo-operations-update.html"
+      },
+      {
+        "country": "Canada",
+        "name": "Scotia Mine",
+        "commodity": "Zinc / Lead / Gypsum",
+        "method": "Open Pit",
+        "status": "Development / restart planning",
+        "owner": "EDM Resources Inc. (100% via Scotia Mine Limited)",
+        "operator": "Scotia Mine Limited (planned restart)",
+        "output": "2021 PFS: first 5 years average Zn 35M lb/year; Pb 15M lb/year; no current commercial production verified",
+        "life": "14.3 years (2021 PFS; update pending)",
+        "resource": "2021 PFS base metal ore reserves 13.66 Mt @ 2.03% Zn and 1.10% Pb; gypsum 5.18 Mt",
+        "nextstep": "2027 construction target; financing, updated studies and permit conditions; 2028 restart target",
+        "source": "https://www.newsfilecorp.com/release/330142/"
       }
     ],
     "coordinates": [
@@ -5431,6 +5445,42 @@
       "confidence": "A (primary issuer or regulator; forward plans conditional)",
       "priority": "P2",
       "equipment_impact": "許認可リスク低減の一段階。建設・Fleet発注決定ではない。"
+    },
+    {
+      "id": "ca-20261222-scotia-federal-fisheries-authorization",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Scotia Mine",
+      "commodity": "Zinc / Lead / Gypsum",
+      "method": "Open Pit",
+      "status": "Development / restart planning",
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-23",
+      "reviewed_on": "2026-12-24",
+      "change_type": "final_federal_permitting_milestone",
+      "previous": "Fisheries Act Authorization pending; application February 2026; amended provincial Industrial Approval July 2026.",
+      "current": "DFO issued FAA 22-HMAR-00548 on Dec 22, announced Dec 23; in force to March 31 2033 unless amended/cancelled. Covers southwest expansion and main pit dewatering subject to conditions. Construction planned 2027; restart targeted 2028 subject to funding, engineering, applicable permits and commissioning. 2021 PFS metrics are historical baseline, not revised.",
+      "values": {
+        "authorization_expiry": "2033-03-31",
+        "construction_target_year": 2027,
+        "restart_target_year": 2028,
+        "pfs_year": 2021,
+        "pfs_preproduction_capex_cad_m": 30.6,
+        "pfs_life_years": 14.3,
+        "pfs_reserves_mt": 13.66,
+        "pfs_throughput_tpd": 2700,
+        "pfs_zinc_output_first5_years_mlbpa": 35,
+        "pfs_lead_output_first5_years_mlbpa": 15
+      },
+      "source": "https://www.newsfilecorp.com/release/330142/",
+      "source_urls": [
+        "https://www.newsfilecorp.com/release/330142/",
+        "https://www.edmresources.com/scotiamine",
+        "https://novascotia.ca/nse/ea/gays.river.mine.expansion.asp"
+      ],
+      "confidence": "A (issuer statement; authorization original not independently retrieved; future plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "再稼働準備の土工・剥土、排水ポンプ、仮設電源、既存選鉱設備・Fleet再生と長期保守の営業候補。2021年CAPEXは最新発注額ではない。"
     }
   ],
   "market_changes": [
@@ -8442,6 +8492,98 @@
       "confidence": "A (SMM own assessment; previous price derived from reported absolute change)",
       "priority": "P2",
       "equipment_impact": "高品位鉄鉱石の価格・海上運賃環境の参考。カナダ鉄鉱山の実現価格・投資計画の変更は未確認。"
+    },
+    {
+      "id": "market-20261223-brent-ice-feb27-last-reversal",
+      "page": "Commodity",
+      "commodity": "Brent",
+      "date": "2026-12-23",
+      "previous_date": "2026-12-22",
+      "reviewed_on": "2026-12-24",
+      "indicator": "ICE Brent Feb 2027 last at 22:59 GMT",
+      "previous_value": 93.9,
+      "value": 90.3,
+      "unit": "USD/bbl",
+      "day_change_pct": -3.834,
+      "previous": "Previous settlement 93.90",
+      "current": "ICE last 90.30, down 3.834%; Reuters settlement 90.65 (-3.46%) separately.",
+      "source": "https://www.ice.com/products/219/brent-crude-futures/data?marketid=5049357",
+      "source_urls": [
+        "https://www.ice.com/products/219/brent-crude-futures/data?marketid=5049357",
+        "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+      ],
+      "confidence": "A (exchange last quote, not settlement)",
+      "priority": "P2",
+      "equipment_impact": "Oil Sands短期収益の下押し。長期設備投資変更は未確認。"
+    },
+    {
+      "id": "market-20261223-wti-cme-feb27-last-reversal",
+      "page": "Commodity",
+      "commodity": "WTI",
+      "date": "2026-12-23",
+      "previous_date": "2026-12-22",
+      "reviewed_on": "2026-12-24",
+      "indicator": "CME CLG7 Feb 2027 last at 16:31:14 CT",
+      "previous_value": 84.34,
+      "value": 81.18,
+      "unit": "USD/bbl",
+      "day_change_pct": -3.75,
+      "previous": "Previous reference 84.34",
+      "current": "CME last 81.18, down 3.16 (-3.75%); Reuters settlement 81.29 (-3.62%) separately.",
+      "source": "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/quotes?redirect=%2Fwti&videoId=6384806360112",
+      "source_urls": [
+        "https://www.cmegroup.com/markets/energy/crude-oil/light-sweet-crude/quotes?redirect=%2Fwti&videoId=6384806360112",
+        "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/"
+      ],
+      "confidence": "A (exchange last quote, not settlement)",
+      "priority": "P2",
+      "equipment_impact": "Oil Sands短期採算の下押し。既存Fleet保守需要とは区別。"
+    },
+    {
+      "id": "market-20261224-molybdenum-busan-los-bronces-supply",
+      "page": "Commodity",
+      "commodity": "Molybdenum",
+      "date": "2026-12-24",
+      "previous_date": "2026-12-18",
+      "reviewed_on": "2026-12-24",
+      "indicator": "SMM Busan in-warehouse 57% molybdenum oxide average",
+      "previous_value": 37.4,
+      "value": 38.5,
+      "unit": "USD/lb Mo",
+      "period_change_pct": 2.94,
+      "previous": "December 18 average 37.40",
+      "current": "December 24 average 38.50; highest transaction 38.90, not average. Anglo American confirms Los Bronces Chile suspension to continue 15 business days from Dec 24, adjustable subject to remedial work and regulators. SMM estimates supply loss 80–140 t Mo per month; not company production guidance. Material supply disruption exception to 3% threshold.",
+      "source": "https://news.metal.com/newscontent/4VVPWONRNGUUBPN4CPMYHZ6S3K6O2SE6RQBJIDQ-smm-analysis-10-day-halt-turns-indefinite-criminal-probe-hits-chile-minelast-straw-for-2026s-molybdenum",
+      "source_urls": [
+        "https://news.metal.com/newscontent/4VVPWONRNGUUBPN4CPMYHZ6S3K6O2SE6RQBJIDQ-smm-analysis-10-day-halt-turns-indefinite-criminal-probe-hits-chile-minelast-straw-for-2026s-molybdenum",
+        "https://www.angloamerican.com/media/press-releases/2026/24-12-2026",
+        "https://www.metal.com/molybdenum/202610140001",
+        "https://news.metal.com/newscontent/6NDDDEKERHMVHNYLCORYDX3WER64SZE4JRLHKUA-smm-analysis-the-sleeping-giant-wakes-2-gap-erased-chinas-export-window-reopens-who-sets-moly-prices-now"
+      ],
+      "confidence": "A (SMM own assessment and issuer suspension announcement; lost output estimate not official)",
+      "priority": "P2",
+      "equipment_impact": "カナダの銅・Mo副産物鉱山の収益環境にプラスの可能性。個別CAPEXは未変更。"
+    },
+    {
+      "id": "market-20261224-lithium-smm-brazil-spodumene-weekly",
+      "page": "Commodity",
+      "commodity": "Lithium",
+      "date": "2026-12-24",
+      "reviewed_on": "2026-12-24",
+      "indicator": "SMM Brazilian spodumene assessment as reported Dec 24 (weekly comparison; exact grade/terms not stated in release)",
+      "previous_value": 1130.39,
+      "value": 1205,
+      "unit": "USD/t",
+      "period_change_pct": 6.6,
+      "previous": "Prior week approximately 1130.39 implied by +6.6%; not independently observed",
+      "current": "SMM reports 1205/t (+6.6% in a week); Chinese battery-grade carbonate 93,250 CNY/t in report, distinct product. Exact spodumene grade and delivery terms not stated, do not merge with other series.",
+      "source": "https://news.metal.com/newscontent/ZKFRF6LR4RBA3UOVNGVSFI76MK4KCTQCWKGJXXQ-china-lithium-converter-margin-turns-positive-as-carbonate-rises",
+      "source_urls": [
+        "https://news.metal.com/newscontent/ZKFRF6LR4RBA3UOVNGVSFI76MK4KCTQCWKGJXXQ-china-lithium-converter-margin-turns-positive-as-carbonate-rises"
+      ],
+      "confidence": "A (SMM own assessment, prior derived from rounded percent, grade/terms unspecified)",
+      "priority": "P2",
+      "equipment_impact": "硬岩Lithium鉱山の採算参考。精鉱価格と炭酸リチウム価格の乖離、持続性を監視。"
     }
   ],
   "provenance": {
