@@ -5560,6 +5560,44 @@
       "confidence": "A (issuer statement regarding council approval; future plans conditional)",
       "priority": "P1",
       "equipment_impact": "大型露天掘りFleet・AHS・部品・Rebuildの中長期営業機会。実際の増産時期、剥土比、Contractor構成、調達計画を確認。"
+    },
+    {
+      "id": "mn-20261225-ett-2027-infrastructure-sales-update",
+      "country": "Mongolia",
+      "page": "Mongolia",
+      "name": "Tavan Tolgoi (ETT)",
+      "commodity": "Coking Coal / Thermal Coal",
+      "method": "Open Pit",
+      "status": "Operating / expansion planning",
+      "event_date": "2026-12-25",
+      "publication_date": "2026-12-25",
+      "reviewed_on": "2026-12-25",
+      "change_type": "annual_operating_and_infrastructure_plan",
+      "previous": "2025 production 30.2 Mt, sales 27.6 Mt; 2026 target production 35 Mt, sales 33 Mt (government rounded).",
+      "current": "Government year-end update: Jan–Nov 2026 sales 31.2 Mt (+31.5% YoY), sales proceeds USD2.33B, ETT exports 30 Mt; 2027 target to commission 50 MW renewables project, Borteeg and wash plant railway branches, and Zagiin water supply expansion. Renewable/BESS/backup concept; battery capacity not disclosed. Borteeg road, bridge, customs, electricity and railway design/construction planned. Historical 12.6 km conveyor/crusher/loading system commissioned Feb 9, replacing coal road haulage to plant. No 2027 coal production guidance or mine CAPEX disclosed.",
+      "values": {
+        "sales_2026_jan_nov_mt": 31.2,
+        "sales_yoy_pct": 31.5,
+        "sales_proceeds_usd_b": 2.33,
+        "exports_2026_jan_nov_mt": 30,
+        "production_target_2026_mt": 35,
+        "sales_target_2026_mt": 33,
+        "renewable_target_mw": 50,
+        "renewable_target_year": 2027,
+        "rail_branch_target_year": 2027,
+        "water_capacity_before_lps": 107.4,
+        "water_capacity_target_lps": 130.35,
+        "water_pipeline_km": 25.5,
+        "water_wells": 6,
+        "conveyor_km": 12.6
+      },
+      "source": "https://www.mongolia.gov.mn/news/view/27962",
+      "source_urls": [
+        "https://www.mongolia.gov.mn/news/view/27962"
+      ],
+      "confidence": "A (government primary; 2027 targets conditional)",
+      "priority": "P1",
+      "equipment_impact": "Power Solutions・BESS・仮設電源、道路土工、ポンプ、選炭設備・コンベヤ保守の需要。輸送トラックから鉄道・コンベヤへの転換リスクも考慮。"
     }
   ],
   "market_changes": [
