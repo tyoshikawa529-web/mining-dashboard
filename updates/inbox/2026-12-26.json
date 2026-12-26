@@ -1,0 +1,283 @@
+{
+  "as_of": "2026-12-26",
+  "changes": [
+    {
+      "id": "ca-20261223-eagle-gold-boroo-close",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Eagle Gold (Dublin Gulch)",
+      "commodity": "Gold",
+      "method": "Open pit",
+      "status": "Suspended / remediation",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "reviewed_on": "2026-12-26",
+      "change_type": "ownership_acquisition_completed",
+      "previous": "Victoria Gold under PwC receivership; sale court-approved Dec 2, closing pending.",
+      "current": "Boroo completed acquisition via Gatsuurt, sole shareholder of Victoria. Assumed site operation, remediation and water management; no commercial restart. Reaffirmed CAD 800m 2027–29 remediation, stabilization, water treatment and phased restart, >CAD 1.5bn overall including up to CAD 140m consideration and >CAD 600m follow-on. Commercial production conditional on FNNND citizens' consent via CCBA ratification and permits. Mar-Tungsten deposit also acquired; historical estimates not current.",
+      "values": {
+        "consideration_max_cad_m": 140,
+        "initial_capital_2027_2029_cad_m_approx": 800,
+        "total_commitment_cad_m_over": 1500,
+        "follow_on_cad_m_over": 600,
+        "ccba_development_fund_commitment_cad_m": 50
+      },
+      "source": "https://boroomc.com.sg/news/boroo-closes-acquisition-of-victoria-gold-corp/",
+      "source_urls": [
+        "https://boroomc.com.sg/news/boroo-closes-acquisition-of-victoria-gold-corp/",
+        "https://yukon.ca/en/news/court-approves-sale-eagle-gold-mine",
+        "https://yukon.ca/en/news/agreement-reached-sale-eagle-gold-mine"
+      ],
+      "confidence": "A (issuer or government primary; future plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "直近は環境修復、土工、排水、仮設電源、既存Fleet再生。商業再開前提の大型Fleet発注は未確定。"
+    },
+    {
+      "id": "ca-20261223-brewery-creek-boroo-close",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Brewery Creek",
+      "commodity": "Gold",
+      "method": "Open pit",
+      "status": "Past-producing / redevelopment review",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "reviewed_on": "2026-12-26",
+      "change_type": "ownership_acquisition_completed",
+      "previous": "Victoria Gold subsidiary Golden Predator Mining Corp.; past-producing mine.",
+      "current": "Indirect ownership transferred to Boroo through Victoria acquisition. Longer-term review, no restart or new CAPEX. Issuer reports historical 2020 M&I 1.14Moz at 1.03 g/t, inferred 1.02Moz at 0.88 g/t, not verified as current by Boroo.",
+      "values": {
+        "historical_mi_au_moz": 1.14,
+        "historical_inferred_au_moz": 1.02,
+        "historical_resource_year": 2020
+      },
+      "source": "https://boroomc.com.sg/news/boroo-closes-acquisition-of-victoria-gold-corp/",
+      "source_urls": [
+        "https://boroomc.com.sg/news/boroo-closes-acquisition-of-victoria-gold-corp/",
+        "https://yukon.ca/en/science-and-natural-resources/mining/brewery-creek-mine-licensing-documents"
+      ],
+      "confidence": "A (issuer or government primary; future plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "休閉山の再評価。現地調査・Rentalが先行し、Fleet需要は新FS・許認可次第。"
+    },
+    {
+      "id": "ca-20261222-eskay-creek-infrastructure-lease",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Eskay Creek",
+      "commodity": "Gold / Silver",
+      "method": "Open pit",
+      "status": "Construction",
+      "event_date": "2026-12-22",
+      "publication_date": "2026-12-22",
+      "reviewed_on": "2026-12-26",
+      "change_type": "infrastructure_sale_leaseback_completed",
+      "previous": "Planned US$94m infrastructure financing.",
+      "current": "Closed US$125m sale-leaseback with Eldridge, covering parts of camp, power system and water treatment assets. Four-month interest-only period then 72-month amortization from May 2027. Project >85% complete as of Nov 30, 100% procurement costs committed, initial production Q2 2027 target. No mine ownership change or mobile fleet contract disclosed.",
+      "values": {
+        "original_facility_usd_m_approx": 94,
+        "closed_facility_usd_m": 125,
+        "amortization_months": 72,
+        "construction_progress_pct_over": 85,
+        "progress_date": "2026-11-30",
+        "procurement_committed_pct": 100,
+        "first_production_target": "2027-Q2"
+      },
+      "source": "https://www.globenewswire.com/news-release/2026/12/22/3425833/0/en/skeena-gold-silver-completes-planned-infrastructure-lease-arrangement-for-eskay-creek.html",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2026/12/22/3425833/0/en/skeena-gold-silver-completes-planned-infrastructure-lease-arrangement-for-eskay-creek.html"
+      ],
+      "confidence": "A (issuer or government primary; future plans conditional)",
+      "priority": "P1",
+      "equipment_impact": "資金調達リスク低減。機器の新規発注より操業移行後の部品、電力・水処理保守に重点。"
+    },
+    {
+      "id": "ca-20261223-spanish-mountain-royalty-second-tranche",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Spanish Mountain Gold Project",
+      "commodity": "Gold",
+      "method": "Open pit (planned)",
+      "status": "Development / FS",
+      "event_date": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "reviewed_on": "2026-12-26",
+      "change_type": "feasibility_drilling_and_funding_milestone",
+      "previous": "First US$22.5m royalty instalment received May 1; second conditional on 60km drilling.",
+      "current": "60km feasibility drilling completed; US$12.5m second instalment received. US$35m cumulative, US$20m remaining conditional. FS H1 2028, construction decision 2028 target unchanged. Separate Dec 16 BC Hydro energy manager support enables early electrification assessment; no equipment orders.",
+      "values": {
+        "drilling_m": 60000,
+        "second_instalment_usd_m": 12.5,
+        "cumulative_instalments_usd_m": 35,
+        "remaining_conditional_usd_m": 20,
+        "fs_target": "2028-H1"
+      },
+      "source": "https://spanishmountaingold.com/news/2026/spanish-mountain-gold-completes-60-km-of-drilling-and-announces-receipt-of-us-12.5-million-second-instalment-from-wheaton/",
+      "source_urls": [
+        "https://spanishmountaingold.com/news/2026/spanish-mountain-gold-completes-60-km-of-drilling-and-announces-receipt-of-us-12.5-million-second-instalment-from-wheaton/",
+        "https://spanishmountaingold.com/news/2026/spanish-mountain-gold-to-advance-energy-efficiency-and-electrification-through-bc-hydros-energy-manager-program/"
+      ],
+      "confidence": "A (issuer or government primary; future plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "FS段階から電動建機・充電・配電の仕様検討。商業Fleet調達はFID以降。"
+    },
+    {
+      "id": "ca-20261221-mactung-dpa-additional-funding",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Mactung Tungsten Project",
+      "commodity": "Tungsten",
+      "method": "Development / method to be confirmed",
+      "status": "Development / pre-FID",
+      "event_date": "2026-12-21",
+      "publication_date": "2026-12-21",
+      "reviewed_on": "2026-12-26",
+      "change_type": "additional_government_development_funding",
+      "previous": "US$15.8m DPA funding announced Dec 2024; separate CAD14m conditional NRCan funding previously reported.",
+      "current": "Additional up to US$13.7m DPA Title III, total up to US$29.5m. Hydrogeology, geotechnical and engineering work, not construction funding or FID.",
+      "values": {
+        "additional_dpa_usd_m_max": 13.7,
+        "total_dpa_usd_m_max": 29.5
+      },
+      "source": "https://www.newswire.ca/news-releases/u-s-department-of-war-provides-additional-us-13-7-million-in-defense-production-act-title-iii-funding-to-advance-fireweed-s-mactung-tungsten-project-893943130.html",
+      "source_urls": [
+        "https://www.newswire.ca/news-releases/u-s-department-of-war-provides-additional-us-13-7-million-in-defense-production-act-title-iii-funding-to-advance-fireweed-s-mactung-tungsten-project-893943130.html"
+      ],
+      "confidence": "A (issuer or government primary; future plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "調査・設計・将来Fleetの開発リスク低減。短期は調査用機器。"
+    },
+    {
+      "id": "mn-20260704-baganuur-pyrolysis-backfill",
+      "country": "Mongolia",
+      "page": "Mongolia",
+      "name": "Baganuur",
+      "commodity": "Thermal Coal",
+      "method": "Open pit",
+      "status": "Operating / downstream expansion planning",
+      "event_date": "2026-07-04",
+      "publication_date": "2026-07-04",
+      "reviewed_on": "2026-12-26",
+      "change_type": "downstream_processing_and_power_plan_backfill",
+      "previous": "Existing domestic thermal coal supply; downstream project details not in prior change log.",
+      "current": "Government July 4 announced US$134m pyrolysis plant project linked to Baganuur: 1.8Mt/yr coal feed, 600kt/yr semi-coke, 40MW power (26MW grid), completion Q1 2028 and product supply Q2 2028 target. Company PPP invitation confirms capacities; contractor award and current construction progress not verified. November 5 owner holding company draft 2027 coal output 4.9Mt. Historical backfill, not Dec approval.",
+      "values": {
+        "project_investment_usd_m": 134,
+        "coal_feed_mtpa": 1.8,
+        "semi_coke_ktpa": 600,
+        "power_mw": 40,
+        "grid_export_mw": 26,
+        "completion_target": "2028-Q1",
+        "product_supply_target": "2028-Q2",
+        "draft_2027_coal_output_mt": 4.9
+      },
+      "source": "https://www.mongolia.gov.mn/news/view/27695",
+      "source_urls": [
+        "https://www.mongolia.gov.mn/news/view/27695",
+        "https://chinggiskhaanswf.mn/en/news/422"
+      ],
+      "confidence": "A (issuer or government primary; future plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "選炭・搬送・発電・ポンプ・Motor・保守の商機。採炭増量や機械発注と同義ではない。"
+    },
+    {
+      "id": "fi-20261208-kevitsa-2027-guidance-backfill",
+      "country": "Finland",
+      "page": "Finland",
+      "name": "Kevitsa",
+      "commodity": "Copper / Nickel",
+      "method": "Open pit",
+      "status": "Operating",
+      "event_date": "2026-12-08",
+      "publication_date": "2026-12-08",
+      "reviewed_on": "2026-12-26",
+      "change_type": "annual_grade_and_throughput_guidance",
+      "previous": "2026 guidance Cu 0.24%, Ni(S) 0.17%, 10Mt milled.",
+      "current": "2027 guidance Cu 0.27%, Ni(S) 0.18%, milled 10Mt; higher grades with unchanged throughput. No mine-specific capex change. Backfill. Group sustaining capex SEK7.5bn (not Kevitsa allocation).",
+      "values": {
+        "cu_grade_2026_pct": 0.24,
+        "cu_grade_2027_pct": 0.27,
+        "ni_s_grade_2026_pct": 0.17,
+        "ni_s_grade_2027_pct": 0.18,
+        "milled_2026_mt": 10,
+        "milled_2027_mt": 10,
+        "group_mine_sustaining_2027_sek_bn": 7.5
+      },
+      "source": "https://investors.boliden.com/en/press/boliden-guidance-2027-2503386",
+      "source_urls": [
+        "https://investors.boliden.com/en/press/boliden-guidance-2027-2503386",
+        "https://investors.boliden.com/en/press/boliden-guidance-2411237"
+      ],
+      "confidence": "A (issuer or government primary; future plans conditional)",
+      "priority": "P2",
+      "equipment_impact": "品位改善で採算支援、処理量は横ばい。既存Fleet保守を優先し増車は別途検証。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261225-copper-smm-shanghai-spot-premium",
+      "page": "Commodity",
+      "commodity": "Copper",
+      "date": "2026-12-25",
+      "previous_date": "2026-12-24",
+      "reviewed_on": "2026-12-26",
+      "indicator": "SMM #1 Shanghai spot copper cathode premium over SHFE CU2701",
+      "previous_value": 3850,
+      "value": 4150,
+      "unit": "CNY/metric tonne premium",
+      "period_change_pct": 7.79,
+      "previous": "Previous assessment 3850 derived from published +300.",
+      "current": "Average premium 4150, range 4000–4300; +300 CNY/t. SMM social stocks in major China regions below 50kt on Dec 24, down 25kt week on week. Premium, not outright copper price. Year-end demand also weak.",
+      "source": "https://news.metal.com/newscontent/KIF3YRVLTLPLAAS6MZHXSNT3KFLVPHU7TCDMW5A-year-end-available-supplies-continue-to-tighten-shanghai-spot-copper-premiums-surpass-4000-yuanmt-smm-shanghai-spot-copper",
+      "source_urls": [
+        "https://news.metal.com/newscontent/KIF3YRVLTLPLAAS6MZHXSNT3KFLVPHU7TCDMW5A-year-end-available-supplies-continue-to-tighten-shanghai-spot-copper-premiums-surpass-4000-yuanmt-smm-shanghai-spot-copper",
+        "https://news.metal.com/newscontent/YHYTFPNT4AWZ2ZWGKSEBERXCUYGD32KW5FOWCVI-chinas-low-inventory-supports-copper-prices-rate-hike-expectations-limit-rise-smm-macro-weekly-review"
+      ],
+      "confidence": "A (SMM own assessments; previous premium derived)",
+      "priority": "P2",
+      "equipment_impact": "銅供給逼迫の参考、対象銅鉱山の投資変更は未確認。"
+    }
+  ],
+  "map_updates": {
+    "mines": [
+      {
+        "country": "Canada",
+        "name": "Eagle Gold (Dublin Gulch)",
+        "commodity": "Gold",
+        "method": "Open pit",
+        "status": "Suspended / remediation",
+        "owner": "Victoria Gold Corp. (Boroo Pte. Ltd. via Gatsuurt Mining Inc.)",
+        "operator": "Victoria / Boroo (site remediation; no commercial operation)",
+        "output": "No current commercial production",
+        "life": "Restart mine life not established",
+        "resource": "2023 historical P&P 124Mt @0.65 g/t Au (2.58Moz); M&I 245Mt @0.59 g/t Au (4.67Moz) inclusive; Boroo not treating as current",
+        "nextstep": "Remediation, water management, geotechnical stabilization, CCBA consent and permits before commercial restart",
+        "source": "https://boroomc.com.sg/news/boroo-closes-acquisition-of-victoria-gold-corp/"
+      },
+      {
+        "country": "Canada",
+        "name": "Brewery Creek",
+        "commodity": "Gold",
+        "method": "Open pit",
+        "status": "Past-producing / redevelopment review",
+        "owner": "Golden Predator Mining Corp. (Victoria Gold / Boroo)",
+        "operator": "No current commercial operator verified",
+        "output": "No current production verified",
+        "life": "Not established",
+        "resource": "Historical 2020 M&I 1.14Moz Au @1.03 g/t; inferred 1.02Moz @0.88 g/t; not verified current",
+        "nextstep": "Long-term review; no restart decision",
+        "source": "https://boroomc.com.sg/news/boroo-closes-acquisition-of-victoria-gold-corp/"
+      }
+    ],
+    "coordinates": [
+      {
+        "country": "Canada",
+        "name": "Eagle Gold (Dublin Gulch)",
+        "lat": 64.02545,
+        "lng": -135.8343,
+        "precision": "verified facility reference NAD83; project-scale approx 100m, not pit survey",
+        "location_note": "2023 federal NPRI facility reference NAD83, cross-check 2023 NI 43-101 project centre 64.025,-135.825 (different reference points ~0.46km apart); intentionally corrects clearly inaccurate baseline 63,-139.1. Not a pit or current works survey. https://pollution-waste.canada.ca/sradapi/v2/npri/Details/ReportPdf?language=4105&npriId=32238&reportYear=2023 ; https://ygsftp.gov.yk.ca/ygsftp/publications/43-101s/Eagle/202304103522584Victoria_TR.pdf"
+      }
+    ]
+  }
+}
