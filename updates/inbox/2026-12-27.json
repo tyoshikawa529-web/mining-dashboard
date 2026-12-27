@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-27",
+  "changes": [
+    {
+      "id": "ak-20260831-red-dog-mle-fast41-timetable-backfill",
+      "country": "Alaska",
+      "page": "Alaska",
+      "name": "Red Dog",
+      "commodity": "Zinc / Lead / Silver / Germanium",
+      "method": "Open pit (existing); proposed underground extension",
+      "status": "Operating / development permitting",
+      "event_date": "2026-08-31",
+      "publication_date": "2026-08-31",
+      "reviewed_on": "2026-12-27",
+      "change_type": "mine_life_extension_permitting_timetable_backfill",
+      "previous": "Baseline records MLE PFS and FAST-41 permitting but no specific federal review completion date.",
+      "current": "US federal FAST-41 dashboard, project posted Aug 31 2026, currently estimates environmental review and permitting completion Jan 9 2029; 0 of 5 processes completed, in progress. Proposed Aktigiruq and Anarraaq underground long-hole stoping with existing infrastructure. Historical timetable backfill, not a newly issued permit or verified schedule revision. No FID or fleet award.",
+      "values": {
+        "federal_project_posting_date": "2026-08-31",
+        "estimated_federal_review_completion": "2029-01-09",
+        "completed_processes": 0,
+        "total_processes": 5,
+        "existing_mine_life_approx_year": 2032
+      },
+      "source": "https://www.permits.performance.gov/permitting-project/fast-41-covered-projects/red-dog-mine-life-extension-project",
+      "source_urls": [
+        "https://www.permits.performance.gov/permitting-project/fast-41-covered-projects/red-dog-mine-life-extension-project"
+      ],
+      "confidence": "A (federal permitting dashboard; schedule estimate, subject to change)",
+      "priority": "P2",
+      "equipment_impact": "露天掘りから地下採掘への将来的な需要シフト。LHD、地下Truck、換気・排水・電力、固定設備保守を対象にPFS・許認可進捗を監視。2029年は許認可審査完了見込みで操業開始ではない。"
+    }
+  ],
+  "market_changes": [
+    {
+      "id": "market-20261217-potash-icl-china-2027-annual-contract",
+      "page": "Commodity",
+      "commodity": "Potash",
+      "date": "2026-12-17",
+      "reviewed_on": "2026-12-27",
+      "indicator": "ICL annual China potash supply contract price, 2027 delivery, CIFFO",
+      "previous_value": 348,
+      "value": 355,
+      "unit": "USD/metric tonne",
+      "period_change_pct": 2.01,
+      "previous": "2026 delivery contracts announced December 2025: 750,000 t at USD348/t, additional mutual option 330,000 t.",
+      "current": "2027 delivery contracts announced Dec 17 2026: 785,000 t at USD355/t CIFFO, additional mutual option 330,000 t. Price +2.01%, base volume +4.67%. Company says aligned with recent China contract settlements. Historical backfill; annual negotiated contract benchmark, not daily spot or Canada mine realized price. Delivery remains subject to contract conditions.",
+      "values": {
+        "delivery_year_old": 2026,
+        "delivery_year_new": 2027,
+        "base_volume_old_t": 750000,
+        "base_volume_new_t": 785000,
+        "mutual_option_t": 330000
+      },
+      "source": "https://mayafiles.tase.co.il/rpdf/1789001-1790000/P1789415-00.pdf",
+      "source_urls": [
+        "https://mayafiles.tase.co.il/rpdf/1789001-1790000/P1789415-00.pdf",
+        "https://investors.icl-group.com/reports-news-and-events/press-releases/press-release-details/2026/ICL-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+        "https://www.sec.gov/Archives/edgar/data/941221/000117891326000817/zk2634483.htm"
+      ],
+      "confidence": "A (issuer exchange filing and issuer results; contract terms, not delivery guarantee)",
+      "priority": "P2",
+      "equipment_impact": "SaskatchewanのPotash既存鉱山・Jansen等の採算評価に使う国際長期契約の参考指標。個別鉱山のCAPEX・調達計画変更は未確認。"
+    }
+  ],
+  "map_updates": {
+    "mines": [],
+    "coordinates": []
+  }
+}
