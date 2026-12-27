@@ -8,7 +8,12 @@ countries={"Canada","Mongolia","Finland","Alaska"}
 def read(p): return json.loads(p.read_text(encoding="utf-8"))
 def valid(d):
  if not isinstance(d,dict): raise ValueError("JSON object required")
- if d.get("as_of"): datetime.date.fromisoformat(d["as_of"][:10])
+ if not isinstance(d.get("as_of"),str) or datetime.date.fromisoformat(d["as_of"])>datetime.datetime.now(datetime.timezone.utc).date():raise ValueError("Require an ISO as_of, no future dates")
+ for group in ("market_changes","changes"):
+  if not isinstance(d.get(group,[]),list):raise ValueError("Expected list "+group)
+  ids=[x["id"] for x in d.get(group,[]) if x.get("id")]
+  if len(ids)!=len(set(ids)):raise ValueError("Duplicate ID in "+group)
+ if not isinstance(d.get("map_updates",{}),dict):raise ValueError("Invalid map updates")
  for x in d.get("map_updates",{}).get("mines",[]):
   if x.get("country") not in countries or not x.get("name") or not str(x.get("source","")).startswith("https://"): raise ValueError("Mine requires country/name/HTTPS source")
  for x in d.get("map_updates",{}).get("coordinates",[]):
@@ -21,6 +26,8 @@ def valid(d):
   if not any(str(s).startswith("https://") for s in sources if s): raise ValueError("Market source HTTPS required")
  for x in d.get("changes",[]):
   if not (x.get("name") or x.get("project")): raise ValueError("Missing mine name or project")
+  if not re.match(r"^(?:Canada|Mongolia|Finland|Alaska)(?:$| \()|^USA \(Alaska\)$",x.get("country","")):raise ValueError("Unknown region")
+  if not any(str(url).startswith("https://") for url in [x.get("source")]+x.get("sources",[])+x.get("source_urls",[])):raise ValueError("Mine event HTTPS source required")
 def unique(a,b,key):
  out={str(key(x)):x for x in a}
  for x in b:out[str(key(x))]=x
@@ -42,7 +49,12 @@ def main():
  valid(data)
  base.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  archive.mkdir(parents=True,exist_ok=True)
- for p in pending:p.rename(archive/p.name)
+ for p in pending:
+  dst=archive/p.name
+  if dst.exists():
+   import hashlib
+   dst=archive/(p.stem+"-"+hashlib.sha256(p.read_bytes()).hexdigest()[:12]+".json")
+  p.rename(dst)
  print("Merged",len(pending),"reviewed files")
 if __name__=="__main__":
  try:main()

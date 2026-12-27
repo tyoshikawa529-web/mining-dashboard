@@ -1,0 +1,1086 @@
+{
+  "Brent": [
+    {
+      "commodity": "Brent",
+      "date": "2026-09-18",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 119.66
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-09-21",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 116.15
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-09-22",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 114.89
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-09-23",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 117.45
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-09-24",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 120.92
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-09-25",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 116.01
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-09-28",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 119.97
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-09-29",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 113.96
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-09-30",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 115.91
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-01",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 114.82
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-02",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 135.51
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-05",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 125.51
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-06",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 125.44
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-07",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 126.0
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-08",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 130.18
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-09",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 130.03
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-12",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 129.95
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-13",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 125.78
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-14",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 126.55
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-15",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 126.35
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-16",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 119.33
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-19",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 118.82
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-20",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 115.22
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-21",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 117.37
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-22",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 125.39
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-23",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 128.3
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-26",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 128.12
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-27",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 123.1
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-28",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 119.2
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-29",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 115.28
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-10-30",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 120.15
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-02",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 107.39
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-03",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 107.03
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-04",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 91.84
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-05",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 97.96
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-06",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 97.83
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-09",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 91.03
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-10",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 90.16
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-11",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 92.14
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-12",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 95.42
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-13",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 95.17
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-16",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 92.9
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-17",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 92.94
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-18",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 92.88
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-19",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 95.17
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-20",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 92.76
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-23",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 91.2
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-24",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 91.8
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-25",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 96.11
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-26",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 98.14
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-27",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 99.91
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-11-30",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 99.13
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-01",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 98.28
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-02",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 101.81
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-03",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 99.52
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-04",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 96.89
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-07",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 95.19
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-08",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 101.36
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-09",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 95.7
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-10",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 90.83
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-11",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 84.37
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-14",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 84.28
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-15",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 83.33
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-16",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 85.39
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-17",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 92.59
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-18",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 90.39
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-21",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 92.01
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-22",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 93.05
+    }
+  ],
+  "WTI": [
+    {
+      "commodity": "WTI",
+      "date": "2026-09-18",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 101.44
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-09-21",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 96.97
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-09-22",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 96.41
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-09-23",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 93.38
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-09-24",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 95.88
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-09-25",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 85.23
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-09-28",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 99.37
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-09-29",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 96.16
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-09-30",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 97.18
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-01",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 99.77
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-02",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 97.89
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-05",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 96.13
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-06",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 96.24
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-07",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 95.02
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-08",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 98.26
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-09",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 98.73
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-12",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 94.99
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-13",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 95.39
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-14",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 96.34
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-15",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 104.71
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-16",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 108.21
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-19",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 110.01
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-20",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 107.89
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-21",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 103.95
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-22",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 104.27
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-23",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 109.72
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-26",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 105.25
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-27",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 103.37
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-28",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 106.25
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-29",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 105.51
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-10-30",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 107.56
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-02",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 100.06
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-03",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 99.64
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-04",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 91.73
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-05",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 94.05
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-06",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 94.37
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-09",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 90.4
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-10",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 89.62
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-11",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 89.62
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-12",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 92.3
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-13",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 91.96
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-16",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 89.24
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-17",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 89.53
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-18",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 86.81
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-19",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 86.78
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-20",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 87.59
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-23",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 81.42
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-24",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 82.24
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-25",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 84.02
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-27",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 83.44
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-11-30",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 82.77
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-01",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 86.72
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-02",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 87.39
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-03",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 84.71
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-04",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 85.15
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-07",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 83.58
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-08",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 84.21
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-09",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 83.93
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-10",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 83.75
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-11",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 79.0
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-14",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 79.19
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-15",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 77.73
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-16",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 80.1
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-17",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 83.67
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-18",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 83.67
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-21",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 84.47
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-22",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 86.64
+    }
+  ]
+}
