@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -5874,6 +5874,47 @@
       "confidence": "A (federal permitting dashboard; schedule estimate, subject to change)",
       "priority": "P2",
       "equipment_impact": "露天掘りから地下採掘への将来的な需要シフト。LHD、地下Truck、換気・排水・電力、固定設備保守を対象にPFS・許認可進捗を監視。2029年は許認可審査完了見込みで操業開始ではない。"
+    },
+    {
+      "id": "mn-20261130-zuun-mod-pea-filing-backfill",
+      "country": "Mongolia",
+      "page": "Mongolia",
+      "name": "Zuun Mod",
+      "commodity": "Molybdenum / Copper",
+      "method": "Proposed open pit",
+      "status": "PEA / development study",
+      "event_date": "2026-11-30",
+      "publication_date": "2026-11-30",
+      "reviewed_on": "2026-12-28",
+      "change_type": "pea_and_conceptual_mining_fleet_backfill",
+      "previous": "Baseline screening lead: resource study, no throughput, CAPEX, mine life or fleet figures.",
+      "current": "NI 43-101 PEA filed Nov 30 (effective Oct 1; results announced Oct 14). 25 Mtpa plant feed; 34-year mine life; 834.2 Mt feed; 1.3:1 waste/feed; recovered Mo 305 kt and Cu 430 kt; initial CAPEX US$686.8m, sustaining US$462.6m, closure US$86.5m. Contractor-financed/owned/maintained fleet assumed, conceptual peak 63 units in years 7–13 including 33 ultra-class trucks, 3 face shovels, 2 rehandle loaders and 8 drills. 74% of scheduled plant feed derived from inferred resources. No FID, contractor tender or equipment order. Historical backfill, not newly announced today.",
+      "values": {
+        "pea_effective_date": "2026-10-01",
+        "throughput_mtpa": 25,
+        "mine_life_years": 34,
+        "plant_feed_mt": 834.2,
+        "strip_ratio": 1.3,
+        "recovered_mo_kt": 305,
+        "recovered_cu_kt": 430,
+        "initial_capex_usd_m": 686.8,
+        "sustaining_capex_usd_m": 462.6,
+        "closure_usd_m": 86.5,
+        "peak_fleet_units": 63,
+        "ultra_class_trucks": 33,
+        "face_shovels": 3,
+        "rehandle_loaders": 2,
+        "drills": 8,
+        "inferred_plant_feed_pct": 74
+      },
+      "source": "https://erdene.com/erdene-files-preliminary-economic-assessment-for-zuun-mod-molybdenum-copper-project/",
+      "source_urls": [
+        "https://erdene.com/erdene-files-preliminary-economic-assessment-for-zuun-mod-molybdenum-copper-project/",
+        "https://erdene.com/erdene-announces-preliminary-economic-assessment-results-for-zuun-mod-molybdenum-copper-project/"
+      ],
+      "confidence": "A (issuer PEA disclosure; conceptual scenario with inferred resources, no demonstrated economic viability)",
+      "priority": "P1",
+      "equipment_impact": "大型Truck・Shovel・Drillの潜在需要と長期保守。Contract mining前提のため、受注先は採掘請負企業となる可能性。実際の調達・FIDは未確定。"
     }
   ],
   "market_changes": [
@@ -9054,6 +9095,126 @@
       "confidence": "A (issuer exchange filing and issuer results; contract terms, not delivery guarantee)",
       "priority": "P2",
       "equipment_impact": "SaskatchewanのPotash既存鉱山・Jansen等の採算評価に使う国際長期契約の参考指標。個別鉱山のCAPEX・調達計画変更は未確認。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-28",
+      "priority": "P2",
+      "id": "market-20261222-worldsteel-nov-crude-steel-demand-indicator",
+      "commodity": "Iron ore; Coking coal",
+      "date": "2026-11-30",
+      "publication_date": "2026-12-22",
+      "indicator": "worldsteel monthly crude steel production (demand proxy, not commodity price)",
+      "value": 137.6,
+      "unit": "Mt",
+      "current": "November 2026 70-country crude steel output 137.6 Mt, -2.4% YoY; China 67.9 Mt (-2.9%); India 14.4 Mt (+5.0%); North America 9.3 Mt (+5.7%); Jan-Nov global -1.0%, China -3.1%, India +5.3%. Release Dec 22. Steel output is a demand proxy, not ore or coal consumption.",
+      "values": {
+        "global_yoy_pct": -2.4,
+        "china_mt": 67.9,
+        "china_yoy_pct": -2.9,
+        "india_mt": 14.4,
+        "india_yoy_pct": 5,
+        "north_america_mt": 9.3,
+        "north_america_yoy_pct": 5.7
+      },
+      "source": "https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/",
+      "confidence": "A (worldsteel official monthly release)",
+      "equipment_impact": "中国向け鉄鉱石・原料炭の短期需要は慎重。インドの増産は地域分散の可能性。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-28",
+      "priority": "P2",
+      "id": "market-20261222-acea-eu-bev-registration-share",
+      "commodity": "Lithium; Graphite; Nickel; Cobalt; Copper",
+      "date": "2026-11-30",
+      "publication_date": "2026-12-22",
+      "indicator": "EU BEV registrations share Jan-Nov 2026 (demand indicator, not price)",
+      "value": 24.2,
+      "previous_value": 16.9,
+      "unit": "% of new EU passenger car registrations",
+      "current": "Jan-Nov 2026 BEV 2,516,499 registrations, 24.2% share vs 16.9% Jan-Nov 2025; PHEV 1,065,641 registrations, share 10.2% vs 9.3%. Jan-Oct 2026 BEV share 23.4%. No battery chemistry or installed GWh inferred.",
+      "values": {
+        "bev_units": 2516499,
+        "bev_share_2025_pct": 16.9,
+        "bev_share_jan_oct_2026_pct": 23.4,
+        "phev_units": 1065641,
+        "phev_share_pct": 10.2
+      },
+      "source": "https://www.acea.auto/pc-registrations/new-car-registrations-5-6-in-november-2026-yearto-date-battery-electric-24-2-market-share/",
+      "source_urls": [
+        "https://www.acea.auto/pc-registrations/new-car-registrations-5-6-in-november-2026-yearto-date-battery-electric-24-2-market-share/",
+        "https://www.acea.auto/pc-registrations/new-car-registrations-5-4-in-october-2026-year-to-date-battery-electric-23-4-market-share/"
+      ],
+      "confidence": "A (ACEA registrations)",
+      "equipment_impact": "電池材料・銅の中期需要の下支え。LFP/NMC構成、供給能力、個別鉱山のCAPEXは別途確認。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-28",
+      "priority": "P2",
+      "id": "market-20261228-lithium-rock-tech-red-rock-converter-dfs",
+      "commodity": "Lithium",
+      "date": "2026-12-28",
+      "indicator": "Red Rock converter planned lithium sulfate monohydrate production capacity (supply project; not spot price)",
+      "value": 33800,
+      "unit": "tonnes/year lithium sulfate monohydrate",
+      "previous": "Oct 7 preliminary DFS: approx 30,000 tpa lithium salts; CAD596m estimate.",
+      "current": "Dec 28 final DFS: 33,800 tpa lithium sulfate monohydrate and 4,400 tpa mixed lithium salt byproduct; total CAD626m incl CAD30m contingency (CAD596m before contingency); CAD2716/t operating cost excluding spodumene; 92% design recovery. Construction target H2 2027, 24-month build, financing/FID/permits pending. Intended Canadian spodumene feed includes Georgia Lake. Product basis differs from preliminary generic lithium salts and no direct growth percentage is inferred.",
+      "values": {
+        "capex_cad_m": 626,
+        "capex_pre_contingency_cad_m": 596,
+        "contingency_cad_m": 30,
+        "operating_cost_cad_per_t_ex_feed": 2716,
+        "byproduct_tpa": 4400,
+        "recovery_pct": 92,
+        "construction_target": "2027-H2",
+        "build_months": 24
+      },
+      "source": "https://www.newswire.ca/news-releases/rock-tech-lithium-finalized-ontario-s-first-lithium-converter-dfs-cad-596-million-confirmed-to-build-under-us-1-900-per-tonne-to-run-excluding-feedstock--836801561.html",
+      "source_urls": [
+        "https://www.newswire.ca/news-releases/rock-tech-lithium-finalized-ontario-s-first-lithium-converter-dfs-cad-596-million-confirmed-to-build-under-us-1-900-per-tonne-to-run-excluding-feedstock--836801561.html",
+        "https://rocktechlithium.com/en/rock-tech-lithium-announces-total-capital-costs-of-approximately-cad600-million-for-red-rock-converter-based-on-preliminary-dfs-results/"
+      ],
+      "confidence": "A (issuer release; conditional DFS design)",
+      "equipment_impact": "将来の国内精鉱需要、建設・搬送・ポンプ・電力設備の可能性。鉱山FID・生産変更ではない。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-28",
+      "priority": "P2",
+      "id": "market-20261228-lithium-smm-lc001-daily-assessment-change",
+      "commodity": "Lithium",
+      "date": "2026-12-28",
+      "indicator": "SMM-Li-LC-001 China battery-grade lithium carbonate spot assessment daily percentage change (USD series)",
+      "value": -3.09,
+      "unit": "% change vs previous assessment",
+      "current": "SMM Dec 28 China delivered battery-grade lithium carbonate assessment fell 3.09% vs prior assessment. Absolute price withheld because public SMM displays disagree across versions; not a futures settlement or outright price.",
+      "source": "https://www.metal.com/lithium/201102250059",
+      "confidence": "A (price assessment publisher confirms percentage; absolute price not verified)",
+      "equipment_impact": "短期のリチウム鉱山採算・資金調達に下押しリスク。個別CAPEX変更は未確認。"
+    },
+    {
+      "page": "Commodity",
+      "reviewed_on": "2026-12-28",
+      "priority": "P2",
+      "id": "market-20261208-wgc-november-gold-etf-flow",
+      "commodity": "Gold",
+      "date": "2026-11-30",
+      "publication_date": "2026-12-08",
+      "indicator": "World Gold Council monthly physically-backed gold ETF net flows (financial demand indicator, not spot price)",
+      "value": -1.6,
+      "unit": "USD billion net flows",
+      "current": "Nov 2026 global physically backed gold ETFs posted USD1.6bn net outflows after four consecutive months of inflows; holdings fell 21 t to 4254 t. Jan-Nov inflows remained USD40bn, +225 t. Published Dec 8, historical backfill.",
+      "values": {
+        "holdings_t": 4254,
+        "monthly_holdings_change_t": -21,
+        "ytd_flows_usd_bn": 40,
+        "ytd_holdings_change_t": 225
+      },
+      "source": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+      "confidence": "A (World Gold Council ETF flow dataset)",
+      "equipment_impact": "短期投資需要の弱まりと年初来の流入を区別。鉱山投資は価格・コスト・資金調達を併せて評価。"
     }
   ],
   "provenance": {
