@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -5951,6 +5951,25 @@
       "confidence": "A (issuer operating results; future development conditional)",
       "priority": "P2",
       "equipment_impact": "地下採掘の稼働回復と坑道開発に伴うLHD・地下Truck・掘削機の保守需要。増産率を新規Fleet需要と同一視しない。尾鉱再処理は試験段階。"
+    },
+    {
+      "id": "ca-20261229-sisson-basic-engineering",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Sisson Tungsten-Molybdenum Project",
+      "commodity": "Tungsten / Molybdenum",
+      "method": "Open Pit",
+      "status": "Development / Basic Engineering",
+      "event_date": "2026-12-29",
+      "publication_date": "2026-12-29",
+      "reviewed_on": "2026-12-30",
+      "change_type": "basic_engineering_and_construction_timetable",
+      "previous": "2026 FS update and Dec 8 EU Strategic Project designation; basic engineering progress not recorded.",
+      "current": "Northcliff announced Dec 29 that Sisson is now in Basic Engineering. October–December geotechnical drill programs completed; metallurgical testing, flowsheet finalization and equipment selection refinement underway, supplier engagement ongoing. Construction decision targeted late 2027; operations anticipated 2030. Existing 2026 FS: 30,000 t/d, 27-year life; no revised CAPEX or equipment awards.",
+      "source": "https://www.newswire.ca/news-releases/northcliff-advances-pre-construction-programs-in-2026-829547866.html",
+      "confidence": "A (issuer disclosure; target dates conditional)",
+      "priority": "P1",
+      "equipment_impact": "大型露天掘り機械・選鉱・排水・電力設備の仕様選定段階に進展。調達先との対話の機会、長期保守需要。FID・発注未確定。"
     }
   ],
   "market_changes": [
@@ -9359,6 +9378,128 @@
       "source": "https://worldstainless.org/media/press-releases/stainless-steel-melt-shop-production-increases-by-4-2-in-the-first-nine-months-of-2026/",
       "confidence": "A (industry association output statistics)",
       "equipment_impact": "ステンレス向けNi・Cr・Mo需要の参考。供給増加、スクラップ利用、鋼種構成により鉱石需要・価格とは乖離し得る。"
+    },
+    {
+      "id": "market-20261230-molybdenum-smm-china-45-concentrate",
+      "commodity": "Molybdenum",
+      "page": "Commodity",
+      "date": "2026-12-30",
+      "reviewed_on": "2026-12-30",
+      "indicator": "SMM China 45% molybdenum concentrate spot assessment",
+      "value": 5875,
+      "unit": "CNY/mtu",
+      "current": "Dec 30 assessment 5,875, up 310 from 5,565 (+5.57%), highest since May 2005. SMM year-end outlook estimates 2026 global concentrate supply down 4.6% YoY and China output down 5.6%; expects modest recovery in 2027 and faster growth in 2028. These are estimates/outlook, not actual mine guidance.",
+      "source": "https://news.metal.com/newscontent/5JVID74EMIKYZSAPMMKNUKTHJWR7OPY5IMJS73A-molybdenum-prices-surge-in-a-single-day-to-a-more-than-20-year-high-minor-metal-sector-strengthens-shenglong-co-and-zhangyuan-tungsten-hit-limit-up-smm-flash",
+      "confidence": "A (primary publication; interpretation conditional)",
+      "priority": "P2",
+      "equipment_impact": "Mo鉱山・銅副産物の収益改善余地。長期設備投資は持続性次第。",
+      "previous_value": 5565,
+      "source_urls": [
+        "https://news.metal.com/newscontent/5JVID74EMIKYZSAPMMKNUKTHJWR7OPY5IMJS73A-molybdenum-prices-surge-in-a-single-day-to-a-more-than-20-year-high-minor-metal-sector-strengthens-shenglong-co-and-zhangyuan-tungsten-hit-limit-up-smm-flash",
+        "https://news.metal.com/newscontent/ZZZGRGMU2IB5HTXSZPLGCN52VCRM4D2KLXVSFZY-smm-analysis-2026-moly-review-and-2027-outlook-prices-soar-67-supply-keeps-bleeding-pricing-power-at-a-watershed"
+      ]
+    },
+    {
+      "id": "market-20261230-molybdenum-smm-busan-57",
+      "commodity": "Molybdenum",
+      "page": "Commodity",
+      "date": "2026-12-30",
+      "reviewed_on": "2026-12-30",
+      "indicator": "SMM Busan in-warehouse 57% molybdenum oxide average spot assessment",
+      "value": 39.85,
+      "unit": "USD/lb Mo",
+      "current": "Dec 30 average 39.85 vs Dec 29 average 39.20 (+1.66%) and Dec 24 38.50 (+3.51%). Dec 30 range 39.70–40.00. Distinct from individual trades above 40 reported earlier.",
+      "source": "https://news.metal.com/newscontent/2GALVC3T4HP7AN6RCECFZAFAUSNOQGPSIHRZFTA-smm-analysis-moly-oxide-trades-above-40-china-concentrate-at-a-20-year-high-shenglong-limit-up-how-far-can-it-run",
+      "confidence": "A (primary publication; interpretation conditional)",
+      "priority": "P2",
+      "equipment_impact": "Mo関連鉱山の採算下支え。短期供給制約による上昇を長期前提としない。",
+      "previous_value": 38.5,
+      "source_urls": [
+        "https://news.metal.com/newscontent/2GALVC3T4HP7AN6RCECFZAFAUSNOQGPSIHRZFTA-smm-analysis-moly-oxide-trades-above-40-china-concentrate-at-a-20-year-high-shenglong-limit-up-how-far-can-it-run",
+        "https://www.metal.com/ko/molybdenum/202610140001"
+      ]
+    },
+    {
+      "id": "market-20261230-copper-smm-shanghai-cathode-premium",
+      "commodity": "Copper",
+      "page": "Commodity",
+      "date": "2026-12-30",
+      "reviewed_on": "2026-12-30",
+      "indicator": "SMM Shanghai #1 copper cathode spot premium vs SHFE CU2701",
+      "value": 2400,
+      "unit": "CNY/t",
+      "current": "Average premium 2,400 vs 3,650 prior assessment, down 1,250 (-34.25%). Year-end demand soft and expected import arrivals. Premium, not outright copper price.",
+      "source": "https://news.metal.com/newscontent/M3SYSOWJAGR7ROMO44SIJRJKBF3ZVSCSC7Y7ZCQ-year-end-consumption-continues-to-weaken-coupled-with-expectations-of-imported-arrivals-shanghai-spot-copper-premiums-pull-back-sharply-smm-shanghai-spot-copper",
+      "confidence": "A (primary publication; interpretation conditional)",
+      "priority": "P2",
+      "equipment_impact": "現物需給の緩和を示唆。年末季節性と構造的需要減を区別。",
+      "previous_value": 3650
+    },
+    {
+      "id": "market-20261230-palladium-kitco-spot-bid",
+      "commodity": "Palladium",
+      "page": "Commodity",
+      "date": "2026-12-30",
+      "reviewed_on": "2026-12-30",
+      "indicator": "Kitco spot bid intraday 08:06 EST (not settlement)",
+      "value": 877,
+      "unit": "USD/troy oz",
+      "current": "877, down 29 (-3.20%) vs publisher prior reference 906; 08:06 EST. Yesterday's intraday quote 935 differs from reference.",
+      "source": "https://www.kitco.com/price/precious-metals?sid1=X304TA11&sub1=X304TA11&xcode=X304TA11",
+      "confidence": "A (primary publication; interpretation conditional)",
+      "priority": "P2",
+      "equipment_impact": "PGM副産物収益の短期変動。設備投資の変更は未確認。",
+      "previous_value": 906
+    },
+    {
+      "id": "market-20261228-nickel-indonesia-pmk95-state-revenue",
+      "commodity": "Nickel",
+      "page": "Commodity",
+      "date": "2026-12-28",
+      "reviewed_on": "2026-12-30",
+      "indicator": "Indonesia PMK 95/2026 mining fiscal policy (not price)",
+      "value": 60,
+      "unit": "% of defined total benefit",
+      "current": "Regulation signed Dec 21, promulgated and effective Dec 28. Applies only to designated entities. Additional non-tax state revenue = 60% of defined total benefit (existing government receipts plus adjusted after-tax net profit) less existing government receipts. Mining COGS above 50% of revenue added back in calculation. First designations by Finance Minister. Not a blanket 60% tax on mining revenue. Affected producers and production impacts unconfirmed. Potential relevance to nickel, copper and thermal coal supply.",
+      "source": "https://www.jdih.kemenkeu.go.id/dok/pmk-95-tahun-2026",
+      "confidence": "A (primary publication; interpretation conditional)",
+      "priority": "P1",
+      "equipment_impact": "対象企業の投資・供給リスク。実際の適用企業・減産は未確認。",
+      "source_urls": [
+        "https://www.jdih.kemenkeu.go.id/dok/pmk-95-tahun-2026",
+        "https://jdih.kemenkeu.go.id/api/download/e002ea67-580a-4319-a84b-3683e462d6c5/2026pmkeuangan095.pdf"
+      ]
+    },
+    {
+      "id": "market-20261217-lithium-canada-zev-q3-registrations",
+      "commodity": "Lithium",
+      "page": "Commodity",
+      "date": "2026-12-17",
+      "reviewed_on": "2026-12-30",
+      "indicator": "Statistics Canada Q3 2026 new zero-emission vehicle registrations (demand indicator)",
+      "value": 69164,
+      "unit": "vehicles",
+      "current": "Q3 Canada new ZEV registrations 69,164 (+46.5% YoY), 13.7% share; BEV +91.3%, PHEV -22.7% YoY. Backfill of Dec 17 release, not new release today. ZEV includes BEV and PHEV.",
+      "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217e-eng.htm",
+      "confidence": "A (primary publication; interpretation conditional)",
+      "priority": "P2",
+      "equipment_impact": "北米電池材料需要の参考。化学系・輸入・車種構成により国内鉱山需要と乖離。"
+    },
+    {
+      "id": "market-20261209-potash-worldbank-2027-mop-outlook",
+      "commodity": "Potash",
+      "page": "Commodity",
+      "date": "2026-12-09",
+      "reviewed_on": "2026-12-30",
+      "indicator": "World Bank MOP annual average price forecast year-on-year change",
+      "value": -9,
+      "unit": "% YoY",
+      "current": "Dec 9 commentary based on October Commodity Markets Outlook: MOP average price projected +10% in 2026, -9% in 2027, -4% in 2028 due to supply expansion in Canada, Belarus, Laos and Russia. Not a fresh forecast revision. Assumes no US–Canada potash trade disruptions. Backfill.",
+      "source": "https://blogs.worldbank.org/en/opendata/fertilizer-prices-retreat-as-urea-supplies-recover--but-phosphat",
+      "confidence": "A (primary publication; interpretation conditional)",
+      "priority": "P2",
+      "equipment_impact": "供給増で価格下押しリスク。新規増産案件と既存設備の稼働・保守需要を区別。",
+      "forecast_year": 2027
     }
   ],
   "provenance": {
