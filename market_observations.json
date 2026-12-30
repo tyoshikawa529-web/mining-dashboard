@@ -543,6 +543,30 @@
       "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "unit": "USD/bbl",
       "value": 93.05
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-23",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 90.23
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-24",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 90.11
+    },
+    {
+      "commodity": "Brent",
+      "date": "2026-12-29",
+      "indicator": "EIA · Europe spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "unit": "USD/bbl",
+      "value": 88.09
     }
   ],
   "WTI": [
@@ -1081,6 +1105,38 @@
       "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
       "unit": "USD/bbl",
       "value": 86.64
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-23",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 84.02
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-24",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 83.18
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-28",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 82.42
+    },
+    {
+      "commodity": "WTI",
+      "date": "2026-12-29",
+      "indicator": "EIA · Cushing, Oklahoma spot price via FRED",
+      "source": "https://fred.stlouisfed.org/series/DCOILWTICO",
+      "unit": "USD/bbl",
+      "value": 80.9
     }
   ]
 }
