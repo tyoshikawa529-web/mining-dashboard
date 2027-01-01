@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -5987,6 +5987,46 @@
       "confidence": "A (issuer disclosure)",
       "priority": "P2",
       "equipment_impact": "鉱山再稼働に向けた資金調達・取引完了時期の不確実性。設備発注や操業日程の変更は未確認。"
+    },
+    {
+      "reviewed_on": "2027-01-01",
+      "confidence": "A (primary issuer or agency disclosure; projections conditional)",
+      "priority": "P1",
+      "id": "ca-20261230-cariboo-partial-construction-resumption",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Cariboo Gold Project",
+      "commodity": "Gold",
+      "method": "Underground",
+      "status": "Construction",
+      "event_date": "2026-12-30",
+      "publication_date": "2026-12-30",
+      "change_type": "partial_construction_resumption",
+      "previous": "Dec 15 disclosed limited MSC construction pause following Dec 10 compliance order; other works continued.",
+      "current": "Dec 30 issuer announced BC EMPR authorization for limited resumption of MSC water treatment plant and Valley Portal construction and underground development. Further development subject to Bonanza Ledge 2 water treatment commissioning, updated water management/monitoring plan and operational conditions; issuer expects conditions satisfied Q1 2027. December underground advance exceeded 360 m monthly target. US$75.9m restricted cash released under existing notes; not new financing. No revised CAPEX or first-gold date.",
+      "source": "https://www.osiskogold.ca/news/news-releases/osisko-gold-announces-resumption-of-msc-construction-activities-at-the-cariboo-gold-project",
+      "equipment_impact": "地下開発機械、排水・水処理設備、建設機械の稼働回復・保守需要。全ての制約解除や発注確定ではない。"
+    },
+    {
+      "reviewed_on": "2027-01-01",
+      "confidence": "A (primary issuer or agency disclosure; projections conditional)",
+      "priority": "P2",
+      "id": "mn-20261114-oyu-tolgoi-bilgeh-wind-bess-ifc",
+      "country": "Mongolia",
+      "page": "Mongolia",
+      "name": "Oyu Tolgoi",
+      "commodity": "Copper / Gold",
+      "change_type": "mine_power_infrastructure_plan_backfill",
+      "event_date": "2026-11-14",
+      "publication_date": "2026-11-14",
+      "previous": "Existing mine ramp-up; detailed IFC captive-power infrastructure plan not recorded.",
+      "current": "IFC ESRS disclosed Nov 14, updated Nov 17: Bilgeh 150 MW wind, 50 MW/100 MWh LFP BESS, approximately 65 km 220 kV line, 20-year captive PPA for Oyu Tolgoi. 24 turbines, 56.1 km internal and about 29.1 km external unpaved roads; main construction targeted Mar 2027, commercial operation Q1 2029. IFC SII lists pending approval, first commitment up to US$39.7m incl swap exposure; not approved financing or confirmed construction start. Backfill.",
+      "source": "https://disclosures.ifc.org/project-detail/ESRS/50842/mongolia-nze-re",
+      "source_urls": [
+        "https://disclosures.ifc.org/project-detail/ESRS/50842/mongolia-nze-re",
+        "https://disclosures.ifc.org/project-detail/SII/50842/mongolia-nze-re"
+      ],
+      "equipment_impact": "道路造成、仮設電源、蓄電池・配電設備の建設・長期保守需要。鉱山採掘能力の変更ではない。"
     }
   ],
   "market_changes": [
@@ -9691,6 +9731,104 @@
       "confidence": "A (primary publication; estimates and intraday quotes as labelled)",
       "priority": "P2",
       "equipment_impact": "輸出販売条件・価格リスクの変化。生産や剥土量の変更は未確認。"
+    },
+    {
+      "reviewed_on": "2027-01-01",
+      "confidence": "A (primary issuer or agency disclosure; projections conditional)",
+      "priority": "P2",
+      "id": "market-20261231-copper-lme-3m-close",
+      "commodity": "Copper",
+      "page": "Commodity",
+      "date": "2026-12-31",
+      "indicator": "LME 3-month closing price",
+      "value": 12481.5,
+      "unit": "USD/metric tonne",
+      "current": "Dec 31 close 12,481.50 vs Dec 30 12,005.00 (+3.97%). Distinct from intraday quotes and official cash ask.",
+      "source": "https://www.lme.com/en/market-data/reports-and-data/lme-closing-prices",
+      "equipment_impact": "銅鉱山の収益・設備投資余力と電装品調達コストへの影響を継続監視。",
+      "previous_value": 12005,
+      "day_change_pct": 3.97,
+      "source_urls": [
+        "https://www.lme.com/en/market-data/reports-and-data/lme-closing-prices",
+        "https://www.lme.com/market-data/reports-and-data/lme-closing-prices"
+      ]
+    },
+    {
+      "reviewed_on": "2027-01-01",
+      "confidence": "A (primary issuer or agency disclosure; projections conditional)",
+      "priority": "P2",
+      "id": "market-20261221-lithium-req-spodumene-2031-real-forecast",
+      "commodity": "Lithium",
+      "page": "Commodity",
+      "date": "2026-12-21",
+      "indicator": "Australian government REQ forecast, annual average spodumene price in real terms",
+      "value": 1340,
+      "unit": "USD/t (real)",
+      "current": "December REQ projects about US$1,340/t in 2031 vs September about US$1,500/t (-10.7%). Global supply growth projection to 2031 revised from 7.3% to 11.1% annually; demand growth more than 11% to more than 11.5%. Backfill of material forecast revision; not spot price.",
+      "source": "https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026",
+      "equipment_impact": "硬岩リチウム鉱山の長期価格前提、FID・資金調達、増産計画の感応度を点検。",
+      "previous_value": 1500,
+      "forecast_year": 2031,
+      "source_urls": [
+        "https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026",
+        "https://www.industry.gov.au/publications/resources-and-energy-quarterly-september-2026"
+      ]
+    },
+    {
+      "reviewed_on": "2027-01-01",
+      "confidence": "A (primary issuer or agency disclosure; projections conditional)",
+      "priority": "P2",
+      "id": "market-20261221-nickel-req-2031-real-forecast",
+      "commodity": "Nickel",
+      "page": "Commodity",
+      "date": "2026-12-21",
+      "indicator": "Australian government REQ forecast, annual average nickel price in real terms",
+      "value": 16500,
+      "unit": "USD/t (real)",
+      "current": "December REQ 2031 forecast around US$16,500/t vs September US$17,000/t (-2.9%). Continued global supply growth limits price gains; slower Chinese pCAM demand growth. Backfill.",
+      "source": "https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026",
+      "equipment_impact": "高コスト鉱山の成長投資に下押しリスク。既存設備の稼働維持・再生需要を分けて評価。",
+      "previous_value": 17000,
+      "forecast_year": 2031,
+      "source_urls": [
+        "https://www.industry.gov.au/publications/resources-and-energy-quarterly-december-2026",
+        "https://www.industry.gov.au/publications/resources-and-energy-quarterly-september-2026"
+      ]
+    },
+    {
+      "reviewed_on": "2027-01-01",
+      "confidence": "A (primary issuer or agency disclosure; projections conditional)",
+      "priority": "P2",
+      "id": "market-20261230-copper-nrg-texas-data-center-ppa",
+      "commodity": "Copper",
+      "page": "Commodity",
+      "date": "2026-12-30",
+      "indicator": "Signed long-term data center PPA and planned gas-fired generation capacity (demand signal; not price)",
+      "value": 1200,
+      "unit": "MW planned generation",
+      "current": "NRG signed 15-year PPA for about 1 GW data center load, plans 1.2 GW combined-cycle facility near Donie, Texas, US$3.2bn estimated investment unchanged from previous disclosures. First unit late 2029, full contracted capacity early 2030 conditional on milestones; separate potential 2.4 GW under discussion only.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+      "equipment_impact": "発電・配電設備需要の先行材料。銅使用量や実際の設備発注は未公表。"
+    },
+    {
+      "reviewed_on": "2027-01-01",
+      "confidence": "A (SMM own market survey; estimates)",
+      "priority": "P2",
+      "id": "market-20261231-iron-ore-smm-port-inventory-clearance",
+      "commodity": "Iron ore",
+      "page": "Commodity",
+      "date": "2026-12-31",
+      "indicator": "SMM surveyed average daily imported iron ore port pick-up volume (35-port market survey; not price)",
+      "value": 2.86,
+      "unit": "million t/day",
+      "current": "Dec 31 report: imported ore stock at 35 ports exceeded 160 Mt, versus 159.03 Mt in Dec 25 period; daily pick-up 2.86 Mt, versus 2.905 Mt in Dec 25 period. SMM expects hot metal output to decline next week; year-end maintenance and weak demand, stock build. Survey estimates.",
+      "source": "https://news.metal.com/newscontent/LJJV4BV3MQD4TSZHAODM2FEKIKSVREWF4PHDBLQ-smm-analysis-supply-demand-looseness-pressures-iron-ore-prices-which-remain-weak-under-pressure",
+      "equipment_impact": "鉄鉱石・原料炭の増産や新規機械発注の判断に注意。",
+      "previous_value": 2.905,
+      "source_urls": [
+        "https://news.metal.com/newscontent/LJJV4BV3MQD4TSZHAODM2FEKIKSVREWF4PHDBLQ-smm-analysis-supply-demand-looseness-pressures-iron-ore-prices-which-remain-weak-under-pressure",
+        "https://news.metal.com/newscontent/6JOFJE5UNYB3TULEZDSU7KIL7V4KTVNGPHGGNAQ-smm-iron-ore-iron-ore-hits-fresh-lows-after-term-contract-deal-as-oversupply-and-weak-demand-weigh"
+      ]
     }
   ],
   "provenance": {
