@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "schema": "mining-dashboard-consolidated-v1",
   "baseline": "2026-11-12 v1.4; later daily deltas",
   "map_updates": {
@@ -6027,6 +6027,23 @@
         "https://disclosures.ifc.org/project-detail/SII/50842/mongolia-nze-re"
       ],
       "equipment_impact": "道路造成、仮設電源、蓄電池・配電設備の建設・長期保守需要。鉱山採掘能力の変更ではない。"
+    },
+    {
+      "id": "ca-20261215-mishi-magnacon-conceptual-study",
+      "country": "Canada",
+      "page": "Canada",
+      "name": "Mishi-Magnacon (Eagle River)",
+      "commodity": "Gold",
+      "event_date": "2026-12-15",
+      "publication_date": "2026-12-15",
+      "reviewed_on": "2027-01-02",
+      "change_type": "conceptual_mine_development_study_backfill",
+      "previous": "Modelled Mishi mineralized trend 2.0 km; existing inferred open-pit resource 11.487 Mt at 1.4 g/t for 523,000 oz Au (effective 2025-12-31).",
+      "current": "Wesdome reports modelled mineralized trend extended to 3.4 km, plans approximately 40,000 m drilling in 2027; updated mineral reserve/resource estimates expected Q2 2027 and conceptual study in late fall 2027 to assess open-pit and underground mining and processing options at Mishi-Magnacon adjacent to Eagle River mill. Existing resource is not updated; no FID, CAPEX, fleet award or new operating mine announced. Previously unregistered Dec 15 disclosure.",
+      "source": "https://www.newsfile-prod.tmx.cloud/release/328880/Wesdome-Extends-Modelled-Mishi-Gold-System-by-70-to-3.4-Kilometres-Signalling-DistrictScale-Growth-Potential-at-Eagle-River?lang=fr",
+      "confidence": "A (issuer disclosure; study targets conditional)",
+      "priority": "P2",
+      "equipment_impact": "将来の露天掘り・地下掘り機械、既存選鉱設備活用・保守の潜在需要。発注・再稼働未確定。"
     }
   ],
   "market_changes": [
@@ -9828,6 +9845,100 @@
       "source_urls": [
         "https://news.metal.com/newscontent/LJJV4BV3MQD4TSZHAODM2FEKIKSVREWF4PHDBLQ-smm-analysis-supply-demand-looseness-pressures-iron-ore-prices-which-remain-weak-under-pressure",
         "https://news.metal.com/newscontent/6JOFJE5UNYB3TULEZDSU7KIL7V4KTVNGPHGGNAQ-smm-iron-ore-iron-ore-hits-fresh-lows-after-term-contract-deal-as-oversupply-and-weak-demand-weigh"
+      ]
+    },
+    {
+      "id": "market-20270102-brent-qatarenergy-port-suspension",
+      "commodity": "Brent",
+      "page": "Commodity",
+      "date": "2027-01-02",
+      "reviewed_on": "2027-01-02",
+      "indicator": "Supply disruption (port operations suspension; not price)",
+      "current": "QatarEnergy announced suspension of all port operations at Ras Laffan and Mesaieed Industrial City until further notice on Jan 2, instructing vessels including oil and gas carriers to leave. No duration, lost export volume or production shutdown quantified. Potential crude and LNG shipping supply risk, not a spot or futures quote.",
+      "source": "https://www.qatarenergy.qa/en/MediaCenter/Pages/newsdetails.aspx?ItemId=3934",
+      "confidence": "A (primary disclosure)",
+      "priority": "P1",
+      "equipment_impact": "原油・ガス供給リスクに伴う価格変動、オイルサンド採算と物流・燃料費への影響を監視。"
+    },
+    {
+      "id": "market-20261231-cobalt-indonesia-hma-202701h1",
+      "commodity": "Cobalt",
+      "page": "Commodity",
+      "date": "2026-12-31",
+      "reviewed_on": "2027-01-02",
+      "indicator": "Indonesia ESDM HMA official reference price (Jan 1–14 2027)",
+      "value": 49152.86,
+      "unit": "USD/dmt",
+      "current": "HMA 49,152.86 vs 42,976.67 for second half Dec 2026 (+14.37%). Ministry decisions 512.K and 481.K. Reference benchmark based on LME cash seller/settlement averages; not current spot or realized ore price.",
+      "source": "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm512k.pdf#page=5",
+      "confidence": "A (primary disclosure)",
+      "priority": "P2",
+      "equipment_impact": "コバルト副産物収益・鉱山投資採算の参考。",
+      "previous_value": 42976.67,
+      "source_urls": [
+        "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm512k.pdf#page=5",
+        "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm481k.pdf#page=5"
+      ]
+    },
+    {
+      "id": "market-20261231-nickel-indonesia-hma-202701h1",
+      "commodity": "Nickel",
+      "page": "Commodity",
+      "date": "2026-12-31",
+      "reviewed_on": "2027-01-02",
+      "indicator": "Indonesia ESDM HMA official reference price (Jan 1–14 2027)",
+      "value": 14950.36,
+      "unit": "USD/dmt",
+      "current": "HMA 14,950.36 vs 15,427.00 for second half Dec 2026 (-3.09%). Ministry decisions 512.K and 481.K. Reference benchmark based on LME cash seller/settlement averages; not current spot or realized ore price.",
+      "source": "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm512k.pdf#page=5",
+      "confidence": "A (primary disclosure)",
+      "priority": "P2",
+      "equipment_impact": "ニッケル鉱山の採算、成長投資と維持保守需要を分けて監視。",
+      "previous_value": 15427,
+      "source_urls": [
+        "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm512k.pdf#page=5",
+        "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm481k.pdf#page=5"
+      ]
+    },
+    {
+      "id": "market-20261231-thermal-coal-indonesia-hba-202701h1",
+      "commodity": "Thermal coal",
+      "page": "Commodity",
+      "date": "2026-12-31",
+      "reviewed_on": "2027-01-02",
+      "indicator": "Indonesia ESDM HBA official reference price 6322 kcal/kg GAR (Jan 1–14 2027)",
+      "value": 140.5,
+      "unit": "USD/t",
+      "current": "HBA 140.50 vs 136.48 (+2.95%); HBA I 112.32 vs 110.15, HBA II 78.22 vs 76.66, HBA III 57.61 vs 54.13 (+6.43%). All grades are official reference benchmarks, not global spot prices. Decision 512.K effective Jan 1.",
+      "source": "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm512k.pdf#page=9",
+      "confidence": "A (primary disclosure)",
+      "priority": "P2",
+      "equipment_impact": "一般炭鉱山の販売採算の参考。品質差と輸送費、契約条件を区別。",
+      "previous_value": 136.48,
+      "source_urls": [
+        "https://jdih.esdm.go.id/dokumen/download?id=2026kmesdm512k.pdf#page=9",
+        "https://esdm.go.id/en/media-center/news-archives/hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir"
+      ]
+    },
+    {
+      "id": "market-20270101-lithium-byd-2026-nev-sales",
+      "commodity": "Lithium",
+      "page": "Commodity",
+      "date": "2027-01-01",
+      "reviewed_on": "2027-01-02",
+      "indicator": "BYD full-year NEV sales (end-demand signal; not price)",
+      "value": 4605774,
+      "unit": "vehicles",
+      "current": "BYD reported 2026 sales 4,605,774 vs 4,602,436 in 2025 (+0.07%, calculated); overseas sales exceeded 1.8 million for first time. NEV includes battery electric and plug-in hybrids; one company's sales, not total market or battery capacity. NIO reported 404,451 deliveries (+24.1%) in 2026 on Jan 1; manufacturer growth diverged.",
+      "source": "https://www.byd.com/cn/detail643",
+      "confidence": "A (primary disclosure)",
+      "priority": "P2",
+      "equipment_impact": "電池材料の需要見通しは市場全体・車種別電池容量・BESSと併せ評価。鉱山の増産・設備発注を直接示すものではない。",
+      "previous_value": 4602436,
+      "source_urls": [
+        "https://www.byd.com/cn/detail643",
+        "https://www.byd.com/cn/detail614",
+        "https://www.nio.io/news/20270101001"
       ]
     }
   ],
